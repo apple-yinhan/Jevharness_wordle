@@ -65,7 +65,7 @@ Before any real Jev calls, API keys need to go into `.env`.
 
 This baseline queries a locally hosted Ollama model once for every Wordle
 turn. It does not need an API key or incur a per-token provider charge. Install
-Ollama, start its local service, and pull a model before evaluating:
+Ollama, start its local service, and pull a model before evaluating. Check the [Download Ollama website](https://ollama.com/download/windows) for how to download Ollama on your operating system.
 
 ```bash
 ollama pull qwen2.5:3b
