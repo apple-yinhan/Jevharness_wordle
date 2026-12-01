@@ -1,5 +1,6 @@
 """LLM-every-turn Wordle baseline using a locally hosted Ollama model."""
 import argparse
+from difflib import get_close_matches
 import json
 import os
 import re
@@ -7,28 +8,53 @@ from pathlib import Path
 from statistics import mean
 from urllib.request import Request, urlopen
 
+from tqdm import tqdm
+
 from wordle_env.data import load_words
 from wordle_env.game import play_episode
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = "qwen2.5:3b"
-_WORD = re.compile(r"\b[a-z]{5}\b", re.IGNORECASE)
-_LABELED_GUESS = re.compile(
-    r"\b(?:guess|word)\s*(?:is|:|=)\s*([a-z]{5})\b", re.IGNORECASE
+WORD_VOCABULARY = ROOT / "data" / "allowed.txt"
+_GUESS_RESPONSE = re.compile(
+    r"\s*(?:(?:guess|word)\s*(?:is|:|=)\s*)?([a-z]{5})[.!]?\s*",
+    re.IGNORECASE,
 )
+MAX_ATTEMPTS = 3
+
+
+def load_word_vocabulary(path=WORD_VOCABULARY):
+    """Load the legal five-letter guess list."""
+    words = Path(path).read_text(encoding="utf-8").split()
+    invalid = [word for word in words if not re.fullmatch(r"[a-z]{5}", word)]
+    if not words or invalid or len(words) != len(set(words)):
+        raise ValueError(f"{path} must contain unique lowercase five-letter words")
+    return tuple(words)
 
 
 class OllamaWordlePolicy:
     """Request one guess from a local Ollama model on every game turn."""
 
-    def __init__(self, model=DEFAULT_MODEL, host=None, timeout=300):
+    def __init__(self, model=DEFAULT_MODEL, host=None, timeout=300,
+                 valid_words=None, max_attempts=MAX_ATTEMPTS):
         self.model = model
         self.host = (host or os.environ.get(
             "OLLAMA_HOST", "http://localhost:11434")).rstrip("/")
         self.timeout = timeout
+        if max_attempts < 1:
+            raise ValueError("max_attempts must be positive")
+        self.max_attempts = max_attempts
+        words = load_word_vocabulary() if valid_words is None else tuple(
+            sorted(set(valid_words))
+        )
+        invalid = [word for word in words if not re.fullmatch(r"[a-z]{5}", word)]
+        if not words or invalid:
+            raise ValueError("valid_words must contain five-letter lowercase words")
+        self.valid_words = words
+        self.allowed = frozenset(words)
         self.call_usage = []
 
-    def _prompt(self, obs):
+    def _prompt(self, obs, correction=None, suggestions=()):
         history = obs["history"]
         if history:
             previous = "\n".join(
@@ -36,7 +62,7 @@ class OllamaWordlePolicy:
             )
         else:
             previous = "(none)"
-        return (
+        prompt = (
             "Choose a legal five-letter Wordle guess. Use the feedback history "
             "to narrow down the hidden answer. G means correct letter and "
             "position, Y means the letter is present in another position, and "
@@ -45,54 +71,87 @@ class OllamaWordlePolicy:
             f'Turn {obs["turn"]} of {obs["max_turns"]}.\n'
             f"Previous guesses and feedback:\n{previous}"
         )
+        if correction:
+            prompt = (
+                f"{prompt}\nYour previous response was invalid: {correction}. "
+                "Try again. Reply with exactly one legal five-letter word."
+            )
+            if suggestions:
+                prompt += (
+                    "\nChoose exactly one from these valid five-letter words: "
+                    f"{', '.join(suggestions)}"
+                )
+        return prompt
 
     def __call__(self, obs):
-        payload = {
-            "model": self.model,
-            "messages": [{"role": "user", "content": self._prompt(obs)}],
-            "stream": False,
-            "options": {"temperature": 0},
-        }
-        request = Request(
-            self.host + "/api/chat",
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        with urlopen(request, timeout=self.timeout) as response:
-            result = json.loads(response.read().decode("utf-8"))
-
-        if not isinstance(result, dict):
-            raise ValueError("Ollama response must be a JSON object")
-        message = result.get("message")
-        content = message.get("content") if isinstance(message, dict) else None
-        if not isinstance(content, str) or not content.strip():
-            raise ValueError("Ollama response did not contain message.content")
-        prompt_tokens = result.get("prompt_eval_count")
-        completion_tokens = result.get("eval_count")
-        if (not isinstance(prompt_tokens, int) or prompt_tokens < 0
-                or not isinstance(completion_tokens, int) or completion_tokens < 0):
-            raise ValueError("Ollama response did not contain valid token counts")
-
-        labeled = _LABELED_GUESS.search(content)
-        if labeled:
-            guess = labeled.group(1)
-        else:
-            cleaned = re.sub(
-                r"^\s*(?:guess|word)\s*[:=-]\s*", "", content, flags=re.IGNORECASE
+        correction = None
+        suggestions = ()
+        last_content = ""
+        for _ in range(self.max_attempts):
+            payload = {
+                "model": self.model,
+                "messages": [{
+                    "role": "user",
+                    "content": self._prompt(obs, correction, suggestions),
+                }],
+                "stream": False,
+                "options": {"temperature": 0},
+            }
+            request = Request(
+                self.host + "/api/chat",
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
             )
-            match = _WORD.search(cleaned)
-            if not match:
-                raise ValueError(
-                    f"Ollama returned no five-letter guess: {content[:200]!r}"
-                )
-            guess = match.group(0)
+            with urlopen(request, timeout=self.timeout) as response:
+                result = json.loads(response.read().decode("utf-8"))
 
-        self.call_usage.append({
-            "prompt_tokens": prompt_tokens,
-            "completion_tokens": completion_tokens,
-        })
-        return guess.lower()
+            if not isinstance(result, dict):
+                raise ValueError("Ollama response must be a JSON object")
+            message = result.get("message")
+            content = message.get("content") if isinstance(message, dict) else None
+            if not isinstance(content, str) or not content.strip():
+                raise ValueError("Ollama response did not contain message.content")
+            prompt_tokens = result.get("prompt_eval_count")
+            completion_tokens = result.get("eval_count")
+            if (not isinstance(prompt_tokens, int) or prompt_tokens < 0
+                    or not isinstance(completion_tokens, int)
+                    or completion_tokens < 0):
+                raise ValueError(
+                    "Ollama response did not contain valid token counts"
+                )
+
+            self.call_usage.append({
+                "prompt_tokens": prompt_tokens,
+                "completion_tokens": completion_tokens,
+            })
+            last_content = content[:200]
+            match = _GUESS_RESPONSE.fullmatch(content)
+            if not match:
+                correction = "it must contain exactly one five-letter word"
+                hint = content.strip().lower()
+                suggestions = (
+                    get_close_matches(
+                        hint, self.valid_words, n=8, cutoff=0.5
+                    )
+                    if re.fullmatch(r"[a-z]{3,10}", hint) else []
+                )
+                continue
+
+            guess = match.group(1).lower()
+            if guess not in self.allowed:
+                correction = f"{guess!r} is not an allowed Wordle guess"
+                suggestions = get_close_matches(
+                    guess, self.valid_words, n=8, cutoff=0.5
+                )
+                continue
+            return guess
+
+        raise ValueError(
+            f"Ollama failed to produce a legal five-letter guess after "
+            f"{self.max_attempts} attempts; last response: {last_content!r} "
+            f"({correction})"
+        )
 
 
 def summarize(results, call_usage):
@@ -102,7 +161,7 @@ def summarize(results, call_usage):
         "solved": sum(result["solved"] for result in results),
         "success_rate_pct": 100 * mean(result["solved"] for result in results),
         "average_turns": mean(result["turns"] for result in results),
-        "average_latency_ms_per_turn": mean(decisions),
+        "average_latency_seconds_per_turn": mean(decisions) / 1000,
         "llm_calls": len(call_usage),
         "prompt_tokens": sum(call["prompt_tokens"] for call in call_usage),
         "completion_tokens": sum(call["completion_tokens"] for call in call_usage),
@@ -133,9 +192,13 @@ def main(argv=None):
     if args.max_games is not None:
         episodes = episodes[:args.max_games]
     _, allowed = load_words()
-    policy = OllamaWordlePolicy(args.model, args.host, args.timeout)
-    results = [play_episode(policy, episode["answer"], allowed)
-               for episode in episodes]
+    policy = OllamaWordlePolicy(
+        args.model, args.host, args.timeout
+    )
+    results = [
+        play_episode(policy, episode["answer"], allowed)
+        for episode in tqdm(episodes, desc=f"Evaluating {args.split}", unit="game")
+    ]
     print(json.dumps({
         "split": args.split,
         "model": args.model,

@@ -18,7 +18,7 @@ third_party/JevHarness   JevHarness checkout (commit d767603), installed editabl
 
 ```bash
 /opt/homebrew/bin/python3.12 -m venv .venv          # JevHarness needs Python >= 3.11
-.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy
+.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy tqdm
 .venv/bin/python -m wordle_env.data                  # -> data/splits.json (70/15/15, seed 0)
 .venv/bin/python -m pytest -q tests                  # rule unit tests
 .venv/bin/python -m tests.smoke_adapter              # adapter end-to-end, code-only harness, no Jev calls
@@ -73,9 +73,18 @@ python -m baselines.llm_solver --split test --model qwen2.5:3b
 ```
 
 The default test evaluation reports average turns (unsolved games count as
-seven, matching `wordle_env.game`), success rate, average latency per LLM call,
-token counts, and direct inference cost. The reported monetary cost is `$0.00`
-for local inference; electricity and hardware costs are excluded rather than
-estimated without measured power usage. Use `--max-games 2` for a small
-connection check before running the full test split. Ollama's local URL can be
-overridden with `--host` or `OLLAMA_HOST`.
+seven, matching `wordle_env.game`), success rate, average latency per turn in
+seconds, token counts, and direct inference cost. The reported monetary cost
+is `$0.00` for local inference; electricity and hardware costs are excluded
+rather than estimated without measured power usage. Use `--max-games 2` for a
+small connection check before running the full test split. Ollama's local URL
+can be overridden with `--host` or `OLLAMA_HOST`.
+
+Each response must contain exactly one allowed five-letter word. If the model
+returns malformed output or an invalid word, the baseline retries up to three
+times with a correction prompt, then reports an error instead of passing an
+invalid guess to the game. Its prompt includes the legal-guess list from
+`data/allowed.txt` only when correcting an invalid response: the baseline
+retrieves up to eight similar legal words and asks the model to choose again.
+This keeps the normal prompt small while still grounding retries in the full
+legal-guess list. Split labels and episode IDs are never sent to the model.

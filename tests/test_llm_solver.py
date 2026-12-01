@@ -1,9 +1,12 @@
 """Focused tests for the local LLM baseline and its reported metrics."""
 import io
 import json
+from pathlib import Path
 from unittest.mock import patch
 
-from baselines.llm_solver import OllamaWordlePolicy, summarize
+from baselines.llm_solver import (
+    OllamaWordlePolicy, load_word_vocabulary, summarize,
+)
 
 
 class FakeResponse(io.BytesIO):
@@ -23,7 +26,7 @@ def test_policy_calls_ollama_and_parses_labeled_guess():
     obs = {"turn": 2, "max_turns": 6,
            "history": [{"guess": "salet", "feedback": "BYBBG"}]}
     with patch("baselines.llm_solver.urlopen", return_value=response) as call:
-        policy = OllamaWordlePolicy(model="test-model")
+        policy = OllamaWordlePolicy(model="test-model", valid_words={"crane"})
         assert policy(obs) == "crane"
 
     request = call.call_args.args[0]
@@ -31,7 +34,94 @@ def test_policy_calls_ollama_and_parses_labeled_guess():
     assert request.full_url == "http://localhost:11434/api/chat"
     assert payload["model"] == "test-model"
     assert "salet: BYBBG" in payload["messages"][0]["content"]
+    assert len(payload["messages"][0]["content"]) < 1000
     assert policy.call_usage == [{"prompt_tokens": 40, "completion_tokens": 2}]
+
+
+def test_policy_retries_four_letter_or_disallowed_guesses():
+    responses = [
+        FakeResponse(json.dumps({
+            "message": {"content": "bate"},
+            "prompt_eval_count": 40,
+            "eval_count": 1,
+        }).encode()),
+        FakeResponse(json.dumps({
+            "message": {"content": "crane"},
+            "prompt_eval_count": 50,
+            "eval_count": 1,
+        }).encode()),
+    ]
+    with patch("baselines.llm_solver.urlopen", side_effect=responses) as call:
+        policy = OllamaWordlePolicy(valid_words={"crane"})
+        assert policy({"turn": 1, "max_turns": 6, "history": []}) == "crane"
+
+    retry_payload = json.loads(call.call_args_list[1].args[0].data)
+    assert call.call_count == 2
+    assert "previous response was invalid" in (
+        retry_payload["messages"][0]["content"].lower()
+    )
+    assert len(policy.call_usage) == 2
+
+
+def test_policy_retries_with_retrieved_legal_suggestions():
+    responses = [
+        FakeResponse(json.dumps({
+            "message": {"content": "batee"},
+            "prompt_eval_count": 40,
+            "eval_count": 1,
+        }).encode()),
+        FakeResponse(json.dumps({
+            "message": {"content": "bathe"},
+            "prompt_eval_count": 50,
+            "eval_count": 1,
+        }).encode()),
+    ]
+    with patch("baselines.llm_solver.urlopen", side_effect=responses) as call:
+        policy = OllamaWordlePolicy(valid_words={"bathe"})
+        assert policy({"turn": 1, "max_turns": 6, "history": []}) == "bathe"
+
+    retry_payload = json.loads(call.call_args_list[1].args[0].data)
+    retry_prompt = retry_payload["messages"][0]["content"]
+    assert "these valid five-letter words" in retry_prompt
+    assert "bathe" in retry_prompt
+    assert len(retry_prompt) < 1000
+
+
+def test_policy_fails_clearly_after_invalid_retries():
+    responses = [
+        FakeResponse(json.dumps({
+            "message": {"content": "bate"},
+            "prompt_eval_count": 40,
+            "eval_count": 1,
+        }).encode())
+        for _ in range(2)
+    ]
+    with patch("baselines.llm_solver.urlopen", side_effect=responses):
+        policy = OllamaWordlePolicy(valid_words={"crane"}, max_attempts=2)
+        try:
+            policy({"turn": 1, "max_turns": 6, "history": []})
+            assert False, "expected invalid model responses to fail"
+        except ValueError as exc:
+            assert "after 2 attempts" in str(exc)
+            assert "bate" in str(exc)
+    assert len(policy.call_usage) == 2
+
+
+def test_saved_vocabulary_uses_allowed_words_without_split_labels():
+    words = load_word_vocabulary()
+    expected = set(
+        (Path(__file__).resolve().parent.parent / "data" / "allowed.txt")
+        .read_text(encoding="utf-8").split()
+    )
+    assert set(words) == expected
+    assert all(len(word) == 5 and word.islower() for word in words)
+    prompt = OllamaWordlePolicy(valid_words=words)._prompt(
+        {"turn": 1, "max_turns": 6, "history": []}
+    )
+    assert len(prompt) < 1000
+    assert "train-" not in prompt
+    assert "select-" not in prompt
+    assert "test-" not in prompt
 
 
 def test_summarize_counts_failed_games_as_seven_turns():
@@ -47,7 +137,7 @@ def test_summarize_counts_failed_games_as_seven_turns():
     ])
     assert metrics["average_turns"] == 5
     assert metrics["success_rate_pct"] == 50
-    assert metrics["average_latency_ms_per_turn"] == 25
+    assert metrics["average_latency_seconds_per_turn"] == 0.025
     assert metrics["llm_calls"] == 4
     assert metrics["prompt_tokens"] == 100
     assert metrics["completion_tokens"] == 14
