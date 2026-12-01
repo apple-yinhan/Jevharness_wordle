@@ -82,9 +82,8 @@ can be overridden with `--host` or `OLLAMA_HOST`.
 
 Each response must contain exactly one allowed five-letter word. If the model
 returns malformed output or an invalid word, the baseline retries up to three
-times with a correction prompt, then reports an error instead of passing an
-invalid guess to the game. Its prompt includes the legal-guess list from
-`data/allowed.txt` only when correcting an invalid response: the baseline
-retrieves up to eight similar legal words and asks the model to choose again.
-This keeps the normal prompt small while still grounding retries in the full
-legal-guess list. Split labels and episode IDs are never sent to the model.
+times with a correction prompt and up to eight similar legal words from
+`data/allowed.txt`. If all retries fail, it uses the closest retrieved legal
+word (or the first word in the list if there are no suggestions), logs a
+warning, and increments `fallback_guesses` in the metrics. The invalid model
+response itself is never sent to the game.

@@ -53,6 +53,7 @@ class OllamaWordlePolicy:
         self.valid_words = words
         self.allowed = frozenset(words)
         self.call_usage = []
+        self.fallback_guesses = []
 
     def _prompt(self, obs, correction=None, suggestions=()):
         history = obs["history"]
@@ -147,14 +148,20 @@ class OllamaWordlePolicy:
                 continue
             return guess
 
-        raise ValueError(
-            f"Ollama failed to produce a legal five-letter guess after "
-            f"{self.max_attempts} attempts; last response: {last_content!r} "
-            f"({correction})"
+        fallback = suggestions[0] if suggestions else self.valid_words[0]
+        self.fallback_guesses.append({
+            "response": last_content,
+            "guess": fallback,
+        })
+        tqdm.write(
+            f"Warning: Ollama returned no allowed guess after "
+            f"{self.max_attempts} attempts (last response: {last_content!r}); "
+            f"using legal fallback {fallback!r}."
         )
+        return fallback
 
 
-def summarize(results, call_usage):
+def summarize(results, call_usage, fallback_guesses=0):
     decisions = [duration for result in results for duration in result["decision_ms"]]
     return {
         "games": len(results),
@@ -163,6 +170,7 @@ def summarize(results, call_usage):
         "average_turns": mean(result["turns"] for result in results),
         "average_latency_seconds_per_turn": mean(decisions) / 1000,
         "llm_calls": len(call_usage),
+        "fallback_guesses": fallback_guesses,
         "prompt_tokens": sum(call["prompt_tokens"] for call in call_usage),
         "completion_tokens": sum(call["completion_tokens"] for call in call_usage),
         "monetary_cost_usd": 0.0,
@@ -203,7 +211,9 @@ def main(argv=None):
         "split": args.split,
         "model": args.model,
         "host": policy.host,
-        "metrics": summarize(results, policy.call_usage),
+        "metrics": summarize(
+            results, policy.call_usage, len(policy.fallback_guesses)
+        ),
     }, indent=2))
 
 

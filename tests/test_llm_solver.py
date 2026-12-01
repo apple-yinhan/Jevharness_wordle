@@ -87,24 +87,25 @@ def test_policy_retries_with_retrieved_legal_suggestions():
     assert len(retry_prompt) < 1000
 
 
-def test_policy_fails_clearly_after_invalid_retries():
+def test_policy_uses_legal_fallback_after_invalid_retries():
     responses = [
         FakeResponse(json.dumps({
-            "message": {"content": "bate"},
+            "message": {"content": "batey"},
             "prompt_eval_count": 40,
             "eval_count": 1,
         }).encode())
-        for _ in range(2)
+        for _ in range(3)
     ]
-    with patch("baselines.llm_solver.urlopen", side_effect=responses):
-        policy = OllamaWordlePolicy(valid_words={"crane"}, max_attempts=2)
-        try:
-            policy({"turn": 1, "max_turns": 6, "history": []})
-            assert False, "expected invalid model responses to fail"
-        except ValueError as exc:
-            assert "after 2 attempts" in str(exc)
-            assert "bate" in str(exc)
-    assert len(policy.call_usage) == 2
+    with (patch("baselines.llm_solver.urlopen", side_effect=responses),
+          patch("baselines.llm_solver.tqdm.write") as warning):
+        policy = OllamaWordlePolicy(
+            valid_words={"bathe", "bates"}, max_attempts=3
+        )
+        guess = policy({"turn": 1, "max_turns": 6, "history": []})
+    assert guess in policy.allowed
+    assert policy.fallback_guesses == [{"response": "batey", "guess": guess}]
+    assert warning.call_count == 1
+    assert len(policy.call_usage) == 3
 
 
 def test_saved_vocabulary_uses_allowed_words_without_split_labels():
@@ -134,11 +135,12 @@ def test_summarize_counts_failed_games_as_seven_turns():
         {"prompt_tokens": 20, "completion_tokens": 3},
         {"prompt_tokens": 30, "completion_tokens": 4},
         {"prompt_tokens": 40, "completion_tokens": 5},
-    ])
+    ], fallback_guesses=1)
     assert metrics["average_turns"] == 5
     assert metrics["success_rate_pct"] == 50
     assert metrics["average_latency_seconds_per_turn"] == 0.025
     assert metrics["llm_calls"] == 4
+    assert metrics["fallback_guesses"] == 1
     assert metrics["prompt_tokens"] == 100
     assert metrics["completion_tokens"] == 14
     assert metrics["monetary_cost_usd"] == 0
