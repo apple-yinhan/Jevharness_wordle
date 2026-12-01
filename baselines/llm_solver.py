@@ -14,7 +14,7 @@ from wordle_env.data import load_words
 from wordle_env.game import play_episode
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_MODEL = "qwen2.5:3b"
+DEFAULT_MODEL = "qwen2.5:7b"
 WORD_VOCABULARY = ROOT / "data" / "allowed.txt"
 _GUESS_RESPONSE = re.compile(
     r"\s*(?:(?:guess|word)\s*(?:is|:|=)\s*)?([a-z]{5})[.!]?\s*",
