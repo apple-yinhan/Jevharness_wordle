@@ -6,6 +6,7 @@
 wordle_env/        game rules, word lists + splits, trusted JevHarness adapter
 baselines/         rule-based baselines (no models)
   entropy_solver.py   greedy max-entropy solver  -> strong rule-based baseline
+  llm_solver.py       local Ollama model queried on every turn
   optimal_tree.py     replays a Wordle-master decision tree (NOT mean-optimal, see below)
 harnesses/         PipelineSpec JSON harnesses
 tests/             pytest unit tests + adapter smoke test
@@ -59,3 +60,22 @@ The Jev harness now has a clear target in setting B: it must average below 3.649
 - start the first Jev harness.
 
 Before any real Jev calls, API keys need to go into `.env`.
+
+## LLM-every-turn baseline
+
+This baseline queries a locally hosted Ollama model once for every Wordle
+turn. It does not need an API key or incur a per-token provider charge. Install
+Ollama, start its local service, and pull a model before evaluating:
+
+```bash
+ollama pull qwen2.5:3b
+python -m baselines.llm_solver --split test --model qwen2.5:3b
+```
+
+The default test evaluation reports average turns (unsolved games count as
+seven, matching `wordle_env.game`), success rate, average latency per LLM call,
+token counts, and direct inference cost. The reported monetary cost is `$0.00`
+for local inference; electricity and hardware costs are excluded rather than
+estimated without measured power usage. Use `--max-games 2` for a small
+connection check before running the full test split. Ollama's local URL can be
+overridden with `--host` or `OLLAMA_HOST`.
