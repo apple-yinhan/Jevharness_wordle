@@ -11,11 +11,13 @@ from urllib.request import Request, urlopen
 from tqdm import tqdm
 
 from wordle_env.data import load_words
-from wordle_env.game import play_episode
+from wordle_env.game import play_episode, score_guess
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_MODEL = "qwen2.5:7b"
+# DEFAULT_MODEL = "qwen2.5:7b"
+DEFAULT_MODEL = "gemma3:4b"
 WORD_VOCABULARY = ROOT / "data" / "allowed.txt"
+ANSWER_VOCABULARY = ROOT / "data" / "answers.txt"
 _GUESS_RESPONSE = re.compile(
     r"\s*(?:(?:guess|word)\s*(?:is|:|=)\s*)?([a-z]{5})[.!]?\s*",
     re.IGNORECASE,
@@ -24,7 +26,7 @@ MAX_ATTEMPTS = 3
 
 
 def load_word_vocabulary(path=WORD_VOCABULARY):
-    """Load the legal five-letter guess list."""
+    """Load legal five-letter guesses."""
     words = Path(path).read_text(encoding="utf-8").split()
     invalid = [word for word in words if not re.fullmatch(r"[a-z]{5}", word)]
     if not words or invalid or len(words) != len(set(words)):
@@ -32,11 +34,23 @@ def load_word_vocabulary(path=WORD_VOCABULARY):
     return tuple(words)
 
 
+def filter_candidates(answer_words, history):
+    """Return possible answers consistent with every observed guess and feedback."""
+    return tuple(
+        answer for answer in answer_words
+        if all(
+            score_guess(turn["guess"], answer) == turn["feedback"]
+            for turn in history
+        )
+    )
+
+
 class OllamaWordlePolicy:
     """Request one guess from a local Ollama model on every game turn."""
 
     def __init__(self, model=DEFAULT_MODEL, host=None, timeout=300,
-                 valid_words=None, max_attempts=MAX_ATTEMPTS):
+                 valid_words=None, answer_words=None,
+                 max_attempts=MAX_ATTEMPTS):
         self.model = model
         self.host = (host or os.environ.get(
             "OLLAMA_HOST", "http://localhost:11434")).rstrip("/")
@@ -44,18 +58,37 @@ class OllamaWordlePolicy:
         if max_attempts < 1:
             raise ValueError("max_attempts must be positive")
         self.max_attempts = max_attempts
-        words = load_word_vocabulary() if valid_words is None else tuple(
+        legal_words = load_word_vocabulary() if valid_words is None else tuple(
             sorted(set(valid_words))
         )
-        invalid = [word for word in words if not re.fullmatch(r"[a-z]{5}", word)]
-        if not words or invalid:
+        if answer_words is None:
+            possible_answers = (
+                load_word_vocabulary(ANSWER_VOCABULARY)
+                if valid_words is None else legal_words
+            )
+        else:
+            possible_answers = tuple(sorted(set(answer_words)))
+        invalid_legal = [
+            word for word in legal_words
+            if not re.fullmatch(r"[a-z]{5}", word)
+        ]
+        invalid_answers = [
+            word for word in possible_answers
+            if not re.fullmatch(r"[a-z]{5}", word)
+        ]
+        if not legal_words or invalid_legal:
             raise ValueError("valid_words must contain five-letter lowercase words")
-        self.valid_words = words
-        self.allowed = frozenset(words)
+        if not possible_answers or invalid_answers:
+            raise ValueError("answer_words must contain five-letter lowercase words")
+        if not set(possible_answers).issubset(legal_words):
+            raise ValueError("every possible answer must also be a legal guess")
+        self.valid_words = legal_words
+        self.allowed = frozenset(legal_words)
+        self.answer_words = possible_answers
         self.call_usage = []
         self.fallback_guesses = []
 
-    def _prompt(self, obs, correction=None, suggestions=()):
+    def _prompt(self, obs, candidates, correction=None, suggestions=()):
         history = obs["history"]
         if history:
             previous = "\n".join(
@@ -68,10 +101,17 @@ class OllamaWordlePolicy:
             "to narrow down the hidden answer. G means correct letter and "
             "position, Y means the letter is present in another position, and "
             "B means the letter is absent (or no copies remain). Respond with "
-            "exactly one lowercase five-letter word and no explanation.\n"
+            "exactly one lowercase five-letter word and no explanation. You may "
+            "choose any legal probe guess, including words outside the candidate "
+            "answer list.\n"
             f'Turn {obs["turn"]} of {obs["max_turns"]}.\n'
             f"Previous guesses and feedback:\n{previous}"
         )
+        if history:
+            prompt += (
+                "\nPossible answers consistent with all feedback so far:\n"
+                f"{', '.join(candidates)}"
+            )
         if correction:
             prompt = (
                 f"{prompt}\nYour previous response was invalid: {correction}. "
@@ -85,6 +125,11 @@ class OllamaWordlePolicy:
         return prompt
 
     def __call__(self, obs):
+        candidates = filter_candidates(self.answer_words, obs["history"])
+        if not candidates:
+            raise ValueError(
+                "No possible answers remain consistent with the game history"
+            )
         correction = None
         suggestions = ()
         last_content = ""
@@ -93,7 +138,9 @@ class OllamaWordlePolicy:
                 "model": self.model,
                 "messages": [{
                     "role": "user",
-                    "content": self._prompt(obs, correction, suggestions),
+                    "content": self._prompt(
+                        obs, candidates, correction, suggestions
+                    ),
                 }],
                 "stream": False,
                 "options": {"temperature": 0},
@@ -133,7 +180,7 @@ class OllamaWordlePolicy:
                 hint = content.strip().lower()
                 suggestions = (
                     get_close_matches(
-                        hint, self.valid_words, n=8, cutoff=0.5
+                        hint, candidates, n=8, cutoff=0.5
                     )
                     if re.fullmatch(r"[a-z]{3,10}", hint) else []
                 )
@@ -143,12 +190,12 @@ class OllamaWordlePolicy:
             if guess not in self.allowed:
                 correction = f"{guess!r} is not an allowed Wordle guess"
                 suggestions = get_close_matches(
-                    guess, self.valid_words, n=8, cutoff=0.5
+                    guess, candidates, n=8, cutoff=0.5
                 )
                 continue
             return guess
 
-        fallback = suggestions[0] if suggestions else self.valid_words[0]
+        fallback = suggestions[0] if suggestions else candidates[0]
         self.fallback_guesses.append({
             "response": last_content,
             "guess": fallback,

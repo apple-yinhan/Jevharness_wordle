@@ -5,8 +5,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 from baselines.llm_solver import (
-    OllamaWordlePolicy, load_word_vocabulary, summarize,
+    OllamaWordlePolicy, filter_candidates, load_word_vocabulary, summarize,
 )
+from wordle_env.game import score_guess
 
 
 class FakeResponse(io.BytesIO):
@@ -24,7 +25,10 @@ def test_policy_calls_ollama_and_parses_labeled_guess():
         "eval_count": 2,
     }).encode())
     obs = {"turn": 2, "max_turns": 6,
-           "history": [{"guess": "salet", "feedback": "BYBBG"}]}
+           "history": [{
+               "guess": "salet",
+               "feedback": score_guess("salet", "crane"),
+           }]}
     with patch("baselines.llm_solver.urlopen", return_value=response) as call:
         policy = OllamaWordlePolicy(model="test-model", valid_words={"crane"})
         assert policy(obs) == "crane"
@@ -33,7 +37,7 @@ def test_policy_calls_ollama_and_parses_labeled_guess():
     payload = json.loads(request.data)
     assert request.full_url == "http://localhost:11434/api/chat"
     assert payload["model"] == "test-model"
-    assert "salet: BYBBG" in payload["messages"][0]["content"]
+    assert "salet: BYBYB" in payload["messages"][0]["content"]
     assert len(payload["messages"][0]["content"]) < 1000
     assert policy.call_usage == [{"prompt_tokens": 40, "completion_tokens": 2}]
 
@@ -61,6 +65,36 @@ def test_policy_retries_four_letter_or_disallowed_guesses():
         retry_payload["messages"][0]["content"].lower()
     )
     assert len(policy.call_usage) == 2
+
+
+def test_candidate_filter_applies_duplicate_letter_feedback():
+    answers = ("sweet", "those", "abide", "crane")
+    history = [{"guess": "eerie", "feedback": "YYBBB"}]
+    assert filter_candidates(answers, history) == ("sweet",)
+
+
+def test_prompt_shows_filtered_candidates_but_allows_legal_probe_guesses():
+    response = FakeResponse(json.dumps({
+        "message": {"content": "probe"},
+        "prompt_eval_count": 40,
+        "eval_count": 1,
+    }).encode())
+    obs = {
+        "turn": 2,
+        "max_turns": 6,
+        "history": [{"guess": "eerie", "feedback": "YYBBB"}],
+    }
+    with patch("baselines.llm_solver.urlopen", return_value=response) as call:
+        policy = OllamaWordlePolicy(
+            valid_words={"sweet", "those", "probe"},
+            answer_words={"sweet", "those"},
+        )
+        assert policy(obs) == "probe"
+
+    prompt = json.loads(call.call_args.args[0].data)["messages"][0]["content"]
+    assert "Possible answers consistent with all feedback so far:\nsweet" in prompt
+    assert "those" not in prompt
+    assert "any legal probe guess" in prompt
 
 
 def test_policy_retries_with_retrieved_legal_suggestions():
@@ -108,18 +142,28 @@ def test_policy_uses_legal_fallback_after_invalid_retries():
     assert len(policy.call_usage) == 3
 
 
-def test_saved_vocabulary_uses_allowed_words_without_split_labels():
-    words = load_word_vocabulary()
-    expected = set(
-        (Path(__file__).resolve().parent.parent / "data" / "allowed.txt")
-        .read_text(encoding="utf-8").split()
+def test_saved_vocabularies_use_allowed_and_answer_lists():
+    legal_words = load_word_vocabulary()
+    data_dir = Path(__file__).resolve().parent.parent / "data"
+    expected_legal = set(
+        (data_dir / "allowed.txt").read_text(encoding="utf-8").split()
     )
-    assert set(words) == expected
-    assert all(len(word) == 5 and word.islower() for word in words)
-    prompt = OllamaWordlePolicy(valid_words=words)._prompt(
-        {"turn": 1, "max_turns": 6, "history": []}
+    answer_words = tuple(
+        (data_dir / "answers.txt").read_text(encoding="utf-8").split()
+    )
+    assert set(legal_words) == expected_legal
+    assert set(answer_words).issubset(legal_words)
+    assert all(
+        len(word) == 5 and word.islower()
+        for word in (*legal_words, *answer_words)
+    )
+    prompt = OllamaWordlePolicy(
+        valid_words=legal_words, answer_words=answer_words
+    )._prompt(
+        {"turn": 1, "max_turns": 6, "history": []}, answer_words
     )
     assert len(prompt) < 1000
+    assert "Possible answers consistent" not in prompt
     assert "train-" not in prompt
     assert "select-" not in prompt
     assert "test-" not in prompt

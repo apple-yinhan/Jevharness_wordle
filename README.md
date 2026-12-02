@@ -82,8 +82,17 @@ can be overridden with `--host` or `OLLAMA_HOST`.
 
 Each response must contain exactly one allowed five-letter word. If the model
 returns malformed output or an invalid word, the baseline retries up to three
-times with a correction prompt and up to eight similar legal words from
-`data/allowed.txt`. If all retries fail, it uses the closest retrieved legal
-word (or the first word in the list if there are no suggestions), logs a
-warning, and increments `fallback_guesses` in the metrics. The invalid model
-response itself is never sent to the game.
+times with a correction prompt and up to eight similar remaining candidates.
+If all retries fail, it uses the closest retrieved candidate (or the first
+remaining candidate if there are no suggestions), logs a warning, and
+increments `fallback_guesses` in the metrics. The invalid model response
+itself is never sent to the game.
+
+The policy validates guesses against `data/allowed.txt`. Separately, it filters
+possible answers from `data/answers.txt` against every guess and feedback in
+the current game. It omits the candidate list on turn one, when there has been
+no feedback to narrow it; on subsequent turns it gives the remaining candidates
+to the LLM. The LLM may still choose any legal probe guess; if retries fail,
+the fallback is selected from the remaining possible answers. This is a hybrid
+LLM-plus-rule-based baseline and assumes the full answer vocabulary is known,
+but never reveals the specific hidden answer.
