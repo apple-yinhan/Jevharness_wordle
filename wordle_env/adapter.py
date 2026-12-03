@@ -22,14 +22,22 @@ _LEGEND = {"G": "right letter, right position",
            "B": "letter not in the word (or no further copies)"}
 
 
-def build_observation(game):
+SETTINGS = ("A", "B")
+
+
+def build_observation(game, setting="A"):
+    """Setting A: the official answer list is observable.
+    Setting B: only the legal-guess list is observable (no answer_pool)."""
+    if setting not in SETTINGS:
+        raise ValueError(f"unknown setting {setting!r}")
     obs = game.observation()
-    obs.update(answer_pool=_ANSWER_POOL, allowed_guesses=_ALLOWED_TEXT,
-               feedback_legend=_LEGEND)
+    obs.update(allowed_guesses=_ALLOWED_TEXT, feedback_legend=_LEGEND)
+    if setting == "A":
+        obs["answer_pool"] = _ANSWER_POOL
     return obs
 
 
-def evaluate_episode(spec, episode, jev, *, capture_traces=True):
+def evaluate_episode(spec, episode, jev, *, capture_traces=True, setting="A"):
     """Score = 7 - turns (solve in 1 -> 6, unsolved or invalid guess -> 0).
 
     Higher is better, as run_evolution requires; mean turns = 7 - mean score.
@@ -42,7 +50,7 @@ def evaluate_episode(spec, episode, jev, *, capture_traces=True):
     memory = {}
     try:
         while not game.done:
-            obs = build_observation(game)
+            obs = build_observation(game, setting)
             light_obs = game.observation()  # constant word lists left out of the record
             before = copy.deepcopy(memory)
             t0 = time.perf_counter()
@@ -91,8 +99,8 @@ def evaluate_episode(spec, episode, jev, *, capture_traces=True):
         raise
 
 
-def evaluate_code_episode(spec, episode, jev, *, capture_traces=True):
+def evaluate_code_episode(spec, episode, jev, *, capture_traces=True, setting="A"):
     """Ablation: the same harness format, but no Jev nodes allowed."""
     if any(node.get("kind") == "jev" for node in spec.get("nodes", [])):
         raise ValueError("The code-only ablation prohibits Jev nodes")
-    return evaluate_episode(spec, episode, jev, capture_traces=capture_traces)
+    return evaluate_episode(spec, episode, jev, capture_traces=capture_traces, setting=setting)

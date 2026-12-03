@@ -63,6 +63,7 @@ class BudgetJev:
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--harness", required=True)
+    p.add_argument("--setting", choices=("A", "B"), default="A")
     p.add_argument("--split", default="train")
     p.add_argument("--games", type=int, default=1)
     p.add_argument("--offset", type=int, default=0)
@@ -82,7 +83,7 @@ def main(argv=None):
     results = []
     for ep in episodes:
         try:
-            r = evaluate_episode(spec, ep, jev)
+            r = evaluate_episode(spec, ep, jev, setting=a.setting)
         except BudgetExceeded as exc:
             print("STOPPED:", exc)
             break
@@ -95,7 +96,7 @@ def main(argv=None):
               "decision ms", [round(t.get("decision_ms", 0)) for t in r.get("traces", [])])
 
     summary = {
-        "harness": a.harness, "mock": a.mock, "games": len(results),
+        "harness": a.harness, "setting": a.setting, "mock": a.mock, "games": len(results),
         "mean_turns": mean(r["turns"] for r in results if r.get("turns")) if results else None,
         "solved": sum(bool(r.get("solved")) for r in results),
         "real_jev_calls": jev.real_calls, "short_circuits": jev.short_circuits,

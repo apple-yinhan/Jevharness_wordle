@@ -17,16 +17,17 @@ ROOT = Path(__file__).resolve().parent.parent
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--harness", required=True)
+    p.add_argument("--setting", choices=("A", "B"), default="A")
     p.add_argument("--split", default="test")
     p.add_argument("--workers", type=int, default=6)
     a = p.parse_args(argv)
     spec = json.loads((ROOT / a.harness).read_text())
     episodes = json.loads((ROOT / "data" / "splits.json").read_text())[a.split]
     with ThreadPoolExecutor(a.workers) as pool:
-        results = list(pool.map(lambda ep: evaluate_code_episode(spec, ep, None, capture_traces=False), episodes))
+        results = list(pool.map(lambda ep: evaluate_code_episode(spec, ep, None, capture_traces=False, setting=a.setting), episodes))
     dist = Counter(r["turns"] for r in results)
     ms = [r["elapsed_ms"] / r["decisions"] for r in results]
-    summary = {"harness": a.harness, "split": a.split, "games": len(results),
+    summary = {"harness": a.harness, "setting": a.setting, "split": a.split, "games": len(results),
                "mean_turns": mean(r["turns"] for r in results),
                "solved": sum(r["solved"] for r in results),
                "turn_distribution_1_to_7": [dist.get(t, 0) for t in range(1, 8)],

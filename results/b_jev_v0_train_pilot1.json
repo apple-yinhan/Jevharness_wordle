@@ -1,0 +1,614 @@
+{
+ "summary": {
+  "harness": "harnesses/b_jev_v0.json",
+  "setting": "B",
+  "mock": false,
+  "games": 1,
+  "mean_turns": 4,
+  "solved": 1,
+  "real_jev_calls": 5,
+  "short_circuits": 3,
+  "cache_hits": 0,
+  "jev_ms_median": 183.21454199030995,
+  "client_stats": {
+   "calls": 5,
+   "cache_hits": 0,
+   "input_tokens": 5113,
+   "output_tokens": 672,
+   "elapsed_ms": 953.2254179939628,
+   "cost_usd": 0.0,
+   "unpriced_calls": 5
+  }
+ },
+ "episodes": [
+  {
+   "episode_id": "train-0000",
+   "answer": "privy",
+   "status": "completed",
+   "error": null,
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "crimp",
+     "feedback": "BGGBY"
+    },
+    {
+     "guess": "privy",
+     "feedback": "GGGGG"
+    }
+   ],
+   "decisions": [
+    {
+     "turn": 1,
+     "action": "tares",
+     "feedback": "BBYBB",
+     "decision_ms": 149.65074975043535,
+     "jev": [
+      {
+       "question": "skip",
+       "options": {
+        "none": "no judgment needed"
+       },
+       "choice": "none",
+       "probabilities": {
+        "none": 1.0
+       },
+       "confidence": 1.0,
+       "local_single_option": true,
+       "cache_hit": null,
+       "usage": {},
+       "elapsed_ms": 0.14983303844928741
+      },
+      {
+       "question": "guess",
+       "options": {
+        "tares": "only option"
+       },
+       "choice": "tares",
+       "probabilities": {
+        "tares": 1.0
+       },
+       "confidence": 1.0,
+       "local_single_option": true,
+       "cache_hit": null,
+       "usage": {},
+       "elapsed_ms": 0.14233263209462166
+      }
+     ]
+    },
+    {
+     "turn": 2,
+     "action": "bound",
+     "feedback": "BBBBB",
+     "decision_ms": 459.30099999532104,
+     "jev": [
+      {
+       "question": "skip",
+       "options": {
+        "none": "no judgment needed"
+       },
+       "choice": "none",
+       "probabilities": {
+        "none": 1.0
+       },
+       "confidence": 1.0,
+       "local_single_option": true,
+       "cache_hit": null,
+       "usage": {},
+       "elapsed_ms": 0.3904169425368309
+      },
+      {
+       "question": "guess",
+       "options": {
+        "bound": "bound: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 2.43; splits the remaining words into 68 feedback groups; worst case 40 words left",
+        "coign": "coign: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 2.45; splits the remaining words into 59 feedback groups; worst case 39 words left",
+        "poind": "poind: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 2.45; splits the remaining words into 61 feedback groups; worst case 38 words left",
+        "lound": "lound: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 2.46; splits the remaining words into 60 feedback groups; worst case 38 words left",
+        "bidon": "bidon: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 2.47; splits the remaining words into 66 feedback groups; worst case 39 words left"
+       },
+       "choice": "bound",
+       "probabilities": {
+        "bound": 0.75,
+        "coign": 0.04,
+        "poind": 0.1,
+        "lound": 0.03,
+        "bidon": 0.08
+       },
+       "confidence": 0.69,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 820,
+        "output_tokens": 56
+       },
+       "elapsed_ms": 246.37720827013254
+      }
+     ]
+    },
+    {
+     "turn": 3,
+     "action": "crimp",
+     "feedback": "BGGBY",
+     "decision_ms": 563.4673750028014,
+     "jev": [
+      {
+       "question": "chirk",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "chirl",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "chirm",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "chirp",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "chirr",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "crick",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "crimp",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "frill",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "frizz",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "griff",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "grill",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "grimy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "gripy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "krill",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "prick",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "pricy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "prill",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "primi",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "primp",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "primy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "privy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "vizir",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "whirl",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "whirr",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "wrick",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "wryly",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 447
+       },
+       "elapsed_ms": 184.31983329355717
+      },
+      {
+       "question": "guess",
+       "options": {
+        "pricy": "pricy: possible answer; estimated chance it is the answer 6.3 percent; estimated turns still needed after this guess 1.33; splits the remaining words into 14 feedback groups; worst case 5 words left",
+        "crimp": "crimp: possible answer; estimated chance it is the answer 7.4 percent; estimated turns still needed after this guess 1.34; splits the remaining words into 15 feedback groups; worst case 5 words left",
+        "pilch": "pilch: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 1.42; splits the remaining words into 15 feedback groups; worst case 4 words left",
+        "chimp": "chimp: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 1.42; splits the remaining words into 15 feedback groups; worst case 5 words left",
+        "psych": "psych: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 1.43; splits the remaining words into 13 feedback groups; worst case 6 words left"
+       },
+       "choice": "crimp",
+       "probabilities": {
+        "pricy": 0.24,
+        "crimp": 0.63,
+        "pilch": 0.1,
+        "chimp": 0.02,
+        "psych": 0.01
+       },
+       "confidence": 0.54,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 812,
+        "output_tokens": 56
+       },
+       "elapsed_ms": 183.45337500795722
+      }
+     ]
+    },
+    {
+     "turn": 4,
+     "action": "privy",
+     "feedback": "GGGGG",
+     "decision_ms": 554.1223338805139,
+     "jev": [
+      {
+       "question": "gripy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 506,
+        "output_tokens": 55
+       },
+       "elapsed_ms": 171.57695861533284
+      },
+      {
+       "question": "prill",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 506,
+        "output_tokens": 55
+       },
+       "elapsed_ms": 171.57695861533284
+      },
+      {
+       "question": "privy",
+       "options": null,
+       "choice": null,
+       "probabilities": null,
+       "confidence": null,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 506,
+        "output_tokens": 55
+       },
+       "elapsed_ms": 171.57695861533284
+      },
+      {
+       "question": "guess",
+       "options": {
+        "privy": "privy: possible answer; estimated chance it is the answer 46.2 percent; estimated turns still needed after this guess 0.54; splits the remaining words into 3 feedback groups; worst case 1 words left",
+        "gripy": "gripy: possible answer; estimated chance it is the answer 32.7 percent; estimated turns still needed after this guess 0.67; splits the remaining words into 3 feedback groups; worst case 1 words left",
+        "prill": "prill: possible answer; estimated chance it is the answer 21.2 percent; estimated turns still needed after this guess 0.79; splits the remaining words into 3 feedback groups; worst case 1 words left",
+        "galvo": "galvo: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 1.0; splits the remaining words into 3 feedback groups; worst case 1 words left",
+        "gavel": "gavel: probe word (cannot be the answer); estimated chance it is the answer 0.0 percent; estimated turns still needed after this guess 1.0; splits the remaining words into 3 feedback groups; worst case 1 words left"
+       },
+       "choice": "privy",
+       "probabilities": {
+        "privy": 0.94,
+        "gripy": 0.05,
+        "prill": 0.01,
+        "galvo": 0.0,
+        "gavel": 0.0
+       },
+       "confidence": 0.92,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 770,
+        "output_tokens": 58
+       },
+       "elapsed_ms": 176.7269168049097
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

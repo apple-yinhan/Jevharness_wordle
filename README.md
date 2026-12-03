@@ -9,10 +9,14 @@ baselines/         baselines that do not use Jev
   freq_prior_solver.py  setting B entropy solver with a word-frequency prior
   llm_solver.py         local Ollama model queried on every turn
   optimal_tree.py       replays a Wordle-master decision tree (NOT mean-optimal, see below)
-harnesses/         JevHarness PipelineSpec harnesses (+ the Python source of their code nodes)
-  jev_v0.json           code filters + ranks top-5 guesses with features, Jev picks one
-  code_only_v0.json     ablation: same code, always takes the top-ranked guess (no Jev)
-  jev_minimal.json      code only filters candidates, Jev picks among all of them
+harnesses/         JevHarness PipelineSpec harnesses; src/ holds the Python source of their code nodes
+  jev_v0.json           [A] code filters + ranks top-5 guesses with features, Jev picks one
+  code_only_v0.json     [A] ablation: same code, always takes the top-ranked guess (no Jev)
+  jev_minimal.json      [A] code only filters candidates, Jev picks among all of them
+  b_jev_v0.json         [B] Jev judges which candidates look like Wordle answers (prior),
+                            code ranks guesses with that prior, Jev picks among the top 5
+  b_jev_prior_only.json [B] ablation: Jev prior + code ranking, take top-1
+  b_code_only.json      [B] ablation: uniform prior + code ranking, take top-1 (no Jev)
 experiments/       run_jev.py (budget-guarded Jev runs), run_code_only.py, compact.py
 results/           compact per-game / per-decision results (committed)
 runs/              Jev response cache and full raw traces (git-ignored, can be 100s of MB)
@@ -44,6 +48,8 @@ Running harnesses:
 .venv/bin/python -m experiments.run_jev --harness harnesses/jev_v0.json --split test --games 348 --max-calls 1500
 # code-only ablation, no Jev
 .venv/bin/python -m experiments.run_code_only --harness harnesses/code_only_v0.json --split test
+# setting B (the harness does not see the answer list): add --setting B
+.venv/bin/python -m experiments.run_code_only --harness harnesses/b_code_only.json --setting B --split test
 ```
 
 `run_jev.py` protects the budget: a question with a single option is answered locally
@@ -155,3 +161,40 @@ Jev pricing is about $0.042 per million input tokens (output free, third-party f
 4. **Jev beats the LLM baseline, but mostly by construction.** Jev can only pick real candidates, so it never makes the poor guesses the 7B model makes, and it was given a strong fixed opener.
 
 **Next steps.** Setting A is close to saturated (the gap to the upper bound is 0.046 turns), so GEPA evolution there has little room. We plan to run the Jev and GEPA experiments in **setting B** (only the legal word list is known). There the code-only entropy solver falls to 4.011 (3.649 with a word-frequency prior), and judging which candidate looks like a real Wordle answer is exactly the kind of decision Jev is built for. This needs: a setting-B adapter, a setting-B v0 harness, then code-only vs. Jev, then GEPA.
+
+## Progress 20261203 (2): setting B harness
+
+**Setting B in the adapter.** `evaluate_episode(..., setting="B")` (and `--setting B` in the runners) removes `answer_pool` from the observation, so the harness only knows the 12,972 legal words. Setting A stays the default.
+
+**Harness design (`b_jev_v0`).** Code computes, Jev judges:
+
+1. `filter` (Python): keeps every legal word that fits all feedback so far.
+2. `prior` (Jev, one request): for each remaining word, a `noul` question "could this be the answer of a daily Wordle puzzle?". One request holds up to 255 questions. With more than 255 words (often on turn 2) or only one word, no request is sent and the prior is uniform.
+3. `rank` (Python): uses Jev's probabilities as weights. For the 150 most likely words plus 40 probe words, it computes the chance of winning now, the expected turns still needed, the number of feedback groups and the worst case. It keeps the top 5.
+4. `ask` (Jev, choice): picks one of the 5, each described with those numbers.
+
+Opener is `tares` (the best uniform-prior opener). Each decision with Jev makes two sequential calls, about 450–560 ms in total.
+
+**Results so far.**
+
+| Method (setting B, test split) | Mean turns | Solved | Status |
+|---|---|---|---|
+| Entropy solver, uniform prior (no Jev) | 4.011 | 100% | done |
+| `b_code_only`: our harness code, uniform prior (no Jev) | **4.063** | 100% | done (select 3.905, train 3.983) |
+| Entropy solver + `wordfreq` prior (no Jev) | 3.649 | 99.7% | done |
+| `b_jev_prior_only`: Jev prior + code top-1 | ? | ? | next |
+| `b_jev_v0`: Jev prior + Jev choice | ? | ? | next |
+| Entropy solver, answer list known (setting A, reference) | 3.431 | 100% | done |
+
+**One paid pilot game (`privy`, train).** `b_jev_v0` solved it in 4 turns; `b_code_only` needed 5. On turn 4, three words fit (`privy`, `gripy`, `prill`). The uniform code guessed the obscure `gripy` first; the Jev prior gave `privy` 46%, `gripy` 33%, `prill` 21%, and Jev chose `privy`. The prior is useful but not sharp: an obscure word still got 33%. The game used 5 paid calls and 5,113 input tokens (about $0.0002). A prior request with 255 questions can reach about 20k tokens.
+
+## Next steps
+
+All costs below are estimates at about $0.042 per million input tokens. Total Jev spend so far is about $0.014 of the $5 budget.
+
+1. **Setting B, test split: run both Jev variants** (`b_jev_prior_only` and `b_jev_v0`), with a cap of 2,000 calls each. Estimated cost: $0.15–0.25 in total; the prior-only run reuses cached prior responses. This answers the key question: can Jev's judgment beat the `wordfreq` prior (3.649)? `b_jev_prior_only` vs `b_code_only` measures the value of the Jev prior; `b_jev_v0` vs `b_jev_prior_only` measures the value of the final Jev choice.
+2. **Fix the evaluation protocol before GEPA.** The test split must be used only once per final harness. From here on, harness changes are judged on train and select; test runs are reported only for frozen harnesses (v0 now, and the GEPA winner later).
+3. **GEPA evolution in setting B** (`run_evolution`, 5 rounds) starting from `b_jev_v0`, on the train split, with selection on the select split (347 games, or a subset if needed). The likely places to improve are the wording of the prior question (it still gives obscure words like `gripy` 33%), the cap of 255 words (turn 2 often has more), and the probe-word heuristic, which ignores letter positions. Open question: which reflection LLM to use. The plan is the local Claude CLI (`configs/claude_local.json` in JevHarness), so reflection does not use the Jev budget. Rough Jev cost: $0.5–1.5, depending on the select-set size.
+4. **Freeze the selected harness and evaluate it once on test** (about $0.15). Report: mean turns, solve rate, latency per decision, cost per game.
+5. **Missing baseline data.** The qwen2.5:7b run did not save latency or token counts. Rerun it on test with per-game logging (local, free) so the latency and cost comparison in the proposal can be made.
+6. **Write-up.** Main tables for settings A and B, the ablations (code-only, minimal Jev, prior-only), GEPA progress per round, and failure cases (one-letter traps such as `_aunt` and `_aste`, obscure candidates).

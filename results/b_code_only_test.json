@@ -1,0 +1,8462 @@
+{
+ "summary": {
+  "harness": "harnesses/b_code_only.json",
+  "setting": "B",
+  "split": "test",
+  "games": 348,
+  "mean_turns": 4.063218390804598,
+  "solved": 348,
+  "turn_distribution_1_to_7": [
+   0,
+   1,
+   71,
+   192,
+   73,
+   11,
+   0
+  ],
+  "median_ms_per_decision": 278.79893546923995
+ },
+ "episodes": [
+  {
+   "episode_id": "test-0000",
+   "answer": "rajah",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYBB"
+    },
+    {
+     "guess": "kylin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bazar",
+     "feedback": "BGBGY"
+    },
+    {
+     "guess": "rajah",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0001",
+   "answer": "cleat",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "leapt",
+     "feedback": "YYYBG"
+    },
+    {
+     "guess": "bleat",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "cleat",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0002",
+   "answer": "unzip",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBGY"
+    },
+    {
+     "guess": "bumph",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "unzip",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0003",
+   "answer": "savvy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "pylon",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "misch",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "gawsy",
+     "feedback": "BGBYG"
+    },
+    {
+     "guess": "savvy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0004",
+   "answer": "awash",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "shalm",
+     "feedback": "YYGBB"
+    },
+    {
+     "guess": "abash",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "awash",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0005",
+   "answer": "belch",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "glebe",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "belch",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0006",
+   "answer": "noise",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "YBGYG"
+    },
+    {
+     "guess": "noise",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0007",
+   "answer": "sauna",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "pylon",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "hansa",
+     "feedback": "BGYYG"
+    },
+    {
+     "guess": "sauna",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0008",
+   "answer": "flora",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "claro",
+     "feedback": "BGYGY"
+    },
+    {
+     "guess": "flora",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0009",
+   "answer": "louse",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "YBBBG"
+    },
+    {
+     "guess": "would",
+     "feedback": "BGGYB"
+    },
+    {
+     "guess": "louse",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0010",
+   "answer": "myrrh",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "myrrh",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0011",
+   "answer": "young",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "bundy",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "young",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0012",
+   "answer": "spore",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "dipso",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "spore",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0013",
+   "answer": "cacao",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "mucho",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "bacco",
+     "feedback": "BGGYG"
+    },
+    {
+     "guess": "cacao",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0014",
+   "answer": "snuck",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "chunk",
+     "feedback": "YBGYG"
+    },
+    {
+     "guess": "snuck",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0015",
+   "answer": "piano",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBYY"
+    },
+    {
+     "guess": "amino",
+     "feedback": "YBYGG"
+    },
+    {
+     "guess": "piano",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0016",
+   "answer": "quack",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "amuck",
+     "feedback": "YBYGG"
+    },
+    {
+     "guess": "quack",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0017",
+   "answer": "excel",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "pubic",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "cleek",
+     "feedback": "YYYGB"
+    },
+    {
+     "guess": "excel",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0018",
+   "answer": "duvet",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBGB"
+    },
+    {
+     "guess": "nould",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "duvet",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0019",
+   "answer": "amply",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "flamy",
+     "feedback": "BYYYG"
+    },
+    {
+     "guess": "amply",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0020",
+   "answer": "gloss",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "plouk",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "gawcy",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "globs",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "gloms",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "gloss",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0021",
+   "answer": "idiot",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "pivot",
+     "feedback": "BYBGG"
+    },
+    {
+     "guess": "idiot",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0022",
+   "answer": "plate",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "leapt",
+     "feedback": "YYGYY"
+    },
+    {
+     "guess": "plate",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0023",
+   "answer": "unfit",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBGY"
+    },
+    {
+     "guess": "inwit",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "unfit",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0024",
+   "answer": "hippy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "pigmy",
+     "feedback": "YGBBG"
+    },
+    {
+     "guess": "dzhos",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "hippy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0025",
+   "answer": "viola",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "aioli",
+     "feedback": "YGGGB"
+    },
+    {
+     "guess": "viola",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0026",
+   "answer": "farce",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGGYB"
+    },
+    {
+     "guess": "gleby",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "pavan",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "darre",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "farce",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0027",
+   "answer": "scary",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "pouch",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "scarf",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "scary",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0028",
+   "answer": "saint",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBY"
+    },
+    {
+     "guess": "linty",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "saint",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0029",
+   "answer": "zesty",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYY"
+    },
+    {
+     "guess": "spite",
+     "feedback": "YBBGY"
+    },
+    {
+     "guess": "festy",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "yesty",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "zesty",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0030",
+   "answer": "expel",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "pubic",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "elpee",
+     "feedback": "GYGGB"
+    },
+    {
+     "guess": "expel",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0031",
+   "answer": "heavy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "phage",
+     "feedback": "BYGBY"
+    },
+    {
+     "guess": "heavy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0032",
+   "answer": "hoist",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "YYYBG"
+    },
+    {
+     "guess": "gosht",
+     "feedback": "BGYYG"
+    },
+    {
+     "guess": "hoist",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0033",
+   "answer": "spend",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "GYBGB"
+    },
+    {
+     "guess": "scend",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "shend",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "spend",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0034",
+   "answer": "lodge",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YGBYB"
+    },
+    {
+     "guess": "lodge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0035",
+   "answer": "bitty",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "wifty",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "bitty",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0036",
+   "answer": "blitz",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "glift",
+     "feedback": "BGGBY"
+    },
+    {
+     "guess": "blitz",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0037",
+   "answer": "genie",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "genie",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0038",
+   "answer": "water",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGYGB"
+    },
+    {
+     "guess": "domal",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "cheep",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "gater",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "rater",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "water",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0039",
+   "answer": "erupt",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYYB"
+    },
+    {
+     "guess": "retie",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "yupon",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "erupt",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0040",
+   "answer": "share",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYY"
+    },
+    {
+     "guess": "sewar",
+     "feedback": "GYBYY"
+    },
+    {
+     "guess": "ancho",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "share",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0041",
+   "answer": "funky",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "dungy",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "kopje",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "funky",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0042",
+   "answer": "dwarf",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "chara",
+     "feedback": "BBGGB"
+    },
+    {
+     "guess": "dwarf",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0043",
+   "answer": "baggy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "bifid",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "baggy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0044",
+   "answer": "pulse",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "YBBBG"
+    },
+    {
+     "guess": "would",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "bulse",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "mulse",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "pulse",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0045",
+   "answer": "kayak",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "yacka",
+     "feedback": "YGBYY"
+    },
+    {
+     "guess": "kayak",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0046",
+   "answer": "silly",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GBYGG"
+    },
+    {
+     "guess": "silly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0047",
+   "answer": "waxen",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "lynch",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "waked",
+     "feedback": "GGBGB"
+    },
+    {
+     "guess": "waxen",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0048",
+   "answer": "ebony",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "enjoy",
+     "feedback": "GYBYG"
+    },
+    {
+     "guess": "ebony",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0049",
+   "answer": "apply",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "flamy",
+     "feedback": "BYYBG"
+    },
+    {
+     "guess": "apply",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0050",
+   "answer": "train",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYYBB"
+    },
+    {
+     "guess": "trait",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "traik",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "trail",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "train",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0051",
+   "answer": "verge",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "goyim",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "cerge",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "verge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0052",
+   "answer": "puppy",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "pygmy",
+     "feedback": "GBBBG"
+    },
+    {
+     "guess": "puddy",
+     "feedback": "GGBBG"
+    },
+    {
+     "guess": "puffy",
+     "feedback": "GGBBG"
+    },
+    {
+     "guess": "puppy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0053",
+   "answer": "hinge",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "genie",
+     "feedback": "YBGYG"
+    },
+    {
+     "guess": "abmho",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "hinge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0054",
+   "answer": "blush",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "blush",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0055",
+   "answer": "drone",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "BGGYG"
+    },
+    {
+     "guess": "ankle",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "drone",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0056",
+   "answer": "brave",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "GYGYB"
+    },
+    {
+     "guess": "amnic",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "brake",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "brave",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0057",
+   "answer": "lemon",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "begun",
+     "feedback": "BGBBG"
+    },
+    {
+     "guess": "felon",
+     "feedback": "BGYGG"
+    },
+    {
+     "guess": "lemon",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0058",
+   "answer": "friar",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "braai",
+     "feedback": "BGBGY"
+    },
+    {
+     "guess": "friar",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0059",
+   "answer": "final",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "vinal",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "binal",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "final",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0060",
+   "answer": "dried",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "awful",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "cried",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "dried",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0061",
+   "answer": "mangy",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBGGG"
+    },
+    {
+     "guess": "mangy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0062",
+   "answer": "tango",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GGBBB"
+    },
+    {
+     "guess": "kylin",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "tanga",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "tango",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0063",
+   "answer": "burst",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBGBY"
+    },
+    {
+     "guess": "upbow",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "burst",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0064",
+   "answer": "cargo",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "comby",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "carol",
+     "feedback": "GGGYB"
+    },
+    {
+     "guess": "cargo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0065",
+   "answer": "tunic",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "piony",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "tunic",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0066",
+   "answer": "anime",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "genoa",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "anime",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0067",
+   "answer": "amiss",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "miked",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "amias",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "amiss",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0068",
+   "answer": "truth",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBYBB"
+    },
+    {
+     "guess": "choil",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "truth",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0069",
+   "answer": "riper",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "riper",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0070",
+   "answer": "extra",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYYYB"
+    },
+    {
+     "guess": "peart",
+     "feedback": "BYYGY"
+    },
+    {
+     "guess": "antre",
+     "feedback": "YBGGY"
+    },
+    {
+     "guess": "extra",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0071",
+   "answer": "tried",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBYGB"
+    },
+    {
+     "guess": "irony",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "tried",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0072",
+   "answer": "tubal",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "hinky",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "topaz",
+     "feedback": "GBBGB"
+    },
+    {
+     "guess": "tubal",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0073",
+   "answer": "flame",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "glace",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "flake",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "flame",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0074",
+   "answer": "rouse",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "dipso",
+     "feedback": "BBBGY"
+    },
+    {
+     "guess": "brose",
+     "feedback": "BYYGG"
+    },
+    {
+     "guess": "rouse",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0075",
+   "answer": "extol",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "GYBYB"
+    },
+    {
+     "guess": "ethyl",
+     "feedback": "GYBBG"
+    },
+    {
+     "guess": "extol",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0076",
+   "answer": "evict",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "GBGYB"
+    },
+    {
+     "guess": "edict",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "evict",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0077",
+   "answer": "dingo",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBYY"
+    },
+    {
+     "guess": "pudgy",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "dingo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0078",
+   "answer": "butch",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "baked",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "butch",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0079",
+   "answer": "broil",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "milch",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "broil",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0080",
+   "answer": "agent",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "leapt",
+     "feedback": "BYYBG"
+    },
+    {
+     "guess": "chang",
+     "feedback": "BBYGY"
+    },
+    {
+     "guess": "agent",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0081",
+   "answer": "whiny",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "dying",
+     "feedback": "BYGGB"
+    },
+    {
+     "guess": "whiny",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0082",
+   "answer": "ramen",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYGB"
+    },
+    {
+     "guess": "glyph",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "ewked",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "caman",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "ramen",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0083",
+   "answer": "ghost",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "YGGBG"
+    },
+    {
+     "guess": "ghost",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0084",
+   "answer": "fiery",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "fling",
+     "feedback": "GBYBB"
+    },
+    {
+     "guess": "fiery",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0085",
+   "answer": "quote",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "bunco",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "quote",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0086",
+   "answer": "slice",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "GBGBG"
+    },
+    {
+     "guess": "plack",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "slice",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0087",
+   "answer": "spoke",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "GBBBG"
+    },
+    {
+     "guess": "cloop",
+     "feedback": "BBGBY"
+    },
+    {
+     "guess": "spode",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "spoke",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0088",
+   "answer": "trash",
+   "turns": 2,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYYBY"
+    },
+    {
+     "guess": "trash",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0089",
+   "answer": "began",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "GBYYB"
+    },
+    {
+     "guess": "began",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0090",
+   "answer": "putty",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bufty",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "agape",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "putty",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0091",
+   "answer": "natal",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "GBBYB"
+    },
+    {
+     "guess": "natal",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0092",
+   "answer": "juicy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "khoum",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "juicy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0093",
+   "answer": "gawky",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "chump",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "gabby",
+     "feedback": "GGBBG"
+    },
+    {
+     "guess": "gawky",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0094",
+   "answer": "beady",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "GBGBY"
+    },
+    {
+     "guess": "beady",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0095",
+   "answer": "begat",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "leapt",
+     "feedback": "BGYBG"
+    },
+    {
+     "guess": "begat",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0096",
+   "answer": "ample",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "pelma",
+     "feedback": "YYYYY"
+    },
+    {
+     "guess": "ample",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0097",
+   "answer": "liver",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "filmy",
+     "feedback": "BGYBB"
+    },
+    {
+     "guess": "bevel",
+     "feedback": "BBGGY"
+    },
+    {
+     "guess": "liver",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0098",
+   "answer": "edict",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "GBGYB"
+    },
+    {
+     "guess": "edict",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0099",
+   "answer": "creek",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bulgy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "fehme",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "creek",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0100",
+   "answer": "pivot",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "pivot",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0101",
+   "answer": "detox",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "depot",
+     "feedback": "GGBGY"
+    },
+    {
+     "guess": "detox",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0102",
+   "answer": "jazzy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "bumph",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "decaf",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "jazzy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0103",
+   "answer": "crepe",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "YGBBG"
+    },
+    {
+     "guess": "combe",
+     "feedback": "GBBBG"
+    },
+    {
+     "guess": "crepe",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0104",
+   "answer": "spear",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYY"
+    },
+    {
+     "guess": "sewar",
+     "feedback": "GYBGG"
+    },
+    {
+     "guess": "bumph",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "spear",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0105",
+   "answer": "leper",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "repeg",
+     "feedback": "YGGGB"
+    },
+    {
+     "guess": "leper",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0106",
+   "answer": "anode",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "decan",
+     "feedback": "YYBYY"
+    },
+    {
+     "guess": "anode",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0107",
+   "answer": "caput",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "chump",
+     "feedback": "GBYBY"
+    },
+    {
+     "guess": "caput",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0108",
+   "answer": "ruder",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "ceder",
+     "feedback": "BBGGG"
+    },
+    {
+     "guess": "ruder",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0109",
+   "answer": "straw",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYGBY"
+    },
+    {
+     "guess": "strap",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "gawky",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "straw",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0110",
+   "answer": "climb",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GBYYB"
+    },
+    {
+     "guess": "bodhi",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "climb",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0111",
+   "answer": "fjord",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "fiord",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "fjord",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0112",
+   "answer": "local",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YGYBB"
+    },
+    {
+     "guess": "focal",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "local",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0113",
+   "answer": "minus",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "plouk",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "finch",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "minus",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0114",
+   "answer": "frock",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "crool",
+     "feedback": "YGGBB"
+    },
+    {
+     "guess": "frock",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0115",
+   "answer": "crony",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYBGB"
+    },
+    {
+     "guess": "picky",
+     "feedback": "BBYBG"
+    },
+    {
+     "guess": "crony",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0116",
+   "answer": "flush",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "blush",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "flush",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0117",
+   "answer": "clash",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "shalm",
+     "feedback": "YYGYB"
+    },
+    {
+     "guess": "becap",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "clash",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0118",
+   "answer": "abort",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "orant",
+     "feedback": "YYYBG"
+    },
+    {
+     "guess": "abort",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0119",
+   "answer": "allow",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYGBB"
+    },
+    {
+     "guess": "aglow",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "ablow",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "allow",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0120",
+   "answer": "glove",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "begun",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "glove",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0121",
+   "answer": "abyss",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "dumpy",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "aways",
+     "feedback": "GBBYG"
+    },
+    {
+     "guess": "abyss",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0122",
+   "answer": "worry",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BGBBG"
+    },
+    {
+     "guess": "chank",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "gormy",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "forby",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "worry",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0123",
+   "answer": "shard",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "pouch",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "shard",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0124",
+   "answer": "sassy",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "pylon",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "misch",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "bassy",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "gassy",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "sassy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0125",
+   "answer": "aloft",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "aloin",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "aloft",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0126",
+   "answer": "deity",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "YBGGB"
+    },
+    {
+     "guess": "deity",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0127",
+   "answer": "cater",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGYGB"
+    },
+    {
+     "guess": "domal",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "cheep",
+     "feedback": "GBBGB"
+    },
+    {
+     "guess": "cater",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0128",
+   "answer": "floss",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "plouk",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "gawcy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "floss",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0129",
+   "answer": "shady",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "shalm",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "dykon",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "shady",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0130",
+   "answer": "black",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "bumph",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "black",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0131",
+   "answer": "state",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYY"
+    },
+    {
+     "guess": "stale",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "aking",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "stade",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "state",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0132",
+   "answer": "murky",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "charm",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "murky",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0133",
+   "answer": "ombre",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "BYYBG"
+    },
+    {
+     "guess": "linum",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "ombre",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0134",
+   "answer": "teeth",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBBYB"
+    },
+    {
+     "guess": "chino",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "teeth",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0135",
+   "answer": "batch",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "chump",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "bewig",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "batch",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0136",
+   "answer": "aback",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "amuck",
+     "feedback": "GBBGG"
+    },
+    {
+     "guess": "aback",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0137",
+   "answer": "swung",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "chunk",
+     "feedback": "BBGGB"
+    },
+    {
+     "guess": "swung",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0138",
+   "answer": "snort",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYBY"
+    },
+    {
+     "guess": "roust",
+     "feedback": "YYBYG"
+    },
+    {
+     "guess": "ankhs",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "snort",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0139",
+   "answer": "elide",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YBGYB"
+    },
+    {
+     "guess": "elide",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0140",
+   "answer": "judge",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "bunde",
+     "feedback": "BGBYG"
+    },
+    {
+     "guess": "flimp",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "judge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0141",
+   "answer": "brake",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "GYGYB"
+    },
+    {
+     "guess": "amnic",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "brake",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0142",
+   "answer": "sniff",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "swink",
+     "feedback": "GBGYB"
+    },
+    {
+     "guess": "sniff",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0143",
+   "answer": "etude",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "GBBYG"
+    },
+    {
+     "guess": "ethne",
+     "feedback": "GGBBG"
+    },
+    {
+     "guess": "etude",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0144",
+   "answer": "bible",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "ickle",
+     "feedback": "YBBGG"
+    },
+    {
+     "guess": "fille",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "bible",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0145",
+   "answer": "sharp",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "pouch",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "sharp",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0146",
+   "answer": "satyr",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGYBY"
+    },
+    {
+     "guess": "rasta",
+     "feedback": "YGYYB"
+    },
+    {
+     "guess": "satyr",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0147",
+   "answer": "avoid",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBGB"
+    },
+    {
+     "guess": "addio",
+     "feedback": "GYBGY"
+    },
+    {
+     "guess": "avoid",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0148",
+   "answer": "truss",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBYBG"
+    },
+    {
+     "guess": "yogin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "truss",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0149",
+   "answer": "reach",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "BGGYB"
+    },
+    {
+     "guess": "reame",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "reach",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0150",
+   "answer": "soggy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GGBBG"
+    },
+    {
+     "guess": "phang",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soggy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0151",
+   "answer": "grimy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "crimp",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "grimy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0152",
+   "answer": "hippo",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "dimbo",
+     "feedback": "BGBBG"
+    },
+    {
+     "guess": "gippo",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "hippo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0153",
+   "answer": "endow",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "epode",
+     "feedback": "GBYYB"
+    },
+    {
+     "guess": "endow",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0154",
+   "answer": "pansy",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "pylon",
+     "feedback": "GYBBY"
+    },
+    {
+     "guess": "pansy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0155",
+   "answer": "foist",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "YBYBG"
+    },
+    {
+     "guess": "foist",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0156",
+   "answer": "abide",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "YBYBY"
+    },
+    {
+     "guess": "abide",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0157",
+   "answer": "canoe",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBYB"
+    },
+    {
+     "guess": "cling",
+     "feedback": "GBBYB"
+    },
+    {
+     "guess": "canoe",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0158",
+   "answer": "sewer",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGY"
+    },
+    {
+     "guess": "pilow",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "sewer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0159",
+   "answer": "ridge",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "BYBYG"
+    },
+    {
+     "guess": "ridge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0160",
+   "answer": "wrath",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "orant",
+     "feedback": "BGGBY"
+    },
+    {
+     "guess": "frati",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "praty",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "wrath",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0161",
+   "answer": "depot",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "depot",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0162",
+   "answer": "print",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "fruit",
+     "feedback": "BGBYG"
+    },
+    {
+     "guess": "gript",
+     "feedback": "BGGYG"
+    },
+    {
+     "guess": "print",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0163",
+   "answer": "macro",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYBB"
+    },
+    {
+     "guess": "kylin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bazar",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "faurd",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "macro",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0164",
+   "answer": "plunk",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "blunk",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "flunk",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "plunk",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0165",
+   "answer": "swami",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "shalm",
+     "feedback": "GBGBY"
+    },
+    {
+     "guess": "wicky",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "swami",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0166",
+   "answer": "hoard",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "board",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "hoard",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0167",
+   "answer": "dilly",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "fugly",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "bandh",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "dilly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0168",
+   "answer": "logic",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YGYGB"
+    },
+    {
+     "guess": "logic",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0169",
+   "answer": "beset",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBGY"
+    },
+    {
+     "guess": "plink",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "steem",
+     "feedback": "YYYGB"
+    },
+    {
+     "guess": "beset",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0170",
+   "answer": "parse",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGGYY"
+    },
+    {
+     "guess": "scamp",
+     "feedback": "YBYBY"
+    },
+    {
+     "guess": "parse",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0171",
+   "answer": "cagey",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "lynch",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "cagey",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0172",
+   "answer": "splat",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBY"
+    },
+    {
+     "guess": "slant",
+     "feedback": "GYYBG"
+    },
+    {
+     "guess": "splat",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0173",
+   "answer": "alibi",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "pibal",
+     "feedback": "BYYYY"
+    },
+    {
+     "guess": "alibi",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0174",
+   "answer": "eaten",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBGB"
+    },
+    {
+     "guess": "loden",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "eaten",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0175",
+   "answer": "imply",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "bigly",
+     "feedback": "BYBGG"
+    },
+    {
+     "guess": "imply",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0176",
+   "answer": "right",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "fruit",
+     "feedback": "BYBYG"
+    },
+    {
+     "guess": "chirt",
+     "feedback": "BYYYG"
+    },
+    {
+     "guess": "right",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0177",
+   "answer": "prawn",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "brawn",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "drawn",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "prawn",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0178",
+   "answer": "mummy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "pygmy",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "dummy",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "mummy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0179",
+   "answer": "torso",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBGBY"
+    },
+    {
+     "guess": "torsi",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "torsk",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "torso",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0180",
+   "answer": "scrap",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYGBY"
+    },
+    {
+     "guess": "copay",
+     "feedback": "YBYGB"
+    },
+    {
+     "guess": "scrap",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0181",
+   "answer": "stock",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "GBGBY"
+    },
+    {
+     "guess": "dykon",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "stock",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0182",
+   "answer": "alive",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BGYBB"
+    },
+    {
+     "guess": "ogmic",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "alike",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "alive",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0183",
+   "answer": "fence",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "munch",
+     "feedback": "BBGGB"
+    },
+    {
+     "guess": "fence",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0184",
+   "answer": "smock",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "chunk",
+     "feedback": "YBBBG"
+    },
+    {
+     "guess": "smock",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0185",
+   "answer": "crier",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "brief",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "crier",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0186",
+   "answer": "wrest",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYYY"
+    },
+    {
+     "guess": "yowie",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "wrest",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0187",
+   "answer": "petty",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "YBBGB"
+    },
+    {
+     "guess": "gonch",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "betty",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "jetty",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "petty",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0188",
+   "answer": "envoy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BYBBG"
+    },
+    {
+     "guess": "enjoy",
+     "feedback": "GGBGG"
+    },
+    {
+     "guess": "envoy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0189",
+   "answer": "elude",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "blude",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "elude",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0190",
+   "answer": "boast",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBY"
+    },
+    {
+     "guess": "slant",
+     "feedback": "YBGBG"
+    },
+    {
+     "guess": "bough",
+     "feedback": "GGBBB"
+    },
+    {
+     "guess": "boast",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0191",
+   "answer": "gamer",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYGB"
+    },
+    {
+     "guess": "glyph",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "gager",
+     "feedback": "GGBGG"
+    },
+    {
+     "guess": "gamer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0192",
+   "answer": "exult",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "GYBYB"
+    },
+    {
+     "guess": "ethyl",
+     "feedback": "GYBBY"
+    },
+    {
+     "guess": "exult",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0193",
+   "answer": "still",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "GBBBY"
+    },
+    {
+     "guess": "linky",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "stilb",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "still",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0194",
+   "answer": "pried",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "GBGBG"
+    },
+    {
+     "guess": "pried",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0195",
+   "answer": "wedge",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "bunde",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "hedge",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "kedge",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "wedge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0196",
+   "answer": "frost",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYBY"
+    },
+    {
+     "guess": "roust",
+     "feedback": "YYBGG"
+    },
+    {
+     "guess": "crost",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "frost",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0197",
+   "answer": "venue",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "munch",
+     "feedback": "BYGBB"
+    },
+    {
+     "guess": "venue",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0198",
+   "answer": "cloak",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GYYBB"
+    },
+    {
+     "guess": "cloak",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0199",
+   "answer": "baton",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "canto",
+     "feedback": "BGYYY"
+    },
+    {
+     "guess": "baton",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0200",
+   "answer": "stave",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYY"
+    },
+    {
+     "guess": "stale",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "aking",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "stade",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "state",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "stave",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0201",
+   "answer": "tidal",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "hinky",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "tical",
+     "feedback": "GGBGG"
+    },
+    {
+     "guess": "tidal",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0202",
+   "answer": "wreck",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "gimpy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "wreck",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0203",
+   "answer": "filth",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "milty",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "filth",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0204",
+   "answer": "slime",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "GBGBG"
+    },
+    {
+     "guess": "plack",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "slide",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "slime",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0205",
+   "answer": "plead",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BGYBG"
+    },
+    {
+     "guess": "eliad",
+     "feedback": "YGBGG"
+    },
+    {
+     "guess": "plead",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0206",
+   "answer": "mince",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "genie",
+     "feedback": "BBGYG"
+    },
+    {
+     "guess": "zymic",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "mince",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0207",
+   "answer": "budge",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "bunde",
+     "feedback": "GGBYG"
+    },
+    {
+     "guess": "budge",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0208",
+   "answer": "gravy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "grapy",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "gravy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0209",
+   "answer": "brook",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "milch",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "brook",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0210",
+   "answer": "jumbo",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "duomo",
+     "feedback": "BGBYG"
+    },
+    {
+     "guess": "bumbo",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "gumbo",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "jumbo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0211",
+   "answer": "clone",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "begun",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "clone",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0212",
+   "answer": "shrew",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGGY"
+    },
+    {
+     "guess": "dowie",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "screw",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "shrew",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0213",
+   "answer": "apart",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "orant",
+     "feedback": "BYGBG"
+    },
+    {
+     "guess": "clipe",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "apart",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0214",
+   "answer": "bosom",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "hoosh",
+     "feedback": "BGYYB"
+    },
+    {
+     "guess": "bosom",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0215",
+   "answer": "glare",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "BYGGB"
+    },
+    {
+     "guess": "gulch",
+     "feedback": "GBYBB"
+    },
+    {
+     "guess": "glare",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0216",
+   "answer": "suing",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "swink",
+     "feedback": "GBGGB"
+    },
+    {
+     "guess": "suing",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0217",
+   "answer": "curvy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "charm",
+     "feedback": "GBBYB"
+    },
+    {
+     "guess": "curny",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "curvy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0218",
+   "answer": "fleck",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "glebe",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "cleck",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "fleck",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0219",
+   "answer": "forum",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "moron",
+     "feedback": "YGGBB"
+    },
+    {
+     "guess": "forum",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0220",
+   "answer": "annul",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "alang",
+     "feedback": "GYBYB"
+    },
+    {
+     "guess": "annul",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0221",
+   "answer": "banal",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "YBGBB"
+    },
+    {
+     "guess": "banal",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0222",
+   "answer": "crept",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYYB"
+    },
+    {
+     "guess": "retie",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "yupon",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "crept",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0223",
+   "answer": "quest",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYY"
+    },
+    {
+     "guess": "spite",
+     "feedback": "YBBYY"
+    },
+    {
+     "guess": "bough",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "quest",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0224",
+   "answer": "chill",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GBYYB"
+    },
+    {
+     "guess": "bodhi",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "chill",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0225",
+   "answer": "waltz",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "datal",
+     "feedback": "BGYBY"
+    },
+    {
+     "guess": "galut",
+     "feedback": "BGGBY"
+    },
+    {
+     "guess": "waltz",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0226",
+   "answer": "croup",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "clomp",
+     "feedback": "GBGBG"
+    },
+    {
+     "guess": "croup",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0227",
+   "answer": "flout",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "flout",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0228",
+   "answer": "cyber",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bulgy",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "cyber",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0229",
+   "answer": "array",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYGBB"
+    },
+    {
+     "guess": "louma",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "dingy",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "abray",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "array",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0230",
+   "answer": "bunny",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "dungy",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "kopje",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bunny",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0231",
+   "answer": "vault",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "defog",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "hault",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "vault",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0232",
+   "answer": "berry",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "goyim",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bandh",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "berry",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0233",
+   "answer": "grand",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "krang",
+     "feedback": "BGGGY"
+    },
+    {
+     "guess": "grana",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "grand",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0234",
+   "answer": "droll",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "gilpy",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "droll",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0235",
+   "answer": "worth",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBGBB"
+    },
+    {
+     "guess": "bodhi",
+     "feedback": "BGBYB"
+    },
+    {
+     "guess": "forth",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "north",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "worth",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0236",
+   "answer": "boule",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "bunje",
+     "feedback": "GYBBG"
+    },
+    {
+     "guess": "boule",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0237",
+   "answer": "shrug",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBY"
+    },
+    {
+     "guess": "cough",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "shrug",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0238",
+   "answer": "whiff",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "pigmy",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "buffi",
+     "feedback": "BBYGY"
+    },
+    {
+     "guess": "whiff",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0239",
+   "answer": "fairy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYBB"
+    },
+    {
+     "guess": "kylin",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "hived",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "fairy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0240",
+   "answer": "quite",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "BBGGG"
+    },
+    {
+     "guess": "quite",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0241",
+   "answer": "grave",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "BYGYB"
+    },
+    {
+     "guess": "campi",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "grave",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0242",
+   "answer": "cried",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "awful",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "cried",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0243",
+   "answer": "leant",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "leapt",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "leant",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0244",
+   "answer": "altar",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "orant",
+     "feedback": "BYYBY"
+    },
+    {
+     "guess": "altar",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0245",
+   "answer": "hound",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "bundy",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "whomp",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "hound",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0246",
+   "answer": "flunk",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "blunk",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "flunk",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0247",
+   "answer": "parka",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "comby",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "divna",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "parka",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0248",
+   "answer": "sword",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "sohur",
+     "feedback": "GYBBY"
+    },
+    {
+     "guess": "clown",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "sword",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0249",
+   "answer": "creep",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "repeg",
+     "feedback": "YYYGB"
+    },
+    {
+     "guess": "creep",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0250",
+   "answer": "oddly",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "blook",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "oddly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0251",
+   "answer": "carry",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "comby",
+     "feedback": "GBBBG"
+    },
+    {
+     "guess": "daven",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "carry",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0252",
+   "answer": "preen",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "GBBYB"
+    },
+    {
+     "guess": "preen",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0253",
+   "answer": "tasty",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GGBBY"
+    },
+    {
+     "guess": "tassa",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "tasty",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0254",
+   "answer": "south",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "GYYYY"
+    },
+    {
+     "guess": "south",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0255",
+   "answer": "lever",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bulgy",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "fleer",
+     "feedback": "BYYGG"
+    },
+    {
+     "guess": "lever",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0256",
+   "answer": "sheen",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGY"
+    },
+    {
+     "guess": "indol",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "mawky",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "seven",
+     "feedback": "GYBGG"
+    },
+    {
+     "guess": "sheen",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0257",
+   "answer": "golly",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "fudgy",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "golly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0258",
+   "answer": "hazel",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBGB"
+    },
+    {
+     "guess": "lynch",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "haled",
+     "feedback": "GGYGB"
+    },
+    {
+     "guess": "hazel",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0259",
+   "answer": "twang",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "hinky",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "tolan",
+     "feedback": "GBBYY"
+    },
+    {
+     "guess": "twang",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0260",
+   "answer": "libel",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "lemel",
+     "feedback": "GBBGG"
+    },
+    {
+     "guess": "libel",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0261",
+   "answer": "ulcer",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bulgy",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "cruel",
+     "feedback": "YYYGY"
+    },
+    {
+     "guess": "ulcer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0262",
+   "answer": "rivet",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYGB"
+    },
+    {
+     "guess": "onium",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "belch",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "kiter",
+     "feedback": "BGYGY"
+    },
+    {
+     "guess": "rivet",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0263",
+   "answer": "vodka",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "hopak",
+     "feedback": "BGBYY"
+    },
+    {
+     "guess": "vodka",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0264",
+   "answer": "candy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "chynd",
+     "feedback": "GBYYY"
+    },
+    {
+     "guess": "candy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0265",
+   "answer": "baste",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBYY"
+    },
+    {
+     "guess": "buchu",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "baste",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0266",
+   "answer": "dummy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "pygmy",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "dummy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0267",
+   "answer": "deign",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "deice",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "deign",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0268",
+   "answer": "chess",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "plink",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "dumbo",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "shews",
+     "feedback": "YGGBG"
+    },
+    {
+     "guess": "chess",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0269",
+   "answer": "broad",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "abord",
+     "feedback": "YYGYG"
+    },
+    {
+     "guess": "broad",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0270",
+   "answer": "strut",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBGBY"
+    },
+    {
+     "guess": "upbow",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "curst",
+     "feedback": "BYGYG"
+    },
+    {
+     "guess": "strut",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0271",
+   "answer": "jumpy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "pygmy",
+     "feedback": "YBBYG"
+    },
+    {
+     "guess": "bandh",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "jumpy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0272",
+   "answer": "awful",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "flamy",
+     "feedback": "YYYBB"
+    },
+    {
+     "guess": "awful",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0273",
+   "answer": "flirt",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBYBB"
+    },
+    {
+     "guess": "fruit",
+     "feedback": "GYBYG"
+    },
+    {
+     "guess": "flirt",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0274",
+   "answer": "fluid",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "lipid",
+     "feedback": "YBBGG"
+    },
+    {
+     "guess": "bluid",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "fluid",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0275",
+   "answer": "flank",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "alang",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "flank",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0276",
+   "answer": "mamma",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "mucho",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "mamba",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "mamma",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0277",
+   "answer": "horny",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BGBBG"
+    },
+    {
+     "guess": "chank",
+     "feedback": "BYBGB"
+    },
+    {
+     "guess": "horny",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0278",
+   "answer": "newly",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "ajwan",
+     "feedback": "BBGBY"
+    },
+    {
+     "guess": "newly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0279",
+   "answer": "reply",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "fling",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "lemur",
+     "feedback": "YGBBY"
+    },
+    {
+     "guess": "reply",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0280",
+   "answer": "chime",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "henge",
+     "feedback": "YBBBG"
+    },
+    {
+     "guess": "chime",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0281",
+   "answer": "sneer",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGY"
+    },
+    {
+     "guess": "pilow",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "skeer",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "sheer",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "sneer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0282",
+   "answer": "macho",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "mucho",
+     "feedback": "GBGGG"
+    },
+    {
+     "guess": "macho",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0283",
+   "answer": "weird",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "rebid",
+     "feedback": "YGBYG"
+    },
+    {
+     "guess": "weird",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0284",
+   "answer": "gaily",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "YYBYG"
+    },
+    {
+     "guess": "gaily",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0285",
+   "answer": "vocal",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YGYBB"
+    },
+    {
+     "guess": "focal",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "local",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "vocal",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0286",
+   "answer": "paddy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "bumph",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "paddy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0287",
+   "answer": "welch",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "glebe",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "felch",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "welch",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0288",
+   "answer": "cynic",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GBBGY"
+    },
+    {
+     "guess": "cynic",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0289",
+   "answer": "mange",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBYB"
+    },
+    {
+     "guess": "cling",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "mange",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0290",
+   "answer": "miner",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "finer",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "album",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "miner",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0291",
+   "answer": "count",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GGBBY"
+    },
+    {
+     "guess": "conto",
+     "feedback": "GGYYB"
+    },
+    {
+     "guess": "count",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0292",
+   "answer": "taint",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GGBBB"
+    },
+    {
+     "guess": "kylin",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "taint",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0293",
+   "answer": "topaz",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "hinky",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "topaz",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0294",
+   "answer": "nomad",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "donga",
+     "feedback": "YGYBY"
+    },
+    {
+     "guess": "nomad",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0295",
+   "answer": "canny",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "chynd",
+     "feedback": "GBYGB"
+    },
+    {
+     "guess": "canny",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0296",
+   "answer": "chili",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GBYYB"
+    },
+    {
+     "guess": "bodhi",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "chili",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0297",
+   "answer": "sober",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGY"
+    },
+    {
+     "guess": "pilow",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "doser",
+     "feedback": "BGYGG"
+    },
+    {
+     "guess": "sober",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0298",
+   "answer": "wafer",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYGB"
+    },
+    {
+     "guess": "glyph",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "ewked",
+     "feedback": "BYBGB"
+    },
+    {
+     "guess": "wafer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0299",
+   "answer": "drake",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "BYGYY"
+    },
+    {
+     "guess": "gopik",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "drake",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0300",
+   "answer": "heron",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "goyim",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "belon",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "heron",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0301",
+   "answer": "green",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "renew",
+     "feedback": "YYYGB"
+    },
+    {
+     "guess": "erven",
+     "feedback": "YGBGG"
+    },
+    {
+     "guess": "green",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0302",
+   "answer": "flyer",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "bulgy",
+     "feedback": "BBYBY"
+    },
+    {
+     "guess": "flyer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0303",
+   "answer": "boxer",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "mawky",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "gulch",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "boxer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0304",
+   "answer": "olden",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "YYBYY"
+    },
+    {
+     "guess": "olden",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0305",
+   "answer": "howdy",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "boody",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "doddy",
+     "feedback": "BGBGG"
+    },
+    {
+     "guess": "howdy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0306",
+   "answer": "paint",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "noily",
+     "feedback": "YBGBB"
+    },
+    {
+     "guess": "aphid",
+     "feedback": "YYBYB"
+    },
+    {
+     "guess": "paint",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0307",
+   "answer": "teach",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYBYB"
+    },
+    {
+     "guess": "chile",
+     "feedback": "YYBBY"
+    },
+    {
+     "guess": "teach",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0308",
+   "answer": "abbot",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "aloin",
+     "feedback": "GBYBB"
+    },
+    {
+     "guess": "abbot",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0309",
+   "answer": "safer",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGYGY"
+    },
+    {
+     "guess": "baser",
+     "feedback": "BGYGG"
+    },
+    {
+     "guess": "fawny",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "safer",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0310",
+   "answer": "chore",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "erode",
+     "feedback": "BYGBG"
+    },
+    {
+     "guess": "bench",
+     "feedback": "BYBYY"
+    },
+    {
+     "guess": "chore",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0311",
+   "answer": "allot",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "aloin",
+     "feedback": "GGYBB"
+    },
+    {
+     "guess": "allot",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0312",
+   "answer": "wharf",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "chara",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "pharm",
+     "feedback": "BGGGB"
+    },
+    {
+     "guess": "wharf",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0313",
+   "answer": "bound",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "bundy",
+     "feedback": "GYYYB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0314",
+   "answer": "junta",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "aloin",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "quant",
+     "feedback": "BGYYY"
+    },
+    {
+     "guess": "junta",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0315",
+   "answer": "turbo",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "bodhi",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "turbo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0316",
+   "answer": "smoky",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GYBBG"
+    },
+    {
+     "guess": "skody",
+     "feedback": "GYGBG"
+    },
+    {
+     "guess": "smoky",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0317",
+   "answer": "study",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "GBBYY"
+    },
+    {
+     "guess": "manly",
+     "feedback": "BBBBG"
+    },
+    {
+     "guess": "study",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0318",
+   "answer": "widen",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "endew",
+     "feedback": "BYGGY"
+    },
+    {
+     "guess": "widen",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0319",
+   "answer": "gaudy",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "lingy",
+     "feedback": "BBBYG"
+    },
+    {
+     "guess": "chump",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "gaudy",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0320",
+   "answer": "nerve",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "goyim",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "clunk",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "nerve",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0321",
+   "answer": "slave",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYY"
+    },
+    {
+     "guess": "sepal",
+     "feedback": "GYBYY"
+    },
+    {
+     "guess": "chank",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "slade",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "slave",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0322",
+   "answer": "polka",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "molal",
+     "feedback": "BGGYB"
+    },
+    {
+     "guess": "polka",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0323",
+   "answer": "clink",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "GBYYY"
+    },
+    {
+     "guess": "cling",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "clink",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0324",
+   "answer": "stoke",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYY"
+    },
+    {
+     "guess": "spite",
+     "feedback": "GBBYG"
+    },
+    {
+     "guess": "yokul",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "stoke",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0325",
+   "answer": "outgo",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "bhoot",
+     "feedback": "BBYYY"
+    },
+    {
+     "guess": "outdo",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "outgo",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0326",
+   "answer": "bunch",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "abamp",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "bunch",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0327",
+   "answer": "clear",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "beard",
+     "feedback": "BYYYB"
+    },
+    {
+     "guess": "areca",
+     "feedback": "YYGYB"
+    },
+    {
+     "guess": "clear",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0328",
+   "answer": "mower",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYGB"
+    },
+    {
+     "guess": "poind",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "mawky",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "mower",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0329",
+   "answer": "drool",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "gilpy",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "droll",
+     "feedback": "GGGBG"
+    },
+    {
+     "guess": "drool",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0330",
+   "answer": "valet",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YGBGB"
+    },
+    {
+     "guess": "loden",
+     "feedback": "YBBGB"
+    },
+    {
+     "guess": "palet",
+     "feedback": "BGGGG"
+    },
+    {
+     "guess": "valet",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0331",
+   "answer": "impel",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBGB"
+    },
+    {
+     "guess": "lownd",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "pubic",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "impel",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0332",
+   "answer": "chute",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBYB"
+    },
+    {
+     "guess": "elite",
+     "feedback": "BBBGG"
+    },
+    {
+     "guess": "bunco",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "chute",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0333",
+   "answer": "donut",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGBBY"
+    },
+    {
+     "guess": "monty",
+     "feedback": "BGGYB"
+    },
+    {
+     "guess": "donut",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0334",
+   "answer": "lorry",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGBB"
+    },
+    {
+     "guess": "doily",
+     "feedback": "BGBYG"
+    },
+    {
+     "guess": "lorry",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0335",
+   "answer": "dolly",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "BGGBB"
+    },
+    {
+     "guess": "fudgy",
+     "feedback": "BBYBG"
+    },
+    {
+     "guess": "dolly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0336",
+   "answer": "timid",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GBBBB"
+    },
+    {
+     "guess": "piony",
+     "feedback": "BGBBB"
+    },
+    {
+     "guess": "tilth",
+     "feedback": "GGBBB"
+    },
+    {
+     "guess": "timid",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0337",
+   "answer": "grail",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYYBB"
+    },
+    {
+     "guess": "login",
+     "feedback": "YBYGB"
+    },
+    {
+     "guess": "glair",
+     "feedback": "GYGGY"
+    },
+    {
+     "guess": "grail",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0338",
+   "answer": "prick",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "bound",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "crimp",
+     "feedback": "YGGBY"
+    },
+    {
+     "guess": "prick",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0339",
+   "answer": "stuck",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "GBBYY"
+    },
+    {
+     "guess": "manly",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "stuck",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0340",
+   "answer": "mocha",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBB"
+    },
+    {
+     "guess": "colin",
+     "feedback": "YGBBB"
+    },
+    {
+     "guess": "bocca",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "mocha",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0341",
+   "answer": "scaly",
+   "turns": 6,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBBY"
+    },
+    {
+     "guess": "shalm",
+     "feedback": "GBGGB"
+    },
+    {
+     "guess": "caped",
+     "feedback": "YYBBB"
+    },
+    {
+     "guess": "scala",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "scall",
+     "feedback": "GGGGB"
+    },
+    {
+     "guess": "scaly",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0342",
+   "answer": "swoon",
+   "turns": 5,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "soily",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "chunk",
+     "feedback": "BBBYB"
+    },
+    {
+     "guess": "snoop",
+     "feedback": "GYGGB"
+    },
+    {
+     "guess": "swoon",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0343",
+   "answer": "track",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "GYYBB"
+    },
+    {
+     "guess": "trait",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "flank",
+     "feedback": "BBGBG"
+    },
+    {
+     "guess": "track",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0344",
+   "answer": "joust",
+   "turns": 3,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "YBBBY"
+    },
+    {
+     "guess": "shout",
+     "feedback": "YBYYG"
+    },
+    {
+     "guess": "joust",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0345",
+   "answer": "beach",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BYBYB"
+    },
+    {
+     "guess": "bland",
+     "feedback": "GBGBB"
+    },
+    {
+     "guess": "beaky",
+     "feedback": "GGGBB"
+    },
+    {
+     "guess": "beach",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0346",
+   "answer": "shelf",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBBYY"
+    },
+    {
+     "guess": "seine",
+     "feedback": "GYBBB"
+    },
+    {
+     "guess": "pokal",
+     "feedback": "BBBBY"
+    },
+    {
+     "guess": "shelf",
+     "feedback": "GGGGG"
+    }
+   ]
+  },
+  {
+   "episode_id": "test-0347",
+   "answer": "rerun",
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "tares",
+     "feedback": "BBGYB"
+    },
+    {
+     "guess": "goyim",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "clunk",
+     "feedback": "BBYYB"
+    },
+    {
+     "guess": "rerun",
+     "feedback": "GGGGG"
+    }
+   ]
+  }
+ ]
+}
