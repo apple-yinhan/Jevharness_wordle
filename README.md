@@ -18,7 +18,7 @@ third_party/JevHarness   JevHarness checkout (commit d767603), installed editabl
 
 ```bash
 /opt/homebrew/bin/python3.12 -m venv .venv          # JevHarness needs Python >= 3.11
-.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy tqdm
+.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy tqdm matplotlib
 .venv/bin/python -m wordle_env.data                  # -> data/splits.json (70/15/15, seed 0)
 .venv/bin/python -m pytest -q tests                  # rule unit tests
 .venv/bin/python -m tests.smoke_adapter              # adapter end-to-end, code-only harness, no Jev calls
@@ -79,6 +79,9 @@ is `$0.00` for local inference; electricity and hardware costs are excluded
 rather than estimated without measured power usage. Use `--max-games 2` for a
 small connection check before running the full test split. Ollama's local URL
 can be overridden with `--host` or `OLLAMA_HOST`.
+After each run, the script saves a turns-to-solve histogram to
+`figures/llm_baseline_histogram.png`. Solved games are grouped by turns 1–6;
+unsolved games are shown separately.
 
 Each response must contain exactly one allowed five-letter word. If the model
 returns malformed output or an invalid word, the baseline retries up to three

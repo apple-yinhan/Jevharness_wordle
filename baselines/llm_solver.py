@@ -8,6 +8,7 @@ from pathlib import Path
 from statistics import mean
 from urllib.request import Request, urlopen
 
+import matplotlib.pyplot as plt
 from tqdm import tqdm
 
 from wordle_env.data import load_words
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = "qwen2.5:7b"
 WORD_VOCABULARY = ROOT / "data" / "allowed.txt"
 ANSWER_VOCABULARY = ROOT / "data" / "answers.txt"
+HISTOGRAM_PATH = ROOT / "figures" / "llm_baseline_histogram.png"
 _GUESS_RESPONSE = re.compile(
     r"\s*(?:(?:guess|word)\s*(?:is|:|=)\s*)?([a-z]{5})[.!]?\s*",
     re.IGNORECASE,
@@ -227,6 +229,33 @@ def summarize(results, call_usage, fallback_guesses=0):
     }
 
 
+def save_turns_histogram(results, output_path=HISTOGRAM_PATH, split="test",
+                         model=DEFAULT_MODEL):
+    """Save solved-turn frequencies and an unsolved-game count as a PNG."""
+    counts = [
+        sum(result["solved"] and result["turns"] == turns for result in results)
+        for turns in range(1, 7)
+    ]
+    counts.append(sum(not result["solved"] for result in results))
+    labels = [str(turns) for turns in range(1, 7)] + ["Unsolved"]
+
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fig, ax = plt.subplots()
+    bars = ax.bar(labels, counts)
+    ax.bar_label(bars, padding=3)
+    ax.set(
+        title=f"Wordle games by turns to solve ({model}, {split} split)",
+        xlabel="Turns to solve",
+        ylabel="Number of games",
+    )
+    ax.set_ylim(0, max(counts, default=0) * 1.15 + 1)
+    fig.tight_layout()
+    fig.savefig(output_path, dpi=150)
+    plt.close(fig)
+    return output_path
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--split", choices=("train", "select", "test", "all"),
@@ -253,10 +282,14 @@ def main(argv=None):
         play_episode(policy, episode["answer"], allowed)
         for episode in tqdm(episodes, desc=f"Evaluating {args.split}", unit="game")
     ]
+    histogram_path = save_turns_histogram(
+        results, split=args.split, model=args.model
+    )
     print(json.dumps({
         "split": args.split,
         "model": args.model,
         "host": policy.host,
+        "histogram_file": str(histogram_path),
         "metrics": summarize(
             results, policy.call_usage, len(policy.fallback_guesses)
         ),

@@ -2,10 +2,12 @@
 import io
 import json
 from pathlib import Path
+import tempfile
 from unittest.mock import patch
 
 from baselines.llm_solver import (
-    OllamaWordlePolicy, filter_candidates, load_word_vocabulary, summarize,
+    OllamaWordlePolicy, filter_candidates, load_word_vocabulary,
+    save_turns_histogram, summarize,
 )
 from wordle_env.game import score_guess
 
@@ -188,4 +190,20 @@ def test_summarize_counts_failed_games_as_seven_turns():
     assert metrics["prompt_tokens"] == 100
     assert metrics["completion_tokens"] == 14
     assert metrics["monetary_cost_usd"] == 0
+
+
+def test_turns_histogram_saves_png_and_counts_unsolved_games():
+    results = [
+        {"solved": True, "turns": 1},
+        {"solved": True, "turns": 3},
+        {"solved": False, "turns": 7},
+    ]
+    with tempfile.TemporaryDirectory() as temp_dir:
+        output_path = Path(temp_dir) / "figures" / "histogram.png"
+        saved_path = save_turns_histogram(
+            results, output_path, split="test", model="test-model"
+        )
+        assert saved_path == output_path
+        assert output_path.is_file()
+        assert output_path.stat().st_size > 0
 
