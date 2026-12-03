@@ -68,8 +68,8 @@ turn. It does not need an API key or incur a per-token provider charge. Install
 Ollama, start its local service, and pull a model before evaluating. Check the [Download Ollama website](https://ollama.com/download/windows) for how to download Ollama on your operating system.
 
 ```bash
-ollama pull qwen2.5:3b
-python -m baselines.llm_solver --split test --model qwen2.5:3b
+ollama pull qwen2.5:7b
+python -m baselines.llm_solver --split test --model qwen2.5:7b
 ```
 
 The default test evaluation reports average turns (unsolved games count as
