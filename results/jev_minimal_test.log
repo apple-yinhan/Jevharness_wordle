@@ -1,0 +1,3407 @@
+test-0000 completed rajah turns 3 ['salet:BGBBB', 'gamma:BGBBY', 'rajah:GGGGG'] decision ms [95, 307, 299]
+test-0001 completed cleat turns 3 ['salet:BYYYG', 'alert:YGGBG', 'cleat:GGGGG'] decision ms [86, 263, 276]
+test-0002 completed unzip turns 5 ['salet:BBBBB', 'brook:BBBBB', 'civic:BBBGB', 'undid:GGBGB', 'unzip:GGGGG'] decision ms [84, 82, 261, 275, 115]
+test-0003 completed savvy turns 4 ['salet:GGBBB', 'saucy:GGBBG', 'sassy:GGBBG', 'savvy:GGGGG'] decision ms [76, 252, 273, 294]
+test-0004 completed awash turns 5 ['salet:YYBBB', 'grass:BBGGB', 'chasm:BYGGB', 'quash:BBGGG', 'awash:GGGGG'] decision ms [81, 269, 267, 264, 86]
+test-0005 completed belch turns 5 ['salet:BBGYB', 'bilge:GBGBY', 'belly:GGGBB', 'below:GGGBB', 'belch:GGGGG'] decision ms [76, 251, 253, 257, 88]
+test-0006 completed noise turns 6 ['salet:YBBYB', 'goose:BGBGG', 'house:BGBGG', 'posse:BGBGG', 'worse:BGBGG', 'noise:GGGGG'] decision ms [76, 1263, 281, 497, 269, 88]
+test-0007 completed sauna turns 3 ['salet:GGBBB', 'saucy:GGGBB', 'sauna:GGGGG'] decision ms [78, 77, 77]
+test-0008 completed flora turns 4 ['salet:BYYBB', 'loyal:YYBYB', 'aloud:YGGBB', 'flora:GGGGG'] decision ms [75, 290, 266, 91]
+test-0009 completed louse turns 2 ['salet:YBYYB', 'louse:GGGGG'] decision ms [74, 247]
+test-0010 completed myrrh turns 4 ['salet:BBBBB', 'brook:BYBBB', 'hurry:YBGGY', 'myrrh:GGGGG'] decision ms [80, 79, 268, 94]
+test-0011 completed young turns 4 ['salet:BBBBB', 'brook:BBYBB', 'couch:BGGBB', 'young:GGGGG'] decision ms [74, 80, 257, 267]
+test-0012 completed spore turns 3 ['salet:GBBYB', 'score:GBGGG', 'spore:GGGGG'] decision ms [83, 256, 262]
+test-0013 completed cacao turns 5 ['salet:BGBBB', 'gamma:BGBBY', 'rajah:BGBGB', 'kayak:BGBGB', 'cacao:GGGGG'] decision ms [85, 80, 77, 248, 90]
+test-0014 completed snuck turns 4 ['salet:GBBBB', 'sound:GBGYB', 'spurn:GBGBY', 'snuck:GGGGG'] decision ms [75, 253, 267, 260]
+test-0015 completed piano turns 4 ['salet:BYBBB', 'broad:BBYYB', 'coach:BYGBB', 'piano:GGGGG'] decision ms [93, 267, 262, 89]
+test-0016 completed quack turns 4 ['salet:BYBBB', 'broad:BBBYB', 'chain:YBGBB', 'quack:GGGGG'] decision ms [81, 81, 249, 89]
+test-0017 completed excel turns 5 ['salet:BBYGB', 'lever:YYBGB', 'wheel:BBYGG', 'expel:GGBGG', 'excel:GGGGG'] decision ms [75, 255, 262, 259, 92]
+test-0018 completed duvet turns 5 ['salet:BBBGG', 'greet:BBBGG', 'octet:BBBGG', 'unmet:YBBGG', 'duvet:GGGGG'] decision ms [83, 259, 262, 262, 265]
+test-0019 completed amply turns 4 ['salet:BYYBB', 'loyal:YBYYB', 'apply:GBGGG', 'amply:GGGGG'] decision ms [89, 79, 257, 88]
+test-0020 completed gloss turns 3 ['salet:YBYBB', 'lousy:YYBGB', 'gloss:GGGGG'] decision ms [75, 251, 257]
+test-0021 completed idiot turns 4 ['salet:BBBBG', 'right:BYBBG', 'point:BYGBG', 'idiot:GGGGG'] decision ms [82, 260, 267, 84]
+test-0022 completed plate turns 2 ['salet:BYYYY', 'plate:GGGGG'] decision ms [80, 255]
+test-0023 completed unfit turns 4 ['salet:BBBBG', 'right:BYBBG', 'point:BBYYG', 'unfit:GGGGG'] decision ms [112, 81, 79, 77]
+test-0024 completed hippy turns 6 ['salet:BBBBB', 'brook:BBBBB', 'civic:BGBBB', 'giddy:BGBBG', 'jiffy:BGBBG', 'hippy:GGGGG'] decision ms [75, 80, 79, 260, 262, 259]
+test-0025 completed viola turns 4 ['salet:BYYBB', 'loyal:YYBYB', 'aloud:YYGBB', 'viola:GGGGG'] decision ms [84, 79, 81, 80]
+test-0026 completed farce turns 3 ['salet:BGBYB', 'barge:BGGBG', 'farce:GGGGG'] decision ms [80, 252, 261]
+test-0027 completed scary turns 3 ['salet:GYBBB', 'spark:GBGGB', 'scary:GGGGG'] decision ms [88, 261, 266]
+test-0028 completed saint turns 2 ['salet:GGBBG', 'saint:GGGGG'] decision ms [88, 80]
+test-0029 completed zesty turns 3 ['salet:YBBYY', 'testy:BGGGG', 'zesty:GGGGG'] decision ms [75, 254, 92]
+test-0030 completed expel turns 4 ['salet:BBYGB', 'lever:YYBGB', 'wheel:BBYGG', 'expel:GGGGG'] decision ms [75, 77, 78, 76]
+test-0031 completed heavy turns 3 ['salet:BYBYB', 'brave:BBGGY', 'heavy:GGGGG'] decision ms [75, 258, 95]
+test-0032 completed hoist turns 3 ['salet:YBBBG', 'roost:BGBGG', 'hoist:GGGGG'] decision ms [77, 253, 261]
+test-0033 completed spend turns 4 ['salet:GBBYB', 'score:GBBBY', 'seedy:GBGYB', 'spend:GGGGG'] decision ms [89, 79, 253, 92]
+test-0034 completed lodge turns 3 ['salet:BBYYB', 'lemon:GYBYB', 'lodge:GGGGG'] decision ms [75, 256, 94]
+test-0035 completed bitty turns 7 ['salet:BBBBY', 'third:YBYBB', 'fifty:BGBGG', 'minty:BGBGG', 'kitty:BGGGG', 'witty:BGGGG'] decision ms [82, 258, 258, 273, 272, 256]
+test-0036 completed blitz turns 3 ['salet:BBYBY', 'until:BBYYY', 'blitz:GGGGG'] decision ms [87, 252, 92]
+test-0037 completed genie turns 4 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BBBYG', 'genie:GGGGG'] decision ms [75, 301, 278, 92]
+test-0038 completed water turns 5 ['salet:BGBGY', 'taker:YGBGG', 'eater:BGGGG', 'cater:BGGGG', 'water:GGGGG'] decision ms [75, 253, 266, 268, 277]
+test-0039 completed erupt turns 4 ['salet:BBBYG', 'eight:GBBBG', 'erect:GGBBG', 'erupt:GGGGG'] decision ms [88, 268, 267, 93]
+test-0040 completed share turns 5 ['salet:GYBYB', 'spade:GBGBG', 'snake:GBGBG', 'scare:GBGGG', 'share:GGGGG'] decision ms [74, 251, 270, 276, 96]
+test-0041 completed funky turns 5 ['salet:BBBBB', 'brook:BBBBY', 'pinky:BBGGG', 'hunky:BGGGG', 'funky:GGGGG'] decision ms [76, 79, 255, 266, 92]
+test-0042 completed dwarf turns 3 ['salet:BYBBB', 'broad:BYBYY', 'dwarf:GGGGG'] decision ms [97, 79, 254]
+test-0043 completed baggy turns 4 ['salet:BGBBB', 'gamma:YGBBB', 'cargo:BGBGB', 'baggy:GGGGG'] decision ms [89, 132, 257, 93]
+test-0044 completed pulse turns 3 ['salet:YBGYB', 'welsh:BYGGB', 'pulse:GGGGG'] decision ms [75, 248, 80]
+test-0045 completed kayak turns 4 ['salet:BGBBB', 'gamma:BGBBY', 'rajah:BGBGB', 'kayak:GGGGG'] decision ms [74, 78, 79, 77]
+test-0046 completed silly turns 3 ['salet:GBGBB', 'solid:GBGYB', 'silly:GGGGG'] decision ms [74, 259, 282]
+test-0047 completed waxen turns 4 ['salet:BGBGB', 'eager:BGBGB', 'oaken:BGBGG', 'waxen:GGGGG'] decision ms [90, 266, 272, 266]
+test-0048 completed ebony turns 3 ['salet:BBBYB', 'broke:YBGBY', 'ebony:GGGGG'] decision ms [86, 81, 79]
+test-0049 completed apply turns 3 ['salet:BYYBB', 'loyal:YBYYB', 'apply:GGGGG'] decision ms [75, 80, 82]
+test-0050 completed train turns 3 ['salet:BYBBY', 'aunty:YBYYB', 'train:GGGGG'] decision ms [77, 253, 268]
+test-0051 completed verge turns 3 ['salet:BBBYB', 'broke:BYBBG', 'verge:GGGGG'] decision ms [84, 80, 251]
+test-0052 completed puppy turns 5 ['salet:BBBBB', 'brook:BBBBB', 'civic:BBBBB', 'dummy:BGBBG', 'puppy:GGGGG'] decision ms [83, 81, 81, 252, 262]
+test-0053 completed hinge turns 4 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BBBGG', 'hinge:GGGGG'] decision ms [82, 87, 79, 77]
+test-0054 completed blush turns 5 ['salet:YBYBB', 'lousy:YBGGB', 'plush:BGGGG', 'flush:BGGGG', 'blush:GGGGG'] decision ms [75, 78, 263, 292, 88]
+test-0055 completed drone turns 4 ['salet:BBBYB', 'broke:BGGBG', 'grove:BGGBG', 'drone:GGGGG'] decision ms [81, 92, 267, 271]
+test-0056 completed brave turns 2 ['salet:BYBYB', 'brave:GGGGG'] decision ms [79, 87]
+test-0057 completed lemon turns 2 ['salet:BBYYB', 'lemon:GGGGG'] decision ms [125, 84]
+test-0058 completed friar turns 3 ['salet:BYBBB', 'broad:BGBGB', 'friar:GGGGG'] decision ms [92, 126, 252]
+test-0059 completed final turns 4 ['salet:BYYBB', 'loyal:BBBGG', 'rival:BGBGG', 'final:GGGGG'] decision ms [84, 78, 252, 95]
+test-0060 completed dried turns 4 ['salet:BBBGB', 'green:BGBGB', 'dryer:GGBGB', 'dried:GGGGG'] decision ms [76, 260, 320, 100]
+test-0061 completed mangy turns 3 ['salet:BGBBB', 'gamma:YGYBB', 'mangy:GGGGG'] decision ms [80, 79, 255]
+test-0062 completed tango turns 3 ['salet:BGBBY', 'tatty:GGBBB', 'tango:GGGGG'] decision ms [93, 256, 309]
+test-0063 completed burst turns 4 ['salet:YBBBG', 'roost:YBBGG', 'tryst:BYBGG', 'burst:GGGGG'] decision ms [96, 80, 269, 306]
+test-0064 completed cargo turns 3 ['salet:BGBBB', 'gamma:YGBBB', 'cargo:GGGGG'] decision ms [94, 79, 78]
+test-0065 completed tunic turns 4 ['salet:BBBBY', 'third:GBYBB', 'topic:GBBGG', 'tunic:GGGGG'] decision ms [77, 79, 255, 93]
+test-0066 completed anime turns 4 ['salet:BYBYB', 'brave:BBYBG', 'anode:GGBBG', 'anime:GGGGG'] decision ms [75, 78, 260, 94]
+test-0067 completed amiss turns 3 ['salet:YYBBB', 'grass:BBYGG', 'amiss:GGGGG'] decision ms [76, 78, 256]
+test-0068 completed truth turns 3 ['salet:BBBBY', 'third:GYBYB', 'truth:GGGGG'] decision ms [85, 79, 253]
+test-0069 completed riper turns 5 ['salet:BBBGB', 'green:BYBGB', 'buyer:BBBGG', 'river:GGBGG', 'riper:GGGGG'] decision ms [88, 81, 252, 255, 264]
+test-0070 completed extra turns 5 ['salet:BYBYY', 'meaty:BYYYB', 'atone:YYBBY', 'tread:YYYYB', 'extra:GGGGG'] decision ms [89, 265, 267, 254, 83]
+test-0071 completed tried turns 3 ['salet:BBBGY', 'tiger:GYBGY', 'tried:GGGGG'] decision ms [76, 254, 93]
+test-0072 completed tubal turns 4 ['salet:BYYBY', 'trial:GBBGG', 'total:GBBGG', 'tubal:GGGGG'] decision ms [77, 253, 269, 94]
+test-0073 completed flame turns 6 ['salet:BYYYB', 'legal:YYBYB', 'alive:YGBBG', 'blade:BGGBG', 'plane:BGGBG', 'flame:GGGGG'] decision ms [77, 256, 275, 280, 282, 272]
+test-0074 completed rouse turns 4 ['salet:YBBYB', 'goose:BGBGG', 'house:BGGGG', 'rouse:GGGGG'] decision ms [88, 78, 78, 250]
+test-0075 completed extol turns 3 ['salet:BBYYY', 'title:BBGYY', 'extol:GGGGG'] decision ms [89, 251, 91]
+test-0076 completed evict turns 3 ['salet:BBBYG', 'eight:GYBBG', 'evict:GGGGG'] decision ms [75, 79, 253]
+test-0077 completed dingo turns 5 ['salet:BBBBB', 'brook:BBYBB', 'couch:BYBBB', 'owing:YBYYY', 'dingo:GGGGG'] decision ms [89, 81, 78, 247, 85]
+test-0078 completed butch turns 5 ['salet:BBBBY', 'third:YYBBB', 'youth:BBYYG', 'hutch:BGGGG', 'butch:GGGGG'] decision ms [76, 79, 254, 335, 83]
+test-0079 completed broil turns 3 ['salet:BBYBB', 'block:GYGBB', 'broil:GGGGG'] decision ms [167, 287, 103]
+test-0080 completed agent turns 3 ['salet:BYBYG', 'treat:BBGYG', 'agent:GGGGG'] decision ms [78, 267, 283]
+test-0081 completed whiny turns 5 ['salet:BBBBB', 'brook:BBBBB', 'civic:BYBBB', 'dying:BYGGB', 'whiny:GGGGG'] decision ms [127, 87, 80, 268, 140]
+test-0082 completed ramen turns 4 ['salet:BGBGB', 'eager:BGBGY', 'raven:GGBGG', 'ramen:GGGGG'] decision ms [177, 86, 253, 93]
+test-0083 completed ghost turns 3 ['salet:YBBBG', 'roost:BBGGG', 'ghost:GGGGG'] decision ms [76, 77, 78]
+test-0084 completed fiery turns 4 ['salet:BBBYB', 'broke:BYBBY', 'every:BBGGG', 'fiery:GGGGG'] decision ms [79, 115, 364, 276]
+test-0085 completed quote turns 4 ['salet:BBBYY', 'petty:BYBGB', 'wrote:BBGGG', 'quote:GGGGG'] decision ms [87, 261, 321, 104]
+test-0086 completed slice turns 5 ['salet:GBYYB', 'slope:GGBBG', 'slide:GGGBG', 'slime:GGGBG', 'slice:GGGGG'] decision ms [80, 294, 273, 270, 89]
+test-0087 completed spoke turns 3 ['salet:GBBYB', 'score:GBGBG', 'spoke:GGGGG'] decision ms [76, 80, 247]
+test-0088 completed trash turns 4 ['salet:YYBBY', 'vista:BBYYY', 'artsy:YGYGB', 'trash:GGGGG'] decision ms [89, 305, 277, 197]
+test-0089 completed began turns 3 ['salet:BYBYB', 'brave:GBYBY', 'began:GGGGG'] decision ms [81, 96, 82]
+test-0090 completed putty turns 4 ['salet:BBBBY', 'third:YBBBB', 'pouty:GBYGG', 'putty:GGGGG'] decision ms [75, 82, 273, 93]
+test-0091 completed natal turns 2 ['salet:BGYBY', 'natal:GGGGG'] decision ms [86, 259]
+test-0092 completed juicy turns 4 ['salet:BBBBB', 'brook:BBBBB', 'civic:YYBBB', 'juicy:GGGGG'] decision ms [90, 81, 79, 256]
+test-0093 completed gawky turns 4 ['salet:BGBBB', 'gamma:GGBBB', 'gaudy:GGBBG', 'gawky:GGGGG'] decision ms [86, 81, 256, 87]
+test-0094 completed beady turns 3 ['salet:BYBYB', 'brave:GBGBY', 'beady:GGGGG'] decision ms [76, 78, 255]
+test-0095 completed begat turns 3 ['salet:BYBYG', 'treat:BBYGG', 'begat:GGGGG'] decision ms [87, 80, 78]
+test-0096 completed ample turns 4 ['salet:BYYYB', 'legal:YYBYB', 'alive:GYBBG', 'ample:GGGGG'] decision ms [78, 82, 80, 264]
+test-0097 completed liver turns 4 ['salet:BBYGB', 'lever:GBGGG', 'lover:GBGGG', 'liver:GGGGG'] decision ms [91, 80, 291, 118]
+test-0098 completed edict turns 4 ['salet:BBBYG', 'eight:GYBBG', 'evict:GBGGG', 'edict:GGGGG'] decision ms [97, 100, 85, 83]
+test-0099 completed creek turns 5 ['salet:BBBGB', 'green:BGGGB', 'creed:GGGGB', 'creep:GGGGB', 'creek:GGGGG'] decision ms [77, 86, 263, 264, 95]
+test-0100 completed pivot turns 3 ['salet:BBBBG', 'right:BGBBG', 'pivot:GGGGG'] decision ms [76, 78, 80]
+test-0101 completed detox turns 4 ['salet:BBBYY', 'petty:BGGBB', 'retro:BGGBY', 'detox:GGGGG'] decision ms [79, 82, 288, 96]
+test-0102 completed jazzy turns 7 ['salet:BGBBB', 'gamma:BGBBB', 'radio:BGBBB', 'happy:BGBBG', 'cabby:BGBBG', 'nanny:BGBBG'] decision ms [80, 80, 258, 294, 313, 416]
+test-0103 completed crepe turns 4 ['salet:BBBYB', 'broke:BGBBG', 'prime:YGBBG', 'crepe:GGGGG'] decision ms [103, 84, 267, 99]
+test-0104 completed spear turns 3 ['salet:GYBYB', 'spade:GGYBY', 'spear:GGGGG'] decision ms [83, 82, 277]
+test-0105 completed leper turns 3 ['salet:BBYGB', 'lever:GGBGG', 'leper:GGGGG'] decision ms [100, 86, 79]
+test-0106 completed anode turns 3 ['salet:BYBYB', 'brave:BBYBG', 'anode:GGGGG'] decision ms [77, 79, 78]
+test-0107 completed caput turns 4 ['salet:BGBBG', 'taunt:BGYBG', 'gamut:BGBGG', 'caput:GGGGG'] decision ms [75, 308, 277, 90]
+test-0108 completed ruder turns 4 ['salet:BBBGB', 'green:BYBGB', 'buyer:BGBGG', 'ruder:GGGGG'] decision ms [76, 80, 84, 260]
+test-0109 completed straw turns 3 ['salet:GYBBY', 'stray:GGGGB', 'straw:GGGGG'] decision ms [84, 256, 271]
+test-0110 completed climb turns 3 ['salet:BBYBB', 'block:YGBYB', 'climb:GGGGG'] decision ms [84, 81, 82]
+test-0111 completed fjord turns 4 ['salet:BBBBB', 'brook:BYGBB', 'chord:BBGGG', 'fjord:GGGGG'] decision ms [77, 81, 257, 100]
+test-0112 completed local turns 3 ['salet:BYYBB', 'loyal:GGBGG', 'local:GGGGG'] decision ms [80, 86, 82]
+test-0113 completed minus turns 4 ['salet:YBBBB', 'gypsy:BBBYB', 'virus:BGBGG', 'minus:GGGGG'] decision ms [101, 263, 255, 262]
+test-0114 completed frock turns 3 ['salet:BBBBB', 'brook:BGGBG', 'frock:GGGGG'] decision ms [88, 117, 253]
+test-0115 completed crony turns 5 ['salet:BBBBB', 'brook:BGGBB', 'group:BGGBB', 'crown:GGGBY', 'crony:GGGGG'] decision ms [83, 83, 269, 283, 93]
+test-0116 completed flush turns 4 ['salet:YBYBB', 'lousy:YBGGB', 'plush:BGGGG', 'flush:GGGGG'] decision ms [79, 84, 84, 82]
+test-0117 completed clash turns 4 ['salet:YYYBB', 'glass:BGGGB', 'clasp:GGGGB', 'clash:GGGGG'] decision ms [80, 252, 262, 81]
+test-0118 completed abort turns 3 ['salet:BYBBG', 'about:GGGBG', 'abort:GGGGG'] decision ms [77, 267, 88]
+test-0119 completed allow turns 4 ['salet:BYGBB', 'bylaw:BBGYG', 'aglow:GBGGG', 'allow:GGGGG'] decision ms [95, 268, 261, 86]
+test-0120 completed glove turns 5 ['salet:BBYYB', 'lemon:YYBYB', 'elope:BGGBG', 'globe:GGGBG', 'glove:GGGGG'] decision ms [78, 81, 256, 270, 89]
+test-0121 completed abyss turns 4 ['salet:YYBBB', 'grass:BBYGG', 'amiss:GBBGG', 'abyss:GGGGG'] decision ms [138, 80, 79, 79]
+test-0122 completed worry turns 4 ['salet:BBBBB', 'brook:BYYBB', 'rough:YGBBB', 'worry:GGGGG'] decision ms [77, 86, 254, 266]
+test-0123 completed shard turns 4 ['salet:GYBBB', 'spark:GBGGB', 'scary:GBGGB', 'shard:GGGGG'] decision ms [87, 82, 85, 252]
+test-0124 completed sassy turns 3 ['salet:GGBBB', 'saucy:GGBBG', 'sassy:GGGGG'] decision ms [86, 80, 81]
+test-0125 completed aloft turns 3 ['salet:BYYBG', 'gloat:BGGYG', 'aloft:GGGGG'] decision ms [97, 262, 89]
+test-0126 completed deity turns 3 ['salet:BBBYY', 'petty:BGBGG', 'deity:GGGGG'] decision ms [95, 82, 267]
+test-0127 completed cater turns 4 ['salet:BGBGY', 'taker:YGBGG', 'eater:BGGGG', 'cater:GGGGG'] decision ms [86, 81, 82, 79]
+test-0128 completed floss turns 4 ['salet:YBYBB', 'lousy:YYBGB', 'gloss:BGGGG', 'floss:GGGGG'] decision ms [78, 81, 81, 79]
+test-0129 completed shady turns 4 ['salet:GYBBB', 'spark:GBGBB', 'smash:GBGBY', 'shady:GGGGG'] decision ms [77, 100, 491, 103]
+test-0130 completed black turns 6 ['salet:BYYBB', 'loyal:YBBYB', 'plain:BGGBB', 'clack:BGGGG', 'flack:BGGGG', 'black:GGGGG'] decision ms [78, 80, 253, 260, 261, 94]
+test-0131 completed state turns 2 ['salet:GYBYY', 'state:GGGGG'] decision ms [77, 255]
+test-0132 completed murky turns 3 ['salet:BBBBB', 'brook:BYBBY', 'murky:GGGGG'] decision ms [86, 83, 80]
+test-0133 completed ombre turns 3 ['salet:BBBYB', 'broke:YYYBG', 'ombre:GGGGG'] decision ms [78, 80, 79]
+test-0134 completed teeth turns 4 ['salet:BBBYY', 'petty:BGYGB', 'tenth:GGBGG', 'teeth:GGGGG'] decision ms [76, 79, 255, 94]
+test-0135 completed batch turns 3 ['salet:BGBBY', 'tatty:BGGBB', 'batch:GGGGG'] decision ms [78, 80, 255]
+test-0136 completed aback turns 3 ['salet:BYBBB', 'broad:YBBYB', 'aback:GGGGG'] decision ms [98, 80, 78]
+test-0137 completed swung turns 4 ['salet:GBBBB', 'sound:GBGGB', 'spunk:GBGGB', 'swung:GGGGG'] decision ms [78, 89, 254, 94]
+test-0138 completed snort turns 5 ['salet:GBBBG', 'stout:GBGBG', 'sport:GBGGG', 'short:GBGGG', 'snort:GGGGG'] decision ms [77, 259, 270, 298, 96]
+test-0139 completed elide turns 5 ['salet:BBYYB', 'lemon:YYBBB', 'yield:BYYYY', 'glide:BGGGG', 'elide:GGGGG'] decision ms [86, 212, 262, 270, 89]
+test-0140 completed judge turns 5 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BGGGG', 'nudge:BGGGG', 'judge:GGGGG'] decision ms [77, 83, 91, 267, 88]
+test-0141 completed brake turns 3 ['salet:BYBYB', 'brave:GGGBG', 'brake:GGGGG'] decision ms [84, 84, 256]
+test-0142 completed sniff turns 3 ['salet:GBBBB', 'sound:GBBYB', 'sniff:GGGGG'] decision ms [93, 83, 83]
+test-0143 completed etude turns 4 ['salet:BBBYY', 'petty:BYYBB', 'there:YBYBG', 'etude:GGGGG'] decision ms [78, 83, 262, 95]
+test-0144 completed bible turns 4 ['salet:BBYYB', 'lemon:YYBBB', 'yield:BGYGB', 'bible:GGGGG'] decision ms [76, 78, 80, 256]
+test-0145 completed sharp turns 3 ['salet:GYBBB', 'spark:GYGGB', 'sharp:GGGGG'] decision ms [92, 88, 79]
+test-0146 completed satyr turns 2 ['salet:GGBBY', 'satyr:GGGGG'] decision ms [77, 253]
+test-0147 completed avoid turns 3 ['salet:BYBBB', 'broad:BBGYG', 'avoid:GGGGG'] decision ms [81, 81, 82]
+test-0148 completed truss turns 3 ['salet:YBBBY', 'rusty:YYYYB', 'truss:GGGGG'] decision ms [80, 290, 266]
+test-0149 completed reach turns 4 ['salet:BYBYB', 'brave:BYGBY', 'weary:BGGYB', 'reach:GGGGG'] decision ms [87, 81, 256, 99]
+test-0150 completed soggy turns 4 ['salet:GBBBB', 'sound:GGBBB', 'sorry:GGBBG', 'soggy:GGGGG'] decision ms [77, 79, 257, 89]
+test-0151 completed grimy turns 4 ['salet:BBBBB', 'brook:BGBBB', 'grind:GGGBB', 'grimy:GGGGG'] decision ms [79, 82, 80, 81]
+test-0152 completed hippo turns 4 ['salet:BBBBB', 'brook:BBYBB', 'couch:BYBBY', 'hippo:GGGGG'] decision ms [77, 89, 82, 79]
+test-0153 completed endow turns 4 ['salet:BBBYB', 'broke:BBYBY', 'envoy:GGBGB', 'endow:GGGGG'] decision ms [78, 84, 268, 91]
+test-0154 completed pansy turns 4 ['salet:YGBBB', 'gassy:BGBGG', 'daisy:BGBGG', 'pansy:GGGGG'] decision ms [79, 253, 264, 89]
+test-0155 completed foist turns 6 ['salet:YBBBG', 'roost:BGBGG', 'hoist:BGGGG', 'joist:BGGGG', 'moist:BGGGG', 'foist:GGGGG'] decision ms [84, 100, 110, 255, 256, 97]
+test-0156 completed abide turns 4 ['salet:BYBYB', 'brave:YBYBG', 'abode:GGBGG', 'abide:GGGGG'] decision ms [77, 79, 269, 94]
+test-0157 completed canoe turns 4 ['salet:BGBYB', 'barge:BGBBG', 'cache:GGBBG', 'canoe:GGGGG'] decision ms [78, 79, 257, 92]
+test-0158 completed sewer turns 3 ['salet:GBBGB', 'sever:GGBGG', 'sewer:GGGGG'] decision ms [77, 256, 92]
+test-0159 completed ridge turns 4 ['salet:BBBYB', 'broke:BYBBG', 'verge:BBYGG', 'ridge:GGGGG'] decision ms [78, 80, 79, 78]
+test-0160 completed wrath turns 3 ['salet:BYBBY', 'aunty:YBBGB', 'wrath:GGGGG'] decision ms [76, 79, 78]
+test-0161 completed depot turns 4 ['salet:BBBYG', 'eight:YBBBG', 'debut:GGBBG', 'depot:GGGGG'] decision ms [77, 80, 259, 94]
+test-0162 completed print turns 4 ['salet:BBBBG', 'right:YYBBG', 'droit:BGBYG', 'print:GGGGG'] decision ms [77, 89, 259, 94]
+test-0163 completed macro turns 4 ['salet:BGBBB', 'gamma:BGYBB', 'mayor:GGBYY', 'macro:GGGGG'] decision ms [76, 79, 255, 93]
+test-0164 completed plunk turns 3 ['salet:BBYBB', 'block:BGBBG', 'plunk:GGGGG'] decision ms [78, 80, 258]
+test-0165 completed swami turns 4 ['salet:GYBBB', 'spark:GBGBB', 'smash:GYGBB', 'swami:GGGGG'] decision ms [91, 80, 78, 79]
+test-0166 completed hoard turns 3 ['salet:BYBBB', 'broad:BYYYG', 'hoard:GGGGG'] decision ms [77, 83, 81]
+test-0167 completed dilly turns 4 ['salet:BBGBB', 'color:BBGBB', 'bully:BBGGG', 'dilly:GGGGG'] decision ms [78, 257, 278, 288]
+test-0168 completed logic turns 4 ['salet:BBYBB', 'block:BYYYB', 'coyly:YGBYB', 'logic:GGGGG'] decision ms [89, 80, 252, 93]
+test-0169 completed beset turns 3 ['salet:YBBGG', 'reset:BGGGG', 'beset:GGGGG'] decision ms [78, 256, 94]
+test-0170 completed parse turns 3 ['salet:YGBYB', 'raise:YGBGG', 'parse:GGGGG'] decision ms [76, 254, 92]
+test-0171 completed cagey turns 3 ['salet:BGBGB', 'eager:BGGGB', 'cagey:GGGGG'] decision ms [76, 78, 80]
+test-0172 completed splat turns 2 ['salet:GYGBG', 'splat:GGGGG'] decision ms [76, 78]
+test-0173 completed alibi turns 4 ['salet:BYYBB', 'loyal:YBBYB', 'plain:BGYYB', 'alibi:GGGGG'] decision ms [76, 81, 82, 79]
+test-0174 completed eaten turns 4 ['salet:BGBGY', 'taker:YGBGB', 'matey:BGGGB', 'eaten:GGGGG'] decision ms [75, 78, 299, 170]
+test-0175 completed imply turns 4 ['salet:BBYBB', 'block:BYBBB', 'grill:BBYGB', 'imply:GGGGG'] decision ms [103, 108, 297, 275]
+test-0176 completed right turns 2 ['salet:BBBBG', 'right:GGGGG'] decision ms [84, 83]
+test-0177 completed prawn turns 4 ['salet:BYBBB', 'broad:BGBYB', 'grain:BGGBG', 'prawn:GGGGG'] decision ms [81, 85, 267, 96]
+test-0178 completed mummy turns 6 ['salet:BBBBB', 'brook:BBBBB', 'civic:BBBBB', 'dummy:BGGGG', 'gummy:BGGGG', 'mummy:GGGGG'] decision ms [78, 81, 81, 79, 257, 96]
+test-0179 completed torso turns 3 ['salet:YBBBY', 'rusty:YBYYB', 'torso:GGGGG'] decision ms [75, 79, 78]
+test-0180 completed scrap turns 3 ['salet:GYBBB', 'spark:GYYYB', 'scrap:GGGGG'] decision ms [77, 78, 77]
+test-0181 completed stock turns 4 ['salet:GBBBY', 'story:GGGBB', 'stoop:GGGBB', 'stock:GGGGG'] decision ms [75, 254, 268, 311]
+test-0182 completed alive turns 3 ['salet:BYYYB', 'legal:YYBYB', 'alive:GGGGG'] decision ms [95, 80, 79]
+test-0183 completed fence turns 4 ['salet:BBBYB', 'broke:BBBBG', 'fudge:GBBBG', 'fence:GGGGG'] decision ms [75, 81, 79, 261]
+test-0184 completed smock turns 4 ['salet:GBBBB', 'sound:GYBBB', 'spook:GBGBG', 'smock:GGGGG'] decision ms [91, 82, 262, 337]
+test-0185 completed crier turns 4 ['salet:BBBGB', 'green:BGBGB', 'dryer:BGBGG', 'crier:GGGGG'] decision ms [96, 83, 80, 78]
+test-0186 completed wrest turns 4 ['salet:YBBYG', 'guest:BBGGG', 'crest:BGGGG', 'wrest:GGGGG'] decision ms [76, 264, 281, 91]
+test-0187 completed petty turns 2 ['salet:BBBYY', 'petty:GGGGG'] decision ms [78, 87]
+test-0188 completed envoy turns 3 ['salet:BBBYB', 'broke:BBYBY', 'envoy:GGGGG'] decision ms [80, 80, 82]
+test-0189 completed elude turns 4 ['salet:BBYYB', 'lemon:YYBBB', 'yield:BBYYY', 'elude:GGGGG'] decision ms [79, 82, 82, 83]
+test-0190 completed boast turns 5 ['salet:YYBBG', 'toast:BGGGG', 'coast:BGGGG', 'roast:BGGGG', 'boast:GGGGG'] decision ms [79, 254, 254, 259, 91]
+test-0191 completed gamer turns 5 ['salet:BGBGB', 'eager:BGYGG', 'gazer:GGBGG', 'gayer:GGBGG', 'gamer:GGGGG'] decision ms [76, 79, 255, 269, 86]
+test-0192 completed exult turns 2 ['salet:BBYYG', 'exult:GGGGG'] decision ms [76, 260]
+test-0193 completed still turns 3 ['salet:GBYBY', 'sloth:GYBYB', 'still:GGGGG'] decision ms [91, 255, 93]
+test-0194 completed pried turns 4 ['salet:BBBGB', 'green:BGBGB', 'dryer:YGBGB', 'pried:GGGGG'] decision ms [77, 78, 79, 254]
+test-0195 completed wedge turns 5 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BBGGG', 'midge:BBGGG', 'wedge:GGGGG'] decision ms [90, 80, 78, 285, 1278]
+test-0196 completed frost turns 3 ['salet:YBBBG', 'roost:YBGGG', 'frost:GGGGG'] decision ms [104, 78, 77]
+test-0197 completed venue turns 5 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BYBBG', 'pique:BBBGG', 'venue:GGGGG'] decision ms [78, 79, 78, 490, 103]
+test-0198 completed cloak turns 3 ['salet:BYYBB', 'loyal:YYBGB', 'cloak:GGGGG'] decision ms [76, 79, 78]
+test-0199 completed baton turns 4 ['salet:BGBBY', 'tatty:BGGBB', 'batch:GGGBB', 'baton:GGGGG'] decision ms [76, 80, 78, 77]
+test-0200 completed stave turns 6 ['salet:GYBYY', 'state:GGGBG', 'stake:GGGBG', 'stage:GGGBG', 'stare:GGGBG', 'stave:GGGGG'] decision ms [75, 79, 249, 271, 271, 94]
+test-0201 completed tidal turns 3 ['salet:BYYBY', 'trial:GBYGG', 'tidal:GGGGG'] decision ms [75, 81, 77]
+test-0202 completed wreck turns 3 ['salet:BBBYB', 'broke:BGBYY', 'wreck:GGGGG'] decision ms [75, 80, 79]
+test-0203 completed filth turns 3 ['salet:BBGBY', 'tulip:YBGYB', 'filth:GGGGG'] decision ms [75, 542, 104]
+test-0204 completed slime turns 4 ['salet:GBYYB', 'slope:GGBBG', 'slide:GGGBG', 'slime:GGGGG'] decision ms [76, 78, 79, 80]
+test-0205 completed plead turns 3 ['salet:BYYYB', 'legal:YYBGB', 'plead:GGGGG'] decision ms [76, 79, 257]
+test-0206 completed mince turns 6 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BBBBG', 'hence:BBGGG', 'wince:BGGGG', 'mince:GGGGG'] decision ms [92, 79, 80, 252, 266, 93]
+test-0207 completed budge turns 3 ['salet:BBBYB', 'broke:GBBBG', 'budge:GGGGG'] decision ms [79, 88, 298]
+test-0208 completed gravy turns 4 ['salet:BYBBB', 'broad:BGBYB', 'grain:GGGBB', 'gravy:GGGGG'] decision ms [120, 81, 80, 255]
+test-0209 completed brook turns 2 ['salet:BBBBB', 'brook:GGGGG'] decision ms [89, 80]
+test-0210 completed jumbo turns 4 ['salet:BBBBB', 'brook:YBYBB', 'hobby:BYBGB', 'jumbo:GGGGG'] decision ms [75, 80, 253, 269]
+test-0211 completed clone turns 4 ['salet:BBYYB', 'lemon:YYBYY', 'noble:YYBYG', 'clone:GGGGG'] decision ms [90, 82, 258, 97]
+test-0212 completed shrew turns 4 ['salet:GBBGB', 'sever:GBBGY', 'screw:GBGGG', 'shrew:GGGGG'] decision ms [76, 79, 265, 95]
+test-0213 completed apart turns 3 ['salet:BYBBG', 'about:GBBBG', 'apart:GGGGG'] decision ms [76, 78, 251]
+test-0214 completed bosom turns 4 ['salet:YBBBB', 'gypsy:BBBYB', 'virus:BBBBY', 'bosom:GGGGG'] decision ms [89, 79, 79, 77]
+test-0215 completed glare turns 3 ['salet:BYYYB', 'legal:YYYYB', 'glare:GGGGG'] decision ms [77, 78, 258]
+test-0216 completed suing turns 3 ['salet:GBBBB', 'sound:GBYGB', 'suing:GGGGG'] decision ms [90, 78, 254]
+test-0217 completed curvy turns 4 ['salet:BBBBB', 'brook:BYBBB', 'hurry:BGGBG', 'curvy:GGGGG'] decision ms [89, 80, 78, 79]
+test-0218 completed fleck turns 4 ['salet:BBYYB', 'lemon:YYBBB', 'yield:BBGYB', 'fleck:GGGGG'] decision ms [82, 107, 80, 254]
+test-0219 completed forum turns 4 ['salet:BBBBB', 'brook:BYYBB', 'rough:YGYBB', 'forum:GGGGG'] decision ms [100, 87, 80, 122]
+test-0220 completed annul turns 5 ['salet:BYYBB', 'loyal:BBBYG', 'grail:BBYBG', 'awful:GBBGG', 'annul:GGGGG'] decision ms [77, 117, 256, 269, 94]
+test-0221 completed banal turns 4 ['salet:BGYBB', 'gayly:BGBYB', 'cabal:BGYGG', 'banal:GGGGG'] decision ms [78, 252, 269, 92]
+test-0222 completed crept turns 5 ['salet:BBBYG', 'eight:YBBBG', 'debut:BYBBG', 'overt:BBGYG', 'crept:GGGGG'] decision ms [78, 80, 80, 256, 94]
+test-0223 completed quest turns 3 ['salet:YBBYG', 'guest:BGGGG', 'quest:GGGGG'] decision ms [80, 81, 79]
+test-0224 completed chill turns 4 ['salet:BBYBB', 'block:BYBYB', 'chili:GGGGB', 'chill:GGGGG'] decision ms [77, 80, 258, 274]
+test-0225 completed waltz turns 3 ['salet:BGGBY', 'talon:YGGBB', 'waltz:GGGGG'] decision ms [92, 330, 105]
+test-0226 completed croup turns 4 ['salet:BBBBB', 'brook:BGGBB', 'group:BGGGG', 'croup:GGGGG'] decision ms [107, 81, 80, 80]
+test-0227 completed flout turns 4 ['salet:BBYBG', 'light:YBBBG', 'blurt:BGYBG', 'flout:GGGGG'] decision ms [76, 252, 273, 273]
+test-0228 completed cyber turns 4 ['salet:BBBGB', 'green:BYBGB', 'buyer:YBYGG', 'cyber:GGGGG'] decision ms [92, 82, 79, 80]
+test-0229 completed array turns 4 ['salet:BYBBB', 'broad:BGBGB', 'friar:BGBGY', 'array:GGGGG'] decision ms [77, 80, 79, 79]
+test-0230 completed bunny turns 4 ['salet:BBBBB', 'brook:GBBBB', 'buggy:GGBBG', 'bunny:GGGGG'] decision ms [77, 80, 268, 271]
+test-0231 completed vault turns 2 ['salet:BGYBG', 'vault:GGGGG'] decision ms [92, 253]
+test-0232 completed berry turns 3 ['salet:BBBYB', 'broke:GYBBY', 'berry:GGGGG'] decision ms [89, 82, 79]
+test-0233 completed grand turns 3 ['salet:BYBBB', 'broad:BGBYG', 'grand:GGGGG'] decision ms [78, 80, 255]
+test-0234 completed droll turns 5 ['salet:BBYBB', 'block:BYGBB', 'growl:BGGBG', 'drool:GGGBG', 'droll:GGGGG'] decision ms [93, 84, 271, 264, 92]
+test-0235 completed worth turns 4 ['salet:BBBBY', 'third:YYBYB', 'forth:BGGGG', 'worth:GGGGG'] decision ms [78, 80, 265, 263]
+test-0236 completed boule turns 4 ['salet:BBYYB', 'lemon:YYBYB', 'elope:BYYBG', 'boule:GGGGG'] decision ms [87, 80, 80, 80]
+test-0237 completed shrug turns 4 ['salet:GBBBB', 'sound:GBYBB', 'scrum:GBGGB', 'shrug:GGGGG'] decision ms [76, 79, 257, 295]
+test-0238 completed whiff turns 5 ['salet:BBBBB', 'brook:BBBBB', 'civic:BYBBB', 'dying:BBGBB', 'whiff:GGGGG'] decision ms [91, 82, 80, 80, 80]
+test-0239 completed fairy turns 5 ['salet:BGBBB', 'gamma:BGBBB', 'radio:YGBYB', 'hairy:BGGGG', 'fairy:GGGGG'] decision ms [78, 79, 81, 300, 101]
+test-0240 completed quite turns 4 ['salet:BBBYY', 'petty:BYBGB', 'wrote:BBBGG', 'quite:GGGGG'] decision ms [77, 80, 80, 252]
+test-0241 completed grave turns 3 ['salet:BYBYB', 'brave:BGGGG', 'grave:GGGGG'] decision ms [93, 80, 257]
+test-0242 completed cried turns 6 ['salet:BBBGB', 'green:BGBGB', 'dryer:YGBGB', 'pried:BGGGG', 'fried:BGGGG', 'cried:GGGGG'] decision ms [81, 81, 80, 79, 336, 105]
+test-0243 completed leant turns 4 ['salet:BYYYG', 'alert:YYYBG', 'leapt:GGGBG', 'leant:GGGGG'] decision ms [79, 80, 258, 96]
+test-0244 completed altar turns 3 ['salet:BYYBY', 'trial:YYBGY', 'altar:GGGGG'] decision ms [76, 78, 86]
+test-0245 completed hound turns 4 ['salet:BBBBB', 'brook:BBYBB', 'couch:BGGBY', 'hound:GGGGG'] decision ms [78, 81, 80, 78]
+test-0246 completed flunk turns 4 ['salet:BBYBB', 'block:BGBBG', 'plunk:BGGGG', 'flunk:GGGGG'] decision ms [76, 81, 78, 79]
+test-0247 completed parka turns 4 ['salet:BGBBB', 'gamma:BGBBG', 'kappa:YGYBG', 'parka:GGGGG'] decision ms [77, 81, 266, 98]
+test-0248 completed sword turns 3 ['salet:GBBBB', 'sound:GYBBG', 'sword:GGGGG'] decision ms [77, 82, 79]
+test-0249 completed creep turns 4 ['salet:BBBGB', 'green:BGGGB', 'creed:GGGGB', 'creep:GGGGG'] decision ms [76, 80, 80, 78]
+test-0250 completed oddly turns 4 ['salet:BBYBB', 'block:BYYBB', 'lowly:BYBGG', 'oddly:GGGGG'] decision ms [78, 80, 249, 94]
+test-0251 completed carry turns 6 ['salet:BGBBB', 'gamma:BGBBB', 'radio:YGBBB', 'harry:BGGGG', 'parry:BGGGG', 'carry:GGGGG'] decision ms [77, 79, 79, 262, 273, 82]
+test-0252 completed preen turns 3 ['salet:BBBGB', 'green:BGGGG', 'preen:GGGGG'] decision ms [78, 80, 78]
+test-0253 completed tasty turns 2 ['salet:YGBBY', 'tasty:GGGGG'] decision ms [76, 260]
+test-0254 completed south turns 3 ['salet:GBBBY', 'story:GYYBB', 'south:GGGGG'] decision ms [91, 80, 78]
+test-0255 completed lever turns 2 ['salet:BBYGB', 'lever:GGGGG'] decision ms [77, 79]
+test-0256 completed sheen turns 4 ['salet:GBBGB', 'sever:GYBGB', 'speed:GBGGB', 'sheen:GGGGG'] decision ms [76, 80, 256, 93]
+test-0257 completed golly turns 4 ['salet:BBGBB', 'color:BGGBB', 'holly:BGGGG', 'golly:GGGGG'] decision ms [77, 79, 251, 266]
+test-0258 completed hazel turns 5 ['salet:BGYGB', 'gavel:BGBGG', 'lapel:BGBGG', 'camel:BGBGG', 'hazel:GGGGG'] decision ms [88, 254, 273, 272, 111]
+test-0259 completed twang turns 4 ['salet:BYBBY', 'aunty:YBYYB', 'train:GBGBY', 'twang:GGGGG'] decision ms [78, 80, 80, 251]
+test-0260 completed libel turns 4 ['salet:BBYGB', 'lever:GBBGB', 'liken:GGBGB', 'libel:GGGGG'] decision ms [89, 79, 258, 94]
+test-0261 completed ulcer turns 4 ['salet:BBYGB', 'lever:YBBGG', 'plier:BGBGG', 'ulcer:GGGGG'] decision ms [77, 79, 256, 270]
+test-0262 completed rivet turns 3 ['salet:BBBGG', 'greet:BYBGG', 'rivet:GGGGG'] decision ms [92, 80, 79]
+test-0263 completed vodka turns 4 ['salet:BYBBB', 'broad:BBYYY', 'audio:YBGBY', 'vodka:GGGGG'] decision ms [76, 81, 253, 96]
+test-0264 completed candy turns 5 ['salet:BGBBB', 'gamma:BGBBB', 'radio:BGYBB', 'dandy:BGGGG', 'candy:GGGGG'] decision ms [77, 83, 82, 273, 267]
+test-0265 completed baste turns 7 ['salet:YGBYY', 'taste:BGGGG', 'paste:BGGGG', 'caste:BGGGG', 'haste:BGGGG', 'waste:BGGGG'] decision ms [89, 255, 311, 272, 269, 286]
+test-0266 completed dummy turns 4 ['salet:BBBBB', 'brook:BBBBB', 'civic:BBBBB', 'dummy:GGGGG'] decision ms [90, 82, 80, 81]
+test-0267 completed deign turns 3 ['salet:BBBYB', 'broke:BBBBY', 'deign:GGGGG'] decision ms [76, 82, 253]
+test-0268 completed chess turns 4 ['salet:YBBYB', 'goose:BBBGY', 'press:BBGGG', 'chess:GGGGG'] decision ms [90, 80, 263, 96]
+test-0269 completed broad turns 2 ['salet:BYBBB', 'broad:GGGGG'] decision ms [77, 85]
+test-0270 completed strut turns 3 ['salet:GBBBG', 'stout:GGBGG', 'strut:GGGGG'] decision ms [77, 79, 80]
+test-0271 completed jumpy turns 5 ['salet:BBBBB', 'brook:BBBBB', 'civic:BBBBB', 'dummy:BGGBG', 'jumpy:GGGGG'] decision ms [76, 81, 81, 78, 79]
+test-0272 completed awful turns 4 ['salet:BYYBB', 'loyal:BBBYG', 'grail:BBYBG', 'awful:GGGGG'] decision ms [76, 83, 83, 79]
+test-0273 completed flirt turns 4 ['salet:BBYBG', 'light:YYBBG', 'flint:GGGBG', 'flirt:GGGGG'] decision ms [77, 81, 263, 112]
+test-0274 completed fluid turns 4 ['salet:BBYBB', 'block:BGBBB', 'flung:GGGBB', 'fluid:GGGGG'] decision ms [83, 83, 253, 1285]
+test-0275 completed flank turns 6 ['salet:BYYBB', 'loyal:YBBYB', 'plain:BGGBY', 'gland:BGGGB', 'clank:BGGGG', 'flank:GGGGG'] decision ms [98, 79, 79, 258, 278, 272]
+test-0276 completed mamma turns 3 ['salet:BGBBB', 'gamma:BGGGG', 'mamma:GGGGG'] decision ms [88, 82, 80]
+test-0277 completed horny turns 4 ['salet:BBBBB', 'brook:BYYBB', 'rough:YGBBY', 'horny:GGGGG'] decision ms [76, 80, 80, 78]
+test-0278 completed newly turns 3 ['salet:BBYYB', 'lemon:YGBBY', 'newly:GGGGG'] decision ms [77, 80, 78]
+test-0279 completed reply turns 4 ['salet:BBYYB', 'lemon:YGBBB', 'peril:YGYBY', 'reply:GGGGG'] decision ms [77, 78, 257, 96]
+test-0280 completed chime turns 5 ['salet:BBBYB', 'broke:BBBBG', 'fudge:BBBBG', 'hence:YBBYG', 'chime:GGGGG'] decision ms [80, 81, 81, 80, 80]
+test-0281 completed sneer turns 3 ['salet:GBBGB', 'sever:GYBGG', 'sneer:GGGGG'] decision ms [77, 79, 263]
+test-0282 completed macho turns 4 ['salet:BGBBB', 'gamma:BGYBB', 'mayor:GGBYB', 'macho:GGGGG'] decision ms [93, 80, 79, 79]
+test-0283 completed weird turns 4 ['salet:BBBYB', 'broke:BYBBY', 'every:YBBGB', 'weird:GGGGG'] decision ms [78, 80, 80, 78]
+test-0284 completed gaily turns 3 ['salet:BGYBB', 'gayly:GGBGG', 'gaily:GGGGG'] decision ms [79, 83, 80]
+test-0285 completed vocal turns 3 ['salet:BYYBB', 'loyal:BGBGG', 'vocal:GGGGG'] decision ms [77, 79, 276]
+test-0286 completed paddy turns 6 ['salet:BGBBB', 'gamma:BGBBB', 'radio:BGGBB', 'daddy:BGGGG', 'caddy:BGGGG', 'paddy:GGGGG'] decision ms [95, 79, 79, 256, 294, 98]
+test-0287 completed welch turns 4 ['salet:BBGYB', 'bilge:BBGBY', 'melon:BGGBB', 'welch:GGGGG'] decision ms [78, 79, 259, 271]
+test-0288 completed cynic turns 4 ['salet:BBBBB', 'brook:BBBBB', 'civic:GBBGG', 'cynic:GGGGG'] decision ms [90, 81, 79, 98]
+test-0289 completed mange turns 3 ['salet:BGBYB', 'barge:BGBGG', 'mange:GGGGG'] decision ms [77, 79, 259]
+test-0290 completed miner turns 3 ['salet:BBBGB', 'green:BYBGY', 'miner:GGGGG'] decision ms [88, 99, 284]
+test-0291 completed count turns 4 ['salet:BBBBG', 'right:BBBBG', 'mount:BGGGG', 'count:GGGGG'] decision ms [93, 80, 249, 87]
+test-0292 completed taint turns 3 ['salet:BGBBG', 'taunt:GGBGG', 'taint:GGGGG'] decision ms [77, 79, 78]
+test-0293 completed topaz turns 5 ['salet:BYBBY', 'aunty:YBBYB', 'tibia:GBBBY', 'track:GBYBB', 'topaz:GGGGG'] decision ms [77, 79, 271, 257, 93]
+test-0294 completed nomad turns 4 ['salet:BYBBB', 'broad:BBYGG', 'gonad:BGYGG', 'nomad:GGGGG'] decision ms [79, 80, 257, 92]
+test-0295 completed canny turns 6 ['salet:BGBBB', 'gamma:BGBBB', 'radio:BGBBB', 'happy:BGBBG', 'cabby:GGBBG', 'canny:GGGGG'] decision ms [80, 80, 83, 80, 80, 80]
+test-0296 completed chili turns 3 ['salet:BBYBB', 'block:BYBYB', 'chili:GGGGG'] decision ms [79, 83, 82]
+test-0297 completed sober turns 5 ['salet:GBBGB', 'sever:GBBGG', 'surer:GBBGG', 'sower:GGBGG', 'sober:GGGGG'] decision ms [78, 79, 257, 289, 97]
+test-0298 completed wafer turns 7 ['salet:BGBGB', 'eager:BGBGG', 'racer:BGBGG', 'maker:BGBGG', 'payer:BGBGG', 'waver:GGBGG'] decision ms [76, 79, 260, 271, 289, 283]
+test-0299 completed drake turns 4 ['salet:BYBYB', 'brave:BGGBG', 'grape:BGGBG', 'drake:GGGGG'] decision ms [89, 80, 285, 291]
+test-0300 completed heron turns 3 ['salet:BBBYB', 'broke:BYYBY', 'heron:GGGGG'] decision ms [115, 81, 268]
+test-0301 completed green turns 2 ['salet:BBBGB', 'green:GGGGG'] decision ms [89, 83]
+test-0302 completed flyer turns 6 ['salet:BBYGB', 'lever:YBBGG', 'plier:BGBGG', 'ulcer:BGBGG', 'older:BGBGG', 'flyer:GGGGG'] decision ms [77, 78, 120, 80, 278, 94]
+test-0303 completed boxer turns 4 ['salet:BBBGB', 'green:BYBGB', 'buyer:GBBGG', 'boxer:GGGGG'] decision ms [79, 81, 80, 79]
+test-0304 completed olden turns 4 ['salet:BBYGB', 'lever:YBBGB', 'bowel:BYBGY', 'olden:GGGGG'] decision ms [77, 82, 253, 85]
+test-0305 completed howdy turns 4 ['salet:BBBBB', 'brook:BBYBB', 'couch:BGBBY', 'howdy:GGGGG'] decision ms [78, 80, 80, 81]
+test-0306 completed paint turns 3 ['salet:BGBBG', 'taunt:BGBGG', 'paint:GGGGG'] decision ms [78, 80, 260]
+test-0307 completed teach turns 3 ['salet:BYBYY', 'meaty:BGGYB', 'teach:GGGGG'] decision ms [94, 80, 79]
+test-0308 completed abbot turns 3 ['salet:BYBBG', 'about:GGYBG', 'abbot:GGGGG'] decision ms [77, 80, 79]
+test-0309 completed safer turns 3 ['salet:GGBGB', 'saner:GGBGG', 'safer:GGGGG'] decision ms [77, 258, 95]
+test-0310 completed chore turns 3 ['salet:BBBYB', 'broke:BYGBG', 'chore:GGGGG'] decision ms [78, 81, 81]
+test-0311 completed allot turns 2 ['salet:BYGBG', 'allot:GGGGG'] decision ms [77, 78]
+test-0312 completed wharf turns 4 ['salet:BYBBB', 'broad:BYBYB', 'chair:BGGBY', 'wharf:GGGGG'] decision ms [78, 80, 252, 94]
+test-0313 completed bound turns 4 ['salet:BBBBB', 'brook:GBYBB', 'bough:GGGBB', 'bound:GGGGG'] decision ms [77, 81, 257, 94]
+test-0314 completed junta turns 3 ['salet:BYBBY', 'aunty:YGGGB', 'junta:GGGGG'] decision ms [77, 80, 80]
+test-0315 completed turbo turns 3 ['salet:BBBBY', 'third:GBBYB', 'turbo:GGGGG'] decision ms [85, 90, 266]
+test-0316 completed smoky turns 4 ['salet:GBBBB', 'sound:GYBBB', 'spook:GBGBY', 'smoky:GGGGG'] decision ms [109, 91, 98, 79]
+test-0317 completed study turns 3 ['salet:GBBBY', 'story:GGBBG', 'study:GGGGG'] decision ms [78, 80, 79]
+test-0318 completed widen turns 4 ['salet:BBBGB', 'green:BBBGG', 'woven:GBBGG', 'widen:GGGGG'] decision ms [78, 85, 256, 94]
+test-0319 completed gaudy turns 3 ['salet:BGBBB', 'gamma:GGBBB', 'gaudy:GGGGG'] decision ms [78, 81, 80]
+test-0320 completed nerve turns 4 ['salet:BBBYB', 'broke:BYBBG', 'verge:YGGBG', 'nerve:GGGGG'] decision ms [77, 124, 92, 106]
+test-0321 completed slave turns 3 ['salet:GYYYB', 'shale:GBGYG', 'slave:GGGGG'] decision ms [142, 269, 96]
+test-0322 completed polka turns 4 ['salet:BYGBB', 'bylaw:BBGYB', 'villa:BBGBG', 'polka:GGGGG'] decision ms [77, 80, 261, 94]
+test-0323 completed clink turns 3 ['salet:BBYBB', 'block:BGBYG', 'clink:GGGGG'] decision ms [78, 81, 80]
+test-0324 completed stoke turns 5 ['salet:GBBYY', 'stone:GGGBG', 'store:GGGBG', 'stove:GGGBG', 'stoke:GGGGG'] decision ms [79, 264, 267, 276, 95]
+test-0325 completed outgo turns 4 ['salet:BBBBY', 'third:YBBBB', 'pouty:BYYYB', 'outgo:GGGGG'] decision ms [79, 80, 80, 79]
+test-0326 completed bunch turns 4 ['salet:BBBBB', 'brook:GBBBB', 'buggy:GGBBB', 'bunch:GGGGG'] decision ms [76, 82, 81, 80]
+test-0327 completed clear turns 4 ['salet:BYYYB', 'legal:YYBGB', 'plead:BGGGB', 'clear:GGGGG'] decision ms [78, 81, 82, 258]
+test-0328 completed mower turns 6 ['salet:BBBGB', 'green:BYBGB', 'buyer:BBBGG', 'river:BBBGG', 'power:BGGGG', 'mower:GGGGG'] decision ms [93, 80, 80, 80, 260, 272]
+test-0329 completed drool turns 4 ['salet:BBYBB', 'block:BYGBB', 'growl:BGGBG', 'drool:GGGGG'] decision ms [92, 85, 84, 81]
+test-0330 completed valet turns 2 ['salet:BGGGG', 'valet:GGGGG'] decision ms [77, 78]
+test-0331 completed impel turns 5 ['salet:BBYGB', 'lever:YBBGB', 'bowel:BBBGG', 'pixel:YYBGG', 'impel:GGGGG'] decision ms [77, 80, 80, 252, 92]
+test-0332 completed chute turns 5 ['salet:BBBYY', 'petty:BYBGB', 'wrote:BBBGG', 'quite:BYBGG', 'chute:GGGGG'] decision ms [79, 81, 79, 80, 79]
+test-0333 completed donut turns 4 ['salet:BBBBG', 'right:BBBBG', 'mount:BGYYG', 'donut:GGGGG'] decision ms [78, 80, 80, 79]
+test-0334 completed lorry turns 4 ['salet:BBYBB', 'block:BYYBB', 'lowly:GGBBG', 'lorry:GGGGG'] decision ms [76, 80, 81, 78]
+test-0335 completed dolly turns 6 ['salet:BBGBB', 'color:BGGBB', 'holly:BGGGG', 'golly:BGGGG', 'jolly:BGGGG', 'dolly:GGGGG'] decision ms [77, 80, 85, 82, 255, 275]
+test-0336 completed timid turns 3 ['salet:BBBBY', 'third:GBYBG', 'timid:GGGGG'] decision ms [93, 82, 80]
+test-0337 completed grail turns 3 ['salet:BYYBB', 'loyal:BBBYG', 'grail:GGGGG'] decision ms [77, 81, 80]
+test-0338 completed prick turns 4 ['salet:BBBBB', 'brook:BGBBG', 'drunk:BGBBG', 'prick:GGGGG'] decision ms [78, 81, 264, 278]
+test-0339 completed stuck turns 6 ['salet:GBBBY', 'story:GGBBB', 'sting:GGBBB', 'stuff:GGGBB', 'stump:GGGBB', 'stuck:GGGGG'] decision ms [86, 82, 257, 315, 610, 118]
+test-0340 completed mocha turns 4 ['salet:BYBBB', 'broad:BBYYB', 'coach:YGYBY', 'mocha:GGGGG'] decision ms [78, 81, 79, 81]
+test-0341 completed scaly turns 3 ['salet:GYYBB', 'slang:GYGBB', 'scaly:GGGGG'] decision ms [77, 259, 280]
+test-0342 completed swoon turns 5 ['salet:GBBBB', 'sound:GYBYB', 'shown:GBGYG', 'sworn:GGGBG', 'swoon:GGGGG'] decision ms [92, 85, 254, 283, 94]
+test-0343 completed track turns 4 ['salet:BYBBY', 'aunty:YBBYB', 'tibia:GBBBY', 'track:GGGGG'] decision ms [78, 80, 80, 79]
+test-0344 completed joust turns 4 ['salet:YBBBG', 'roost:BGBGG', 'hoist:BGBGG', 'joust:GGGGG'] decision ms [76, 79, 80, 77]
+test-0345 completed beach turns 4 ['salet:BYBYB', 'brave:GBGBY', 'beady:GGGBB', 'beach:GGGGG'] decision ms [75, 80, 80, 78]
+test-0346 completed shelf turns 4 ['salet:GBYYB', 'slope:GYBBY', 'shell:GGGGB', 'shelf:GGGGG'] decision ms [76, 79, 257, 92]
+test-0347 completed rerun turns 4 ['salet:BBBYB', 'broke:BYBBY', 'every:YBBYB', 'rerun:GGGGG'] decision ms [76, 80, 81, 279]
+{
+ "harness": "harnesses/jev_minimal.json",
+ "mock": false,
+ "games": 348,
+ "mean_turns": 3.810344827586207,
+ "solved": 344,
+ "real_jev_calls": 759,
+ "short_circuits": 563,
+ "cache_hits": 385,
+ "jev_ms_median": 1.3699587434530258,
+ "client_stats": {
+  "calls": 374,
+  "cache_hits": 385,
+  "input_tokens": 195853,
+  "output_tokens": 33453,
+  "elapsed_ms": 71013.03548365831,
+  "cost_usd": 0.0,
+  "unpriced_calls": 374
+ },
+ "usage_per_call": [
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 497,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 442,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 499,
+   "output_tokens": 84
+  },
+  {
+   "input_tokens": 466,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 461,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 152
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 608,
+   "output_tokens": 143
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 907,
+   "output_tokens": 309
+  },
+  {
+   "input_tokens": 518,
+   "output_tokens": 85
+  },
+  {
+   "input_tokens": 473,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 440,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 499,
+   "output_tokens": 84
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 464,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 456,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 534,
+   "output_tokens": 99
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 779,
+   "output_tokens": 235
+  },
+  {
+   "input_tokens": 470,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 896,
+   "output_tokens": 303
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 518,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 598,
+   "output_tokens": 130
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 566,
+   "output_tokens": 120
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 65
+  },
+  {
+   "input_tokens": 442,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 512,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 489,
+   "output_tokens": 71
+  },
+  {
+   "input_tokens": 452,
+   "output_tokens": 54
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 489,
+   "output_tokens": 71
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 545,
+   "output_tokens": 101
+  },
+  {
+   "input_tokens": 482,
+   "output_tokens": 60
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 43
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 464,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 636,
+   "output_tokens": 158
+  },
+  {
+   "input_tokens": 424,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 510,
+   "output_tokens": 88
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 465,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 896,
+   "output_tokens": 303
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 81
+  },
+  {
+   "input_tokens": 458,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 453,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 496,
+   "output_tokens": 79
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 525,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 445,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 440,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 691,
+   "output_tokens": 190
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 677,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 505,
+   "output_tokens": 78
+  },
+  {
+   "input_tokens": 473,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 434,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 414,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 456,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 719,
+   "output_tokens": 206
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 451,
+   "output_tokens": 47
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 574,
+   "output_tokens": 118
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 612,
+   "output_tokens": 138
+  },
+  {
+   "input_tokens": 478,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 512,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 520,
+   "output_tokens": 89
+  },
+  {
+   "input_tokens": 474,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 491,
+   "output_tokens": 73
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 516,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 43
+  },
+  {
+   "input_tokens": 787,
+   "output_tokens": 244
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 31
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 434,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 56
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 152
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 420,
+   "output_tokens": 31
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 874,
+   "output_tokens": 287
+  },
+  {
+   "input_tokens": 732,
+   "output_tokens": 204
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 659,
+   "output_tokens": 170
+  },
+  {
+   "input_tokens": 451,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 711,
+   "output_tokens": 199
+  },
+  {
+   "input_tokens": 579,
+   "output_tokens": 125
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 143
+  },
+  {
+   "input_tokens": 523,
+   "output_tokens": 84
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 53
+  },
+  {
+   "input_tokens": 458,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 907,
+   "output_tokens": 309
+  },
+  {
+   "input_tokens": 518,
+   "output_tokens": 85
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 480,
+   "output_tokens": 70
+  },
+  {
+   "input_tokens": 691,
+   "output_tokens": 190
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 779,
+   "output_tokens": 235
+  },
+  {
+   "input_tokens": 428,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 516,
+   "output_tokens": 88
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 564,
+   "output_tokens": 117
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 470,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 719,
+   "output_tokens": 206
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 619,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 530,
+   "output_tokens": 93
+  },
+  {
+   "input_tokens": 523,
+   "output_tokens": 94
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 896,
+   "output_tokens": 303
+  },
+  {
+   "input_tokens": 451,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 426,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 420,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 491,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 427,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 427,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 35
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 564,
+   "output_tokens": 117
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 143
+  },
+  {
+   "input_tokens": 456,
+   "output_tokens": 46
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 691,
+   "output_tokens": 190
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 477,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 475,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 513,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 508,
+   "output_tokens": 74
+  },
+  {
+   "input_tokens": 461,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 589,
+   "output_tokens": 126
+  },
+  {
+   "input_tokens": 677,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 424,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 609,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 874,
+   "output_tokens": 287
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 578,
+   "output_tokens": 124
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 968,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 559,
+   "output_tokens": 108
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 600,
+   "output_tokens": 133
+  },
+  {
+   "input_tokens": 499,
+   "output_tokens": 74
+  },
+  {
+   "input_tokens": 512,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 494,
+   "output_tokens": 77
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 654,
+   "output_tokens": 164
+  },
+  {
+   "input_tokens": 540,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 78
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 152
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 642,
+   "output_tokens": 157
+  },
+  {
+   "input_tokens": 457,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 499,
+   "output_tokens": 84
+  },
+  {
+   "input_tokens": 466,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 482,
+   "output_tokens": 73
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 525,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 445,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 512,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 191
+  },
+  {
+   "input_tokens": 458,
+   "output_tokens": 48
+  },
+  {
+   "input_tokens": 440,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 509,
+   "output_tokens": 85
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 787,
+   "output_tokens": 244
+  },
+  {
+   "input_tokens": 529,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 647,
+   "output_tokens": 164
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 46
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 672,
+   "output_tokens": 174
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 559,
+   "output_tokens": 109
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 672,
+   "output_tokens": 174
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 414,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 514,
+   "output_tokens": 92
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 520,
+   "output_tokens": 91
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 779,
+   "output_tokens": 235
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 479,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 526,
+   "output_tokens": 97
+  },
+  {
+   "input_tokens": 424,
+   "output_tokens": 35
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 465,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 441,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 636,
+   "output_tokens": 158
+  },
+  {
+   "input_tokens": 493,
+   "output_tokens": 72
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 202
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 574,
+   "output_tokens": 118
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 691,
+   "output_tokens": 190
+  },
+  {
+   "input_tokens": 477,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 460,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 762,
+   "output_tokens": 230
+  },
+  {
+   "input_tokens": 576,
+   "output_tokens": 121
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 454,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 453,
+   "output_tokens": 53
+  },
+  {
+   "input_tokens": 719,
+   "output_tokens": 206
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 191
+  },
+  {
+   "input_tokens": 525,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 687,
+   "output_tokens": 185
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 549,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 612,
+   "output_tokens": 138
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 514,
+   "output_tokens": 92
+  },
+  {
+   "input_tokens": 831,
+   "output_tokens": 269
+  },
+  {
+   "input_tokens": 740,
+   "output_tokens": 214
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 56
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 623,
+   "output_tokens": 143
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 432,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 539,
+   "output_tokens": 102
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 516,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 480,
+   "output_tokens": 69
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 479,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 672,
+   "output_tokens": 174
+  },
+  {
+   "input_tokens": 469,
+   "output_tokens": 64
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 719,
+   "output_tokens": 206
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 432,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 455,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 427,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 516,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 441,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 787,
+   "output_tokens": 244
+  },
+  {
+   "input_tokens": 529,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 509,
+   "output_tokens": 85
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 445,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 440,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 579,
+   "output_tokens": 125
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 415,
+   "output_tokens": 36
+  },
+  {
+   "input_tokens": 523,
+   "output_tokens": 94
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 48
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 557,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 440,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 549,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 202
+  },
+  {
+   "input_tokens": 437,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 654,
+   "output_tokens": 164
+  },
+  {
+   "input_tokens": 447,
+   "output_tokens": 46
+  },
+  {
+   "input_tokens": 968,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 559,
+   "output_tokens": 108
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 534,
+   "output_tokens": 99
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 672,
+   "output_tokens": 174
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 642,
+   "output_tokens": 157
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 533,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 637,
+   "output_tokens": 160
+  },
+  {
+   "input_tokens": 521,
+   "output_tokens": 89
+  },
+  {
+   "input_tokens": 691,
+   "output_tokens": 190
+  },
+  {
+   "input_tokens": 477,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 480,
+   "output_tokens": 69
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 43
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 600,
+   "output_tokens": 133
+  },
+  {
+   "input_tokens": 567,
+   "output_tokens": 119
+  },
+  {
+   "input_tokens": 465,
+   "output_tokens": 59
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 874,
+   "output_tokens": 287
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 463,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 412,
+   "output_tokens": 31
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 421,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 493,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 460,
+   "output_tokens": 54
+  },
+  {
+   "input_tokens": 427,
+   "output_tokens": 31
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 78
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 479,
+   "output_tokens": 67
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 43
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 470,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 43
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 530,
+   "output_tokens": 93
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 516,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 438,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 497,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 450,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 579,
+   "output_tokens": 125
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 779,
+   "output_tokens": 235
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 477,
+   "output_tokens": 66
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 517,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 457,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 438,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 471,
+   "output_tokens": 67
+  },
+  {
+   "input_tokens": 740,
+   "output_tokens": 214
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 202
+  },
+  {
+   "input_tokens": 452,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 762,
+   "output_tokens": 230
+  },
+  {
+   "input_tokens": 493,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 535,
+   "output_tokens": 100
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 451,
+   "output_tokens": 47
+  },
+  {
+   "input_tokens": 432,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 457,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 566,
+   "output_tokens": 120
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 434,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 51
+  },
+  {
+   "input_tokens": 439,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 469,
+   "output_tokens": 65
+  },
+  {
+   "input_tokens": 464,
+   "output_tokens": 56
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 454,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 612,
+   "output_tokens": 138
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 617,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 907,
+   "output_tokens": 309
+  },
+  {
+   "input_tokens": 462,
+   "output_tokens": 54
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 647,
+   "output_tokens": 164
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 612,
+   "output_tokens": 138
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 533,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 567,
+   "output_tokens": 119
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 64
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 191
+  },
+  {
+   "input_tokens": 486,
+   "output_tokens": 64
+  },
+  {
+   "input_tokens": 454,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 642,
+   "output_tokens": 157
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 1063,
+   "output_tokens": 400
+  },
+  {
+   "input_tokens": 436,
+   "output_tokens": 41
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 826,
+   "output_tokens": 264
+  },
+  {
+   "input_tokens": 557,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 202
+  },
+  {
+   "input_tokens": 425,
+   "output_tokens": 36
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 619,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 637,
+   "output_tokens": 160
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 478,
+   "output_tokens": 65
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 444,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 439,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 608,
+   "output_tokens": 143
+  },
+  {
+   "input_tokens": 477,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 1125,
+   "output_tokens": 438
+  },
+  {
+   "input_tokens": 636,
+   "output_tokens": 158
+  },
+  {
+   "input_tokens": 424,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 500,
+   "output_tokens": 76
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 460,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 609,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 480,
+   "output_tokens": 65
+  },
+  {
+   "input_tokens": 447,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 1034,
+   "output_tokens": 380
+  },
+  {
+   "input_tokens": 513,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 508,
+   "output_tokens": 74
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 80
+  },
+  {
+   "input_tokens": 709,
+   "output_tokens": 202
+  },
+  {
+   "input_tokens": 464,
+   "output_tokens": 57
+  },
+  {
+   "input_tokens": 446,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 719,
+   "output_tokens": 206
+  },
+  {
+   "input_tokens": 532,
+   "output_tokens": 94
+  },
+  {
+   "input_tokens": 485,
+   "output_tokens": 62
+  },
+  {
+   "input_tokens": 466,
+   "output_tokens": 47
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 519,
+   "output_tokens": 88
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 33
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 476,
+   "output_tokens": 63
+  },
+  {
+   "input_tokens": 457,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 438,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 874,
+   "output_tokens": 287
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 503,
+   "output_tokens": 79
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 779,
+   "output_tokens": 235
+  },
+  {
+   "input_tokens": 609,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 659,
+   "output_tokens": 170
+  },
+  {
+   "input_tokens": 654,
+   "output_tokens": 164
+  },
+  {
+   "input_tokens": 414,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 491,
+   "output_tokens": 72
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 491,
+   "output_tokens": 73
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 539,
+   "output_tokens": 102
+  },
+  {
+   "input_tokens": 740,
+   "output_tokens": 214
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 504,
+   "output_tokens": 82
+  },
+  {
+   "input_tokens": 1525,
+   "output_tokens": 663
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 35
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 574,
+   "output_tokens": 118
+  },
+  {
+   "input_tokens": 426,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 540,
+   "output_tokens": 105
+  },
+  {
+   "input_tokens": 422,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 535,
+   "output_tokens": 99
+  },
+  {
+   "input_tokens": 435,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 491,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 463,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 1052,
+   "output_tokens": 388
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 48
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 39
+  },
+  {
+   "input_tokens": 1855,
+   "output_tokens": 843
+  },
+  {
+   "input_tokens": 874,
+   "output_tokens": 287
+  },
+  {
+   "input_tokens": 732,
+   "output_tokens": 204
+  },
+  {
+   "input_tokens": 531,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 493,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 975,
+   "output_tokens": 347
+  },
+  {
+   "input_tokens": 503,
+   "output_tokens": 79
+  },
+  {
+   "input_tokens": 429,
+   "output_tokens": 32
+  },
+  {
+   "input_tokens": 1097,
+   "output_tokens": 417
+  },
+  {
+   "input_tokens": 530,
+   "output_tokens": 93
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 884,
+   "output_tokens": 293
+  },
+  {
+   "input_tokens": 460,
+   "output_tokens": 55
+  },
+  {
+   "input_tokens": 1755,
+   "output_tokens": 791
+  },
+  {
+   "input_tokens": 517,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 762,
+   "output_tokens": 230
+  },
+  {
+   "input_tokens": 493,
+   "output_tokens": 75
+  },
+  {
+   "input_tokens": 459,
+   "output_tokens": 50
+  },
+  {
+   "input_tokens": 454,
+   "output_tokens": 42
+  },
+  {
+   "input_tokens": 449,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1566,
+   "output_tokens": 681
+  },
+  {
+   "input_tokens": 1307,
+   "output_tokens": 536
+  },
+  {
+   "input_tokens": 533,
+   "output_tokens": 96
+  },
+  {
+   "input_tokens": 3459,
+   "output_tokens": 1763
+  },
+  {
+   "input_tokens": 448,
+   "output_tokens": 49
+  },
+  {
+   "input_tokens": 430,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 740,
+   "output_tokens": 214
+  },
+  {
+   "input_tokens": 517,
+   "output_tokens": 86
+  },
+  {
+   "input_tokens": 443,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 438,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 1784,
+   "output_tokens": 803
+  },
+  {
+   "input_tokens": 518,
+   "output_tokens": 87
+  },
+  {
+   "input_tokens": 566,
+   "output_tokens": 119
+  },
+  {
+   "input_tokens": 478,
+   "output_tokens": 64
+  },
+  {
+   "input_tokens": 1177,
+   "output_tokens": 471
+  },
+  {
+   "input_tokens": 522,
+   "output_tokens": 90
+  },
+  {
+   "input_tokens": 431,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 675,
+   "output_tokens": 181
+  },
+  {
+   "input_tokens": 480,
+   "output_tokens": 65
+  },
+  {
+   "input_tokens": 447,
+   "output_tokens": 40
+  },
+  {
+   "input_tokens": 660,
+   "output_tokens": 171
+  },
+  {
+   "input_tokens": 465,
+   "output_tokens": 58
+  },
+  {
+   "input_tokens": 1524,
+   "output_tokens": 657
+  },
+  {
+   "input_tokens": 423,
+   "output_tokens": 34
+  },
+  {
+   "input_tokens": 523,
+   "output_tokens": 94
+  },
+  {
+   "input_tokens": 451,
+   "output_tokens": 48
+  },
+  {
+   "input_tokens": 2665,
+   "output_tokens": 1305
+  },
+  {
+   "input_tokens": 619,
+   "output_tokens": 144
+  },
+  {
+   "input_tokens": 489,
+   "output_tokens": 67
+  }
+ ]
+}
+saved /Users/hanyin/Desktop/personal/study/ai_system/project_jevharness/results/jev_minimal_test_0-348.json

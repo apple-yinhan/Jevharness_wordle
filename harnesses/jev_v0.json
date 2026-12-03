@@ -1,0 +1,23 @@
+{
+ "version": 3,
+ "name": "Wordle v0: code shortlists top-5 guesses, Jev chooses",
+ "jev_model": "typesafe-ai/jev",
+ "nodes": [
+  {
+   "id": "features",
+   "kind": "python",
+   "depends_on": [],
+   "source": "def score(guess, answer):\n    res = ['B', 'B', 'B', 'B', 'B']\n    left = {}\n    for i in range(5):\n        if guess[i] == answer[i]:\n            res[i] = 'G'\n        else:\n            left[answer[i]] = left.get(answer[i], 0) + 1\n    for i in range(5):\n        if res[i] != 'G' and left.get(guess[i], 0) > 0:\n            res[i] = 'Y'\n            left[guess[i]] -= 1\n    return ''.join(res)\n\n\ndef partition(guess, cand):\n    counts = {}\n    for a in cand:\n        fb = score(guess, a)\n        counts[fb] = counts.get(fb, 0) + 1\n    return counts\n\n\ndef describe(o, n):\n    kind = 'possible answer' if o['is_candidate'] else 'probe word (cannot be the answer)'\n    win = ('wins immediately with probability 1/' + str(n)) if o['is_candidate'] else 'cannot win this turn'\n    return (o['word'] + ': ' + kind + '; ' + win + '; splits the ' + str(n) +\n            ' remaining answers into ' + str(o['groups']) + ' feedback groups; expected answers left after this guess ' +\n            str(o['expected_left']) + '; worst case ' + str(o['worst_left']) + ' left')\n\n\ndef run(obs, nodes, memory):\n    history = obs['history']\n    if not history:\n        opener = 'salet'\n        return {'default': opener, 'remaining': len(obs['answer_pool']),\n                'state': {'turn': 1},\n                'questions': {'guess': {'type': 'choice',\n                                        'instructions': 'Opening guess.',\n                                        'criteria': {opener: 'fixed opening word'}}}}\n    cand = [w for w in obs['answer_pool']\n            if all(score(h['guess'], w) == h['feedback'] for h in history)]\n    n = len(cand)\n    guessed = [h['guess'] for h in history]\n    pool = list(cand[:300])\n    if n > 2:\n        freq = {}\n        for w in cand:\n            for c in set(w):\n                freq[c] = freq.get(c, 0) + 1\n        def info(w):\n            return sum(min(freq.get(c, 0), n - freq.get(c, 0)) for c in set(w))\n        probes = sorted(obs['allowed_guesses'].split(), key=lambda w: -info(w))[:40]\n        pool = pool + [w for w in probes if w not in pool]\n    options = []\n    for g in pool:\n        if g in guessed:\n            continue\n        counts = partition(g, cand)\n        options.append({'word': g, 'is_candidate': g in cand, 'groups': len(counts),\n                        'expected_left': round(sum(v * v for v in counts.values()) / n - (1 / n if g in cand else 0), 2),\n                        'worst_left': max(counts.values())})\n    options.sort(key=lambda o: (o['expected_left'], not o['is_candidate'], o['worst_left']))\n    top = options[:1] if n <= 2 else options[:5]\n    lines = [h['guess'] + ' -> ' + h['feedback'] for h in history]\n    state = {'turn': obs['turn'], 'turns_left_including_this_one': obs['max_turns'] - len(history),\n             'history': lines, 'remaining_possible_answers': n,\n             'sample_of_remaining_answers': cand[:12]}\n    instructions = ('We are playing Wordle (G = right letter right spot, Y = in word wrong spot, B = not in word). '\n                    'Pick the guess that minimises the expected total number of turns to solve the puzzle. '\n                    'A possible answer can win right now; a probe word cannot win but may split the remaining answers better. '\n                    'With few remaining answers, prefer a possible answer; with many, prefer the guess that leaves the fewest answers. '\n                    'Avoid running out of turns.')\n    return {'default': top[0]['word'], 'remaining': n,\n            'state': state,\n            'questions': {'guess': {'type': 'choice', 'instructions': instructions,\n                                    'criteria': {o['word']: describe(o, n) for o in top}}}}\n"
+  },
+  {
+   "id": "ask",
+   "kind": "jev",
+   "depends_on": [
+    "features"
+   ],
+   "state": "nodes['features']['state']",
+   "questions_expression": "nodes['features']['questions']"
+  }
+ ],
+ "output": "nodes['ask']['guess']['choice']"
+}

@@ -4,28 +4,51 @@
 
 ```
 wordle_env/        game rules, word lists + splits, trusted JevHarness adapter
-baselines/         rule-based baselines (no models)
-  entropy_solver.py   greedy max-entropy solver  -> strong rule-based baseline
-  llm_solver.py       local Ollama model queried on every turn
-  optimal_tree.py     replays a Wordle-master decision tree (NOT mean-optimal, see below)
-harnesses/         PipelineSpec JSON harnesses
+baselines/         baselines that do not use Jev
+  entropy_solver.py     greedy max-entropy solver (setting A: answers known; B: only legal words)
+  freq_prior_solver.py  setting B entropy solver with a word-frequency prior
+  llm_solver.py         local Ollama model queried on every turn
+  optimal_tree.py       replays a Wordle-master decision tree (NOT mean-optimal, see below)
+harnesses/         JevHarness PipelineSpec harnesses (+ the Python source of their code nodes)
+  jev_v0.json           code filters + ranks top-5 guesses with features, Jev picks one
+  code_only_v0.json     ablation: same code, always takes the top-ranked guess (no Jev)
+  jev_minimal.json      code only filters candidates, Jev picks among all of them
+experiments/       run_jev.py (budget-guarded Jev runs), run_code_only.py, compact.py
+results/           compact per-game / per-decision results (committed)
+runs/              Jev response cache and full raw traces (git-ignored, can be 100s of MB)
 tests/             pytest unit tests + adapter smoke test
-data/              answers.txt (2315), allowed.txt (12972), splits.json, feedback_matrix.npy (cache)
-third_party/JevHarness   JevHarness checkout (commit d767603), installed editable in .venv
+data/              answers.txt (2315), allowed.txt (12972), splits.json, feedback_matrix*.npy (cache)
+third_party/JevHarness   JevHarness submodule (commit d767603), installed editable in .venv
+docs/              project proposal
 ```
 
 ## Setup
 
 ```bash
 /opt/homebrew/bin/python3.12 -m venv .venv          # JevHarness needs Python >= 3.11
-.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy tqdm matplotlib
+.venv/bin/pip install -e "third_party/JevHarness[dev]" numpy tqdm matplotlib wordfreq
 .venv/bin/python -m wordle_env.data                  # -> data/splits.json (70/15/15, seed 0)
 .venv/bin/python -m pytest -q tests                  # rule unit tests
 .venv/bin/python -m tests.smoke_adapter              # adapter end-to-end, code-only harness, no Jev calls
 ```
 
-Jev and reflection need keys in a local `.env` (never commit it):
-`AI_GATEWAY_API_KEY` (Jev via Vercel) or `TYPESAFE_API_KEY` (Jev direct), plus a key for the authoring/reflection LLM.
+Jev needs a key in a local `.env` (git-ignored, never commit it): `TYPESAFE_API_KEY=...`
+(or `AI_GATEWAY_API_KEY` for Jev via Vercel). We use the TypeSafe direct transport.
+
+Running harnesses:
+
+```bash
+# free: fake Jev answers, checks the harness runs
+.venv/bin/python -m experiments.run_jev --harness harnesses/jev_v0.json --split train --games 10 --max-calls 100 --mock
+# paid: real Jev, hard cap on the number of requests
+.venv/bin/python -m experiments.run_jev --harness harnesses/jev_v0.json --split test --games 348 --max-calls 1500
+# code-only ablation, no Jev
+.venv/bin/python -m experiments.run_code_only --harness harnesses/code_only_v0.json --split test
+```
+
+`run_jev.py` protects the budget: a question with a single option is answered locally
+(turn 1 opener, <= 2 candidates left), `--max-calls` caps real requests, and responses
+are cached in `runs/jev_cache`, so an identical request is never paid twice.
 
 ## Baselines (all 2315 answers)
 
@@ -99,3 +122,36 @@ to the LLM. The LLM may still choose any legal probe guess; if retries fail,
 the fallback is selected from the remaining possible answers. This is a hybrid
 LLM-plus-rule-based baseline and assumes the full answer vocabulary is known,
 but never reveals the specific hidden answer.
+
+## Progress 20261203
+
+**LLM baseline (from Sebastian).** A local `qwen2.5:7b` (Ollama) is asked for a guess on every turn. From turn 2 on, the prompt contains the history and the full list of remaining possible answers, computed by code from `answers.txt`; the model may still type any legal word. This is setting A (answer list known). On the test split it averages **4.247** turns and solves 97.4% of games, which is worse than simply guessing a random remaining candidate (3.902). Latency and token counts were not saved for this run.
+
+**First Jev harnesses.** Jev cannot write free text: it only picks from a list of options (at most 255), scores, or estimates a probability. We built two harnesses, both opening with `salet`:
+
+- `jev_minimal`: code only filters the remaining candidates and Jev picks one of them. The options carry no extra information. This gives Jev the same information as the LLM baseline.
+- `jev_v0`: code filters the candidates, adds 40 "probe" words (legal words that cannot be the answer but split the candidates well), computes for every option how many feedback groups it creates and how many answers are expected to remain, and gives Jev the top 5 with these numbers.
+- `code_only_v0`: the same code as `jev_v0`, but it always takes the code's top-ranked guess. This ablation isolates what Jev adds.
+
+**Results, setting A, test split (348 games):**
+
+| Method | What code does | Mean turns | Solved | Cost per game | Latency |
+|---|---|---|---|---|---|
+| Entropy solver (upper bound) | everything | 3.431 | 100% | 0 | ~1 ms |
+| **Jev v0** | filter + features + top-5, Jev picks | **3.477** | 100% | ~$0.00002 | Jev call 177 ms median |
+| Code-only v0 | filter + features, take top-1 | 3.480 | 100% | 0 | ~120 ms (sandbox) |
+| Jev minimal | filter only, Jev picks | 3.810 | 98.9% | ~$0.00002 | Jev call 177 ms median |
+| First candidate (`salet`) | filter only | 3.793 | 98.9% | 0 | – |
+| Random candidate (`salet`, 20 seeds) | filter only | 3.902 | ~98.3% | 0 | – |
+| qwen2.5:7b every turn | filter only, LLM picks | 4.247 | 97.4% | local | not recorded |
+
+Jev pricing is about $0.042 per million input tokens (output free, third-party figure). Both test runs together cost about $0.013.
+
+**What this shows:**
+
+1. **The code features do most of the work.** Going from "filter only" (3.810) to "filter + features" (3.480) saves 0.33 turns per game. With features, the harness is within 0.05 turns of the entropy solver.
+2. **Jev adds no measurable gain in setting A.** Jev v0 chose the code's top option in 85% of its decisions. Against code-only, it was better in 8 games, worse in 7, and the same in 333, a total difference of 1 turn over 348 games. When Jev deviated, it was usually choosing between options with identical numbers, and it tended to prefer the more common word (`rapid` over `rabid`).
+3. **Without features, Jev barely beats random.** On turn 2, with 221 indistinguishable options, Jev's probabilities are almost uniform (confidence 0.03). It cannot simulate Wordle feedback in its head. All 4 failures are one-letter traps (`baste`: taste, paste, caste, haste, waste), which need a probe word that the minimal harness never offers.
+4. **Jev beats the LLM baseline, but mostly by construction.** Jev can only pick real candidates, so it never makes the poor guesses the 7B model makes, and it was given a strong fixed opener.
+
+**Next steps.** Setting A is close to saturated (the gap to the upper bound is 0.046 turns), so GEPA evolution there has little room. We plan to run the Jev and GEPA experiments in **setting B** (only the legal word list is known). There the code-only entropy solver falls to 4.011 (3.649 with a word-frequency prior), and judging which candidate looks like a real Wordle answer is exactly the kind of decision Jev is built for. This needs: a setting-B adapter, a setting-B v0 harness, then code-only vs. Jev, then GEPA.

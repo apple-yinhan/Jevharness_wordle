@@ -1,0 +1,23 @@
+{
+ "version": 3,
+ "name": "Wordle minimal: code only filters candidates, Jev picks among all of them",
+ "jev_model": "typesafe-ai/jev",
+ "nodes": [
+  {
+   "id": "filter",
+   "kind": "python",
+   "depends_on": [],
+   "source": "def score(guess, answer):\n    res = ['B', 'B', 'B', 'B', 'B']\n    left = {}\n    for i in range(5):\n        if guess[i] == answer[i]:\n            res[i] = 'G'\n        else:\n            left[answer[i]] = left.get(answer[i], 0) + 1\n    for i in range(5):\n        if res[i] != 'G' and left.get(guess[i], 0) > 0:\n            res[i] = 'Y'\n            left[guess[i]] -= 1\n    return ''.join(res)\n\n\ndef run(obs, nodes, memory):\n    history = obs['history']\n    if not history:\n        return {'state': {'turn': 1},\n                'questions': {'guess': {'type': 'choice', 'instructions': 'Opening guess.',\n                                        'criteria': {'salet': 'fixed opening word'}}}}\n    cand = [w for w in obs['answer_pool']\n            if all(score(h['guess'], w) == h['feedback'] for h in history)]\n    options = cand[:255]\n    state = {'turn': obs['turn'], 'max_turns': obs['max_turns'],\n             'previous_guesses_and_feedback': [h['guess'] + ' -> ' + h['feedback'] for h in history],\n             'remaining_possible_answers': len(cand)}\n    instructions = ('We are playing Wordle. Feedback per letter: G = correct letter and position, '\n                    'Y = letter is in the word but in another position, B = letter is absent (or no copies remain). '\n                    'The options are all possible answers consistent with the feedback so far. '\n                    'Choose the next guess that solves the puzzle in as few turns as possible.')\n    return {'state': state,\n            'questions': {'guess': {'type': 'choice', 'instructions': instructions,\n                                    'criteria': {w: 'possible answer' for w in options}}}}\n"
+  },
+  {
+   "id": "ask",
+   "kind": "jev",
+   "depends_on": [
+    "filter"
+   ],
+   "state": "nodes['filter']['state']",
+   "questions_expression": "nodes['filter']['questions']"
+  }
+ ],
+ "output": "nodes['ask']['guess']['choice']"
+}

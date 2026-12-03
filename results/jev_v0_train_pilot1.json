@@ -1,0 +1,166 @@
+{
+ "summary": {
+  "harness": "harnesses/jev_v0.json",
+  "mock": false,
+  "games": 1,
+  "mean_turns": 4,
+  "solved": 1,
+  "real_jev_calls": 2,
+  "short_circuits": 2,
+  "cache_hits": 0,
+  "jev_ms_median": 212.418895913288,
+  "client_stats": {
+   "calls": 2,
+   "cache_hits": 0,
+   "input_tokens": 1510,
+   "output_tokens": 117,
+   "elapsed_ms": 422.4227089434862,
+   "cost_usd": 0.0,
+   "unpriced_calls": 2
+  }
+ },
+ "episodes": [
+  {
+   "episode_id": "train-0000",
+   "answer": "privy",
+   "status": "completed",
+   "error": null,
+   "turns": 4,
+   "solved": true,
+   "history": [
+    {
+     "guess": "salet",
+     "feedback": "BBBBB"
+    },
+    {
+     "guess": "cornu",
+     "feedback": "BBYBB"
+    },
+    {
+     "guess": "grimy",
+     "feedback": "BGGBG"
+    },
+    {
+     "guess": "privy",
+     "feedback": "GGGGG"
+    }
+   ],
+   "decisions": [
+    {
+     "turn": 1,
+     "action": "salet",
+     "feedback": "BBBBB",
+     "decision_ms": 76.40283275395632,
+     "jev": [
+      {
+       "question": "guess",
+       "options": {
+        "salet": "fixed opening word"
+       },
+       "choice": "salet",
+       "probabilities": {
+        "salet": 1.0
+       },
+       "confidence": 1.0,
+       "local_single_option": true,
+       "cache_hit": null,
+       "usage": {},
+       "elapsed_ms": 1.5148338861763477
+      }
+     ]
+    },
+    {
+     "turn": 2,
+     "action": "cornu",
+     "feedback": "BBYBB",
+     "decision_ms": 380.46499993652105,
+     "jev": [
+      {
+       "question": "guess",
+       "options": {
+        "cornu": "cornu: probe word (cannot be the answer); cannot win this turn; splits the 221 remaining answers into 71 feedback groups; expected answers left after this guess 6.05; worst case 15 left",
+        "corni": "corni: probe word (cannot be the answer); cannot win this turn; splits the 221 remaining answers into 70 feedback groups; expected answers left after this guess 6.31; worst case 16 left",
+        "round": "round: possible answer; wins immediately with probability 1/221; splits the 221 remaining answers into 72 feedback groups; expected answers left after this guess 6.41; worst case 14 left",
+        "irony": "irony: possible answer; wins immediately with probability 1/221; splits the 221 remaining answers into 63 feedback groups; expected answers left after this guess 6.61; worst case 16 left",
+        "drony": "drony: probe word (cannot be the answer); cannot win this turn; splits the 221 remaining answers into 72 feedback groups; expected answers left after this guess 6.63; worst case 17 left"
+       },
+       "choice": "cornu",
+       "probabilities": {
+        "cornu": 0.76,
+        "corni": 0.04,
+        "round": 0.16,
+        "irony": 0.02,
+        "drony": 0.02
+       },
+       "confidence": 0.7,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 785,
+        "output_tokens": 58
+       },
+       "elapsed_ms": 253.1170416623354
+      }
+     ]
+    },
+    {
+     "turn": 3,
+     "action": "grimy",
+     "feedback": "BGGBG",
+     "decision_ms": 283.82262494415045,
+     "jev": [
+      {
+       "question": "guess",
+       "options": {
+        "grimy": "grimy: possible answer; wins immediately with probability 1/3; splits the 3 remaining answers into 3 feedback groups; expected answers left after this guess 0.67; worst case 1 left",
+        "privy": "privy: possible answer; wins immediately with probability 1/3; splits the 3 remaining answers into 3 feedback groups; expected answers left after this guess 0.67; worst case 1 left",
+        "rigid": "rigid: possible answer; wins immediately with probability 1/3; splits the 3 remaining answers into 3 feedback groups; expected answers left after this guess 0.67; worst case 1 left",
+        "dampy": "dampy: probe word (cannot be the answer); cannot win this turn; splits the 3 remaining answers into 3 feedback groups; expected answers left after this guess 1.0; worst case 1 left",
+        "dumpy": "dumpy: probe word (cannot be the answer); cannot win this turn; splits the 3 remaining answers into 3 feedback groups; expected answers left after this guess 1.0; worst case 1 left"
+       },
+       "choice": "grimy",
+       "probabilities": {
+        "grimy": 0.57,
+        "privy": 0.17,
+        "rigid": 0.24,
+        "dampy": 0.01,
+        "dumpy": 0.01
+       },
+       "confidence": 0.46,
+       "local_single_option": false,
+       "cache_hit": false,
+       "usage": {
+        "input_tokens": 725,
+        "output_tokens": 59
+       },
+       "elapsed_ms": 174.79087505489588
+      }
+     ]
+    },
+    {
+     "turn": 4,
+     "action": "privy",
+     "feedback": "GGGGG",
+     "decision_ms": 92.88870776072145,
+     "jev": [
+      {
+       "question": "guess",
+       "options": {
+        "privy": "privy: possible answer; wins immediately with probability 1/1; splits the 1 remaining answers into 1 feedback groups; expected answers left after this guess 0.0; worst case 1 left"
+       },
+       "choice": "privy",
+       "probabilities": {
+        "privy": 1.0
+       },
+       "confidence": 1.0,
+       "local_single_option": true,
+       "cache_hit": null,
+       "usage": {},
+       "elapsed_ms": 1.6491659916937351
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
