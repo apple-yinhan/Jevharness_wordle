@@ -25,7 +25,8 @@ def compact(raw):
                 for qid, q in (r.get("questions") or {}).items():
                     a = (resp.get("answers") or {}).get(qid, {})
                     d["jev"].append({"question": qid, "options": q.get("criteria"),
-                                     "choice": a.get("choice"), "probabilities": a.get("probabilities"),
+                                     "choice": a.get("choice"), "noul": a.get("noul"),
+                                     "probabilities": a.get("probabilities"),
                                      "confidence": a.get("confidence"),
                                      "local_single_option": resp.get("model") == "local-single-option",
                                      "cache_hit": resp.get("cache_hit"), "usage": resp.get("usage"),

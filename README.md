@@ -182,19 +182,59 @@ Opener is `tares` (the best uniform-prior opener). Each decision with Jev makes 
 | Entropy solver, uniform prior (no Jev) | 4.011 | 100% | done |
 | `b_code_only`: our harness code, uniform prior (no Jev) | **4.063** | 100% | done (select 3.905, train 3.983) |
 | Entropy solver + `wordfreq` prior (no Jev) | 3.649 | 99.7% | done |
-| `b_jev_prior_only`: Jev prior + code top-1 | ? | ? | next |
-| `b_jev_v0`: Jev prior + Jev choice | ? | ? | next |
+| `b_jev_prior_only`: Jev prior + code top-1 | **3.675** | 100% | done (20261204) |
+| `b_jev_v0`: Jev prior + Jev choice | **3.670** | 99.7% | done (20261204) |
 | Entropy solver, answer list known (setting A, reference) | 3.431 | 100% | done |
 
 **One paid pilot game (`privy`, train).** `b_jev_v0` solved it in 4 turns; `b_code_only` needed 5. On turn 4, three words fit (`privy`, `gripy`, `prill`). The uniform code guessed the obscure `gripy` first; the Jev prior gave `privy` 46%, `gripy` 33%, `prill` 21%, and Jev chose `privy`. The prior is useful but not sharp: an obscure word still got 33%. The game used 5 paid calls and 5,113 input tokens (about $0.0002). A prior request with 255 questions can reach about 20k tokens.
 
+## Progress 20261204: setting B results with Jev
+
+Both Jev harnesses were run once on the full test split (348 games each, no errors). Results files: `results/b_jev_prior_only_test.json`, `results/b_jev_v0_test.json`.
+
+| Method (setting B, test) | What Jev does | Mean turns | Solved | Turns 2 / 3 / 4 / 5 / 6 / failed |
+|---|---|---|---|---|
+| `b_code_only` (no Jev) | nothing | 4.063 | 100% | – |
+| Entropy solver, uniform prior (no Jev) | nothing | 4.011 | 100% | – |
+| **`b_jev_prior_only`** | judges which words look like Wordle answers; code takes top-1 | **3.675** | **100%** | 6 / 130 / 185 / 25 / 2 / 0 |
+| **`b_jev_v0`** | same judgment, then Jev also picks among the top 5 | **3.670** | 99.7% | 7 / 133 / 179 / 27 / 1 / 1 |
+| Entropy solver + `wordfreq` prior (no Jev) | nothing | 3.649 | 99.7% | – |
+| Answer list known (setting A, reference) | – | 3.431 | 100% | – |
+
+**Paired, per-game comparisons** (95% bootstrap confidence intervals, 10,000 resamples):
+
+| Comparison | Mean difference (turns) | 95% CI | Games better / worse | Verdict |
+|---|---|---|---|---|
+| Jev prior vs no Jev (`b_jev_prior_only` − `b_code_only`) | **−0.388** | [−0.471, −0.310] | 135 / 25 | clearly better |
+| Adding the final Jev choice (`b_jev_v0` − `b_jev_prior_only`) | −0.006 | [−0.043, +0.032] | 22 / 21 | no difference |
+| Jev prior vs `wordfreq` prior | +0.026 | [−0.049, +0.098] | 57 / 72 | no significant difference |
+
+**Findings.**
+
+1. **Jev's judgment clearly helps.** Asking Jev "could this word be a Wordle answer?" saves 0.39 turns per game. This is the first clear, significant gain that comes from Jev. It closes about 62% of the gap between not knowing and knowing the answer list (4.063 → 3.675, with 3.431 as the bound).
+2. **The final Jev choice still adds nothing**, as in setting A. Jev's value is in judging, not in picking among options the code has already scored.
+3. **Jev ties with `wordfreq` in turns, but its judgment is more accurate.** On the 6,000 distinct words Jev judged during the test run, its ability to separate real answers from other words is AUC 0.968, against 0.956 for `wordfreq` on the same words. Real answers get 0.64 on average, other words 0.19. Two likely reasons the better judgment does not yet give fewer turns:
+   - On turn 2, about half the games have more than 255 candidate words, and then Jev is not asked at all (uniform prior).
+   - Our harness's ranking code is slightly weaker than the entropy solver (4.063 vs 4.011 with a uniform prior).
+4. **Where Jev's judgment goes wrong.** Non-answers it rated highest are common words that simply are not in the original 2,315-word list (`poach`, `naked`, `misty`, `shred`, `laser`), so these are reasonable judgments. Real answers it rated lowest are Greek letters (`kappa`, `sigma`, `theta`), irregular plurals (`radii`, `cacti`), and words like `quasi` and `ralph`. The prior question's wording ("almost never plurals, proper nouns, obscure words") likely pushes these down.
+
+**Cost and latency.** The two runs used about 1.03 M input tokens, about **$0.043**. Total Jev spend so far is about **$0.06** of the $5 budget. A decision that calls Jev takes about 350 ms (median; p95 0.4–0.6 s), because the prior request is followed by the choice request in `b_jev_v0`.
+
+**Tooling fix.** `experiments/compact.py` now keeps the `noul` probability of each judgment; the two result files above were regenerated from the raw traces.
+
 ## Next steps
 
-All costs below are estimates at about $0.042 per million input tokens. Total Jev spend so far is about $0.014 of the $5 budget.
+All costs are estimates at about $0.042 per million input tokens.
 
-1. **Setting B, test split: run both Jev variants** (`b_jev_prior_only` and `b_jev_v0`), with a cap of 2,000 calls each. Estimated cost: $0.15–0.25 in total; the prior-only run reuses cached prior responses. This answers the key question: can Jev's judgment beat the `wordfreq` prior (3.649)? `b_jev_prior_only` vs `b_code_only` measures the value of the Jev prior; `b_jev_v0` vs `b_jev_prior_only` measures the value of the final Jev choice.
-2. **Fix the evaluation protocol before GEPA.** The test split must be used only once per final harness. From here on, harness changes are judged on train and select; test runs are reported only for frozen harnesses (v0 now, and the GEPA winner later).
-3. **GEPA evolution in setting B** (`run_evolution`, 5 rounds) starting from `b_jev_v0`, on the train split, with selection on the select split (347 games, or a subset if needed). The likely places to improve are the wording of the prior question (it still gives obscure words like `gripy` 33%), the cap of 255 words (turn 2 often has more), and the probe-word heuristic, which ignores letter positions. Open question: which reflection LLM to use. The plan is the local Claude CLI (`configs/claude_local.json` in JevHarness), so reflection does not use the Jev budget. Rough Jev cost: $0.5–1.5, depending on the select-set size.
-4. **Freeze the selected harness and evaluate it once on test** (about $0.15). Report: mean turns, solve rate, latency per decision, cost per game.
-5. **Missing baseline data.** The qwen2.5:7b run did not save latency or token counts. Rerun it on test with per-game logging (local, free) so the latency and cost comparison in the proposal can be made.
-6. **Write-up.** Main tables for settings A and B, the ablations (code-only, minimal Jev, prior-only), GEPA progress per round, and failure cases (one-letter traps such as `_aunt` and `_aste`, obscure candidates).
+1. ~~Run both setting-B Jev variants on test.~~ Done (20261204).
+2. **Evaluation protocol.** Test results are now fixed for the initial harnesses. From here on, harness changes are judged only on train and select. Test is used once more, for the final harness selected by GEPA.
+3. **GEPA evolution in setting B** (not started; waiting for a go-ahead). Start from `b_jev_v0`, 5 rounds, train for reflection, select (347 games, or a subset) for choosing the final harness. Rough Jev cost: $0.5–1.5. Concrete weaknesses to point the reflection at:
+   - turns with more than 255 candidates get no Jev judgment (for example, ask about the 255 most informative or most common-looking words, or split into two requests);
+   - the wording of the prior question penalises valid answers such as Greek letters and irregular plurals;
+   - the ranking code is 0.05 turns weaker than the entropy solver; the probe-word heuristic ignores letter positions;
+   - the final Jev choice adds nothing and doubles the calls; a candidate harness without it is cheaper at the same accuracy.
+
+   Open decision: which LLM does the reflection. The plan is the local Claude CLI (`configs/claude_local.json` in JevHarness), so reflection does not use the Jev budget.
+4. **Freeze the selected harness and run it once on test** (about $0.05).
+5. **Missing baseline data.** Rerun qwen2.5:7b on test with per-game logging (latency, tokens), locally and for free, so the latency and cost comparison from the proposal can be completed.
+6. **Write-up.** Tables for settings A and B, the ablations (code-only, minimal Jev, prior-only), GEPA progress per round, the prior-quality analysis (AUC vs `wordfreq`), and failure cases.
