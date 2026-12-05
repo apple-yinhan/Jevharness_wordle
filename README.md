@@ -17,7 +17,9 @@ harnesses/         JevHarness PipelineSpec harnesses; src/ holds the Python sour
                             code ranks guesses with that prior, Jev picks among the top 5
   b_jev_prior_only.json [B] ablation: Jev prior + code ranking, take top-1
   b_code_only.json      [B] ablation: uniform prior + code ranking, take top-1 (no Jev)
-experiments/       run_jev.py (budget-guarded Jev runs), run_code_only.py, compact.py
+  b_gepa_best.json      [B] harness selected by GEPA (candidate 4fa86266), frozen
+experiments/       run_jev.py (budget-guarded Jev runs), run_code_only.py, compact.py,
+                   run_gepa.py (GEPA evolution with JevHarness run_evolution)
 results/           compact per-game / per-decision results (committed)
 runs/              Jev response cache and full raw traces (git-ignored, can be 100s of MB)
 tests/             pytest unit tests + adapter smoke test
@@ -55,6 +57,15 @@ Running harnesses:
 `run_jev.py` protects the budget: a question with a single option is answered locally
 (turn 1 opener, <= 2 candidates left), `--max-calls` caps real requests, and responses
 are cached in `runs/jev_cache`, so an identical request is never paid twice.
+
+GEPA evolution (reflection by the local Claude CLI, Haiku 5.5; set `CLAUDE_CLI` if `claude` is not in the default location):
+
+```bash
+# free dry run: fake Jev, only measures the reflection prompt size
+.venv/bin/python -m experiments.run_gepa --mock --proposer inspect --rounds 1 --batch 10 --val 5
+# real run used in Progress 20261205
+.venv/bin/python -m experiments.run_gepa --proposer haiku --rounds 5 --batch 10 --val 347 --max-calls 20000
+```
 
 ## Baselines (all 2315 answers)
 
@@ -222,19 +233,77 @@ Both Jev harnesses were run once on the full test split (348 games each, no erro
 
 **Tooling fix.** `experiments/compact.py` now keeps the `noul` probability of each judgment; the two result files above were regenerated from the raw traces.
 
+## Progress 20261205: GEPA evolution in setting B
+
+**Setup.** `experiments/run_gepa.py` calls JevHarness `run_evolution` (GEPA).
+- **Seed:** `b_jev_prior_only`. The final Jev choice in `b_jev_v0` added nothing, so it was left out.
+- **Rounds:** 5. Each round, Claude Haiku 5.5 (local Claude CLI, `effort=high`) reads the full traces of 10 train games and proposes one new harness.
+- **Acceptance:** a proposal is accepted only if it strictly beats its parent on the same 10 games. An accepted candidate is then scored on the full select split (347 games).
+- **Task description:** Haiku got only a neutral one (rules, setting B, score, costs). We did not give it our own analysis of weaknesses.
+- **Final choice:** the best mean on select. That harness was frozen as `harnesses/b_gepa_best.json` and run once on test.
+
+**Rounds** (select, 347 games, mean turns; lower is better):
+
+| Round | Candidate | Change proposed by Haiku | Result | Select |
+|---|---|---|---|---|
+| 0 | `f9df13f0` (seed) | – | – | 3.594 |
+| 1 | `e80d6230` | weight the Jev prior by letter-bigram familiarity | rejected on train batch | – |
+| 2 | `3a588e70` | extra heuristic node as fallback prior, endgame rules | rejected on train batch | – |
+| 3 | `490e102a` | rank guesses by estimated expected turns, endgame rules | accepted | 3.608 |
+| 4 | `53aafc39` | exact expected-turns ranking | rejected on train batch | – |
+| 5 | `4fa86266` (child of round 3) | exact expected turns for groups of at most 8 words, log3 estimate for larger groups, larger guess pool | accepted, **best** | **3.579** |
+
+All five proposals were valid harnesses.
+
+**What GEPA changed, and what it left alone.**
+- Every accepted change is in the code ranking node:
+  - expected-turns search;
+  - endgame rules:
+    - with one guess left, maximise the chance of winning now;
+    - with two guesses left, maximise the chance of winning within two guesses.
+- The Jev question, its wording and the 255-candidate limit were never changed. So GEPA did not find a better way to use Jev.
+
+**Test result** (348 games, run once, `results/b_gepa_best_test.json`):
+
+| Harness (setting B, test) | Mean turns | Solved | Turns 2 / 3 / 4 / 5 / 6 | Decision latency, median (p95) |
+|---|---|---|---|---|
+| `b_jev_prior_only` (seed) | **3.675** | 100% | 6 / 130 / 185 / 25 / 2 | 187 ms (410 ms) |
+| `b_gepa_best` | 3.730 | 100% | 6 / 116 / 195 / 28 / 3 | 345 ms (553 ms) |
+
+Paired comparison, GEPA best minus seed (95% bootstrap CI, 10,000 resamples):
+
+| Split | Difference (turns) | 95% CI | Games better / worse |
+|---|---|---|---|
+| Select | −0.014 | [−0.066, +0.037] | – |
+| Test | +0.055 | [0.000, +0.109] | 33 / 52 |
+
+**Findings.**
+1. **GEPA did not improve the harness.**
+   - The small gain on select (−0.014) was not significant.
+   - On test, the selected harness is 0.055 turns *worse* than the seed. This is at the edge of significance: only 2.5% of bootstrap resamples are ≤ 0.
+   - Picking the best of several candidates on select favoured noise. This is selection bias with a small effect size.
+2. **The reflection model rewrote the solver, not the use of Jev.** All accepted changes are search heuristics in Python. The gain from Jev (−0.388 turns vs no Jev, Progress 20261204) comes entirely from the prior that the seed already had.
+3. **The evolved harness is slower.** Its exact expected-turns search raises the median decision time from 187 ms to 345 ms.
+
+**Cost.**
+- **Jev, GEPA run:** 536 network requests, 1,339 cache hits, about 0.57 M input tokens, about **$0.024**.
+- **Jev, test run:** about $0.02.
+- **Haiku 5.5:** 5 reflection calls, about 1.9 M input and 0.2 M output tokens, about 14 minutes. This ran on the Claude subscription; it would be about $1.9 at API list prices.
+- **Total Jev spend so far:** about **$0.11** of the $5 budget.
+
 ## Next steps
 
 All costs are estimates at about $0.042 per million input tokens.
 
 1. ~~Run both setting-B Jev variants on test.~~ Done (20261204).
 2. **Evaluation protocol.** Test results are now fixed for the initial harnesses. From here on, harness changes are judged only on train and select. Test is used once more, for the final harness selected by GEPA.
-3. **GEPA evolution in setting B** (not started; waiting for a go-ahead). Start from `b_jev_v0`, 5 rounds, train for reflection, select (347 games, or a subset) for choosing the final harness. Rough Jev cost: $0.5–1.5. Concrete weaknesses to point the reflection at:
+3. ~~**GEPA evolution in setting B**~~ Done (20261205); see Progress 20261205 for what was actually run (seed `b_jev_prior_only`, Haiku 5.5 reflection, neutral task description). Original plan: Start from `b_jev_v0`, 5 rounds, train for reflection, select (347 games, or a subset) for choosing the final harness. Rough Jev cost: $0.5–1.5. Concrete weaknesses to point the reflection at:
    - turns with more than 255 candidates get no Jev judgment (for example, ask about the 255 most informative or most common-looking words, or split into two requests);
    - the wording of the prior question penalises valid answers such as Greek letters and irregular plurals;
    - the ranking code is 0.05 turns weaker than the entropy solver; the probe-word heuristic ignores letter positions;
    - the final Jev choice adds nothing and doubles the calls; a candidate harness without it is cheaper at the same accuracy.
 
    Open decision: which LLM does the reflection. The plan is the local Claude CLI (`configs/claude_local.json` in JevHarness), so reflection does not use the Jev budget.
-4. **Freeze the selected harness and run it once on test** (about $0.05).
+4. ~~**Freeze the selected harness and run it once on test.**~~ Done (20261205): 3.730 turns, not better than the seed (3.675). Test is now used up for GEPA harnesses.
 5. **Missing baseline data.** Rerun qwen2.5:7b on test with per-game logging (latency, tokens), locally and for free, so the latency and cost comparison from the proposal can be completed.
 6. **Write-up.** Tables for settings A and B, the ablations (code-only, minimal Jev, prior-only), GEPA progress per round, the prior-quality analysis (AUC vs `wordfreq`), and failure cases.
