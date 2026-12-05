@@ -291,6 +291,44 @@ Paired comparison, GEPA best minus seed (95% bootstrap CI, 10,000 resamples):
 - **Haiku 5.5:** 5 reflection calls, about 1.9 M input and 0.2 M output tokens, about 14 minutes. This ran on the Claude subscription; it would be about $1.9 at API list prices.
 - **Total Jev spend so far:** about **$0.11** of the $5 budget.
 
+## Conclusions (relative to the proposal)
+
+All numbers are mean turns on the test split (348 games); lower is better.
+
+1. **JevHarness clearly beats asking an LLM every turn.**
+   - Setting A results:
+
+     | Method | Mean turns |
+     |---|---|
+     | qwen2.5:7b, asked every turn | 4.247 |
+     | Jev minimal: code filters, Jev picks among all candidates | 3.810 |
+     | Jev v0: code filters and ranks, Jev picks among the top 5 | 3.477 |
+
+   - Jev minimal is about as good as taking the first candidate (3.793). So the gain comes from the harness structure: the code removes guesses that contradict the feedback, so rule mistakes are no longer possible. Letting Jev choose adds little on its own.
+2. **JevHarness does not beat the rule-based solver.**
+   - Setting A: Jev v0 3.477 vs entropy solver 3.431.
+   - The code-only ablation gives the same result as Jev v0 (3.480 vs 3.477).
+   - Letting Jev make the final choice among code-ranked guesses adds nothing in either setting. In setting B, `b_jev_v0` minus `b_jev_prior_only` is −0.006 [−0.043, +0.032]. Exact search is best left to code.
+3. **Jev helps where the task needs world knowledge.**
+   - In setting B the harness does not see the answer list, so it must judge which words look like Wordle answers.
+   - Jev's judgment saves 0.388 turns per game over the code-only harness, 95% CI [−0.471, −0.310]. This closes about 62% of the gap to knowing the answer list.
+   - Jev separates answers from other words slightly better than `wordfreq` (AUC 0.968 vs 0.956), but ties with the `wordfreq` prior in turns.
+   - The division of labour that works: code does what can be computed, Jev does the language judgment.
+4. **GEPA self-improvement did not help in our setup.**
+   - Settings: 5 rounds, Haiku 5.5 reflection, 10-game batches.
+   - The selected harness was −0.014 on select (not significant) and +0.055 on test (worse, at the edge of significance). It was also slower.
+   - The reflection model only rewrote search code and never changed how Jev is used.
+   - Likely causes: a small reflection model, few rounds, noisy 10-game batches, and selection bias when picking the best candidate on select. This also shows why the test split must stay untouched until the end.
+5. **Jev is cheap, and its latency is acceptable.**
+   - Cost: about $0.0001 per game, $0.02–0.04 for a full 348-game test run. Total Jev spend for the project is about $0.11.
+   - A decision that calls Jev takes a median of about 190–350 ms.
+   - The rule-based solvers cost nothing and are almost instant.
+
+**Limitations.**
+- One data split (seed 0) and 348 test games.
+- A single GEPA run: 5 rounds, with Haiku as the reflection model.
+- The qwen baseline has no latency or token logging yet, so the latency and cost comparison with it is still incomplete.
+
 ## Next steps
 
 All costs are estimates at about $0.042 per million input tokens.
