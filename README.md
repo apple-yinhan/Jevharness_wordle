@@ -25,7 +25,7 @@ runs/              Jev response cache and full raw traces (git-ignored, can be 1
 tests/             pytest unit tests + adapter smoke test
 data/              answers.txt (2315), allowed.txt (12972), splits.json, feedback_matrix*.npy (cache)
 third_party/JevHarness   JevHarness submodule (commit d767603), installed editable in .venv
-docs/              project proposal
+docs/              project proposal, slides_plan.md (presentation outline)
 ```
 
 ## Setup
